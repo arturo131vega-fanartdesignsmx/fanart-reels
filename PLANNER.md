@@ -78,6 +78,25 @@ Instagram now indexes captions (and the speech in Reels) like a search engine an
 - **Reels:** say the Pokémon's name in the first spoken sentence (Instagram indexes the audio) and keep it
   in the on-screen subtitles.
 - **Carousels:** give every image slide an "alt" text with the Pokémon's name (pipeline adds a default).
+- **Carousel captions must be SHORT (Arturo, 28-nov-2026: "muy larga la descripción… que se vea bien y no
+  con párrafos largos").** No paragraphs, no Pokédex lore, no slide-by-slide description. Exact shape,
+  one blank line between blocks, every line ≤ ~70 characters, whole caption ≤ ~450 characters:
+  ```
+  <hook with the Pokémon's name + "Pokémon card" + 1 emoji>
+
+  <one short line: handmade holo full art proxy card, real card size>
+  <one short line: swipe / slide 3 for more <Pokémon> designs>
+
+  <short question> 👇
+
+  <emoji> Buy 2+ cards, save 25% with code 25OFF
+  🛒 Link in bio            (FB: 🛒 <Share & Save URL>)
+
+  Fan-made art card. Not an official Pokémon / Nintendo product.
+
+  <hashtags>
+  ```
+  Still vary the wording between posts (rule 10), just inside this short shape.
 
 ## Schedule (America/Mexico_City)
 - Weeks 1–4 (from 2026-11-19): 3 reels + 2 carousels per day
