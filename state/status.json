@@ -2713,10 +2713,97 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Falinks EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18121589488997225",
+   "permalink": "https://www.instagram.com/p/DgS2ah8jXjX/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122123953695449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122123953695449530"
+  },
+  "done": "2026-11-28T18:01:26.812980+00:00"
  },
  "2026-11-28-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-r2.jpg",
+  "render": {
+   "duration": 13.766666666666667,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 56,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 0.91,
+    "text": "Emboar EX"
+   },
+   {
+    "t0": 0.91,
+    "t1": 2.76,
+    "text": "is setting your feed on fire..."
+   },
+   {
+    "t0": 2.76,
+    "t1": 3.646,
+    "text": "beard first."
+   },
+   {
+    "t0": 3.946,
+    "t1": 4.486,
+    "text": "Handcrafted,"
+   },
+   {
+    "t0": 4.486,
+    "t1": 5.375,
+    "text": "sealed in holo,"
+   },
+   {
+    "t0": 5.375,
+    "t1": 6.43,
+    "text": "true card size."
+   },
+   {
+    "t0": 6.69,
+    "t1": 7.9,
+    "text": "Snag two or more"
+   },
+   {
+    "t0": 7.9,
+    "t1": 9.75,
+    "text": "and 25% melts away"
+   },
+   {
+    "t0": 9.75,
+    "t1": 11.052,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 11.352,
+    "t1": 12.766,
+    "text": "Fire up the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-11-28T18:02:32.309365+00:00",
+  "render_seconds": 65
  },
  "2026-11-28-c2": {
   "attempts": 0
