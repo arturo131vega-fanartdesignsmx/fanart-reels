@@ -2684,7 +2684,16 @@
    }
   ],
   "rendered_at": "2026-11-28T11:14:51.040894+00:00",
-  "render_seconds": 104
+  "render_seconds": 104,
+  "ig": {
+   "media_id": "18118516415276167",
+   "permalink": "https://www.instagram.com/reel/DgSa1MdSKC9/"
+  },
+  "fb": {
+   "video_id": "1184651594517500",
+   "permalink": "https://www.facebook.com/reel/1184651594517500/"
+  },
+  "done": "2026-11-28T14:01:10.663612+00:00"
  },
  "2026-11-28-c1": {
   "attempts": 0
