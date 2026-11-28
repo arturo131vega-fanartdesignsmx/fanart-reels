@@ -2815,7 +2815,24 @@
   "done": "2026-11-28T20:02:00.340066+00:00"
  },
  "2026-11-28-c2": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-c2_slide1.jpg",
+    "alt": "Sylveon EX Pokémon fan art card in a whirl of flowers under a starry night sky, holographic full art handmade proxy card by Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-c2_slide3.jpg",
+    "alt": "Sylveon in a pastel bedroom, Sylveon dancing over a flower field and Sylveon EX sparkling on a blue starburst: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Sylveon EX from Fanart Designs MX"
+   }
+  ]
  },
  "2026-11-28-r3": {
   "attempts": 0
