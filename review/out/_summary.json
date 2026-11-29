@@ -1,13 +1,20 @@
 {
- "728-popplio-1": {
-  "name": "728_Popplio_1",
-  "verdict": "NO_ART_MATCH",
+ "728-poplio-1": {
+  "name": "728_Poplio_1",
+  "verdict": "ART_MATCH",
   "best": {
-   "id": "A3-046",
+   "id": "sm1-39",
    "lang": "en",
    "name": "Popplio",
-   "pocket": true,
-   "inliers": 4
+   "pocket": false,
+   "inliers": 133,
+   "set": "Sun & Moon",
+   "illustrator": "Kouki Saitou",
+   "hp": 70,
+   "attacks": [
+    "Pound",
+    "Water Gun"
+   ]
   },
   "official_cards_checked": 10,
   "lookup": {
@@ -15,52 +22,20 @@
    "ja": 4
   }
  },
- "729-brionne-1": {
-  "name": "729_Brionne_1",
+ "728-poplio-2": {
+  "name": "728_Poplio_2",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "me05-019",
+   "id": "A3-045",
    "lang": "en",
-   "name": "Brionne",
-   "pocket": false,
+   "name": "Popplio",
+   "pocket": true,
    "inliers": 3
   },
-  "official_cards_checked": 6,
+  "official_cards_checked": 10,
   "lookup": {
-   "en": 6,
-   "ja": 3
-  }
- },
- "729-brionne-2": {
-  "name": "729_Brionne_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "A3-047",
-   "lang": "en",
-   "name": "Brionne",
-   "pocket": true,
-   "inliers": 4
-  },
-  "official_cards_checked": 6,
-  "lookup": {
-   "en": 6,
-   "ja": 3
-  }
- },
- "729-brionne-3": {
-  "name": "729_Brionne_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "A3b-023",
-   "lang": "en",
-   "name": "Brionne",
-   "pocket": true,
-   "inliers": 4
-  },
-  "official_cards_checked": 6,
-  "lookup": {
-   "en": 6,
-   "ja": 3
+   "en": 13,
+   "ja": 4
   }
  }
 }

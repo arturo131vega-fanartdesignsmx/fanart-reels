@@ -1,0 +1,57 @@
+{
+ "candidate": {
+  "key": "728-poplio-1",
+  "name": "728_Poplio_1",
+  "pokemon": "Popplio",
+  "dex": 728,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976627/728_Poplio_1.jpg"
+ },
+ "official_cards_checked": 10,
+ "lookup": {
+  "en": 13,
+  "ja": 4
+ },
+ "top": [
+  {
+   "id": "sm1-39",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": false,
+   "inliers": 133,
+   "set": "Sun & Moon",
+   "illustrator": "Kouki Saitou",
+   "hp": 70,
+   "attacks": [
+    "Pound",
+    "Water Gun"
+   ]
+  },
+  {
+   "id": "A3-046",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": true,
+   "inliers": 115,
+   "set": "Celestial Guardians",
+   "illustrator": "Kouki Saitou",
+   "hp": 60,
+   "attacks": [
+    "Water Gun"
+   ]
+  },
+  {
+   "id": "A3b-022",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sm8-65",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

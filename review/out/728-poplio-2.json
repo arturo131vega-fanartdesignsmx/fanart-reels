@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "728-poplio-2",
+  "name": "728_Poplio_2",
+  "pokemon": "Popplio",
+  "dex": 728,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976629/728_Poplio_2.jpg"
+ },
+ "official_cards_checked": 10,
+ "lookup": {
+  "en": 13,
+  "ja": 4
+ },
+ "top": [
+  {
+   "id": "A3-045",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": true,
+   "inliers": 3
+  },
+  {
+   "id": "smp-SM03",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "me05-018",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "A3b-022",
+   "lang": "en",
+   "name": "Popplio",
+   "pocket": true,
+   "inliers": 0
+  }
+ ]
+}
