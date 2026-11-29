@@ -13085,5 +13085,41 @@
   "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-28"
+ },
+ "723_dartrix_1": {
+  "pokemon": "Dartrix",
+  "card_name": "Dartrix 1",
+  "listing_id": 4628049806,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930556/723_Dartrix_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "723_dartrix_2": {
+  "pokemon": "Dartrix",
+  "card_name": "Dartrix 2",
+  "listing_id": 4628049806,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930558/723_Dartrix_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "723_dartrix_3": {
+  "pokemon": "Dartrix",
+  "card_name": "Dartrix 3",
+  "listing_id": 4628049806,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930560/723_Dartrix_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
  }
 }
