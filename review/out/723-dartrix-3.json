@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "723-dartrix-3",
+  "name": "723_Dartrix_3",
+  "pokemon": "Dartrix",
+  "dex": 723,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930560/723_Dartrix_3.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 13,
+  "ja": 6
+ },
+ "top": []
+}

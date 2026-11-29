@@ -1,62 +1,38 @@
 {
- "722-rowlet-1": {
-  "name": "722_Rowlet_1",
+ "723-dartrix-1": {
+  "name": "723_Dartrix_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 29,
-   "ja": 14
+   "en": 13,
+   "ja": 6
   }
  },
- "722-rowlet-2": {
-  "name": "722_Rowlet_2",
+ "723-dartrix-2": {
+  "name": "723_Dartrix_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 29,
-   "ja": 14
+   "en": 13,
+   "ja": 6
   }
  },
- "722-rowlet-3": {
-  "name": "722_Rowlet_3",
+ "723-dartrix-3": {
+  "name": "723_Dartrix_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-4": {
-  "name": "722_Rowlet_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-5": {
-  "name": "722_Rowlet_5",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 29,
-   "ja": 14
+   "en": 13,
+   "ja": 6
   }
  }
 }
