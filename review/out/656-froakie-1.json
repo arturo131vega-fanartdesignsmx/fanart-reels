@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "656-froakie-1",
+  "name": "656_Froakie_1",
+  "pokemon": "Froakie",
+  "dex": 656,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921635/656_Froakie_1.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 24,
+  "ja": 12
+ },
+ "top": []
+}

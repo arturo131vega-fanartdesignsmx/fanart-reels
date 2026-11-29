@@ -1,206 +1,350 @@
 {
- "653-fennekin-1": {
-  "name": "653_Fennekin_1",
+ "656-froakie-1": {
+  "name": "656_Froakie_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 15,
-   "ja": 8
+   "en": 24,
+   "ja": 12
   }
  },
- "653-fennekin-2": {
-  "name": "653_Fennekin_2",
+ "656-froakie-2": {
+  "name": "656_Froakie_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 15,
-   "ja": 8
+   "en": 24,
+   "ja": 12
   }
  },
- "653-fennekin-3": {
-  "name": "653_Fennekin_3",
+ "656-froakie-3": {
+  "name": "656_Froakie_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 15,
-   "ja": 8
+   "en": 24,
+   "ja": 12
   }
  },
- "654-braixen-1": {
-  "name": "654_Braixen_1",
+ "657-frogadier-1": {
+  "name": "657_Frogadier_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 13,
-   "ja": 10
+   "en": 17,
+   "ja": 9
   }
  },
- "654-braixen-2": {
-  "name": "654_Braixen_2",
+ "657-frogadier-2": {
+  "name": "657_Frogadier_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 13,
-   "ja": 10
+   "en": 17,
+   "ja": 9
   }
  },
- "654-braixen-3": {
-  "name": "654_Braixen_3",
+ "657-frogadier-3": {
+  "name": "657_Frogadier_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 13,
-   "ja": 10
+   "en": 17,
+   "ja": 9
   }
  },
- "654-braixen-charizard-tag-team": {
-  "name": "654_Braixen_Charizard_Tag_Team",
+ "658-greninja-7": {
+  "name": "658_Greninja_7",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 13,
-   "ja": 10
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-1": {
-  "name": "655_Delphox_1",
+ "658-greninja-1": {
+  "name": "658_Greninja_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-2": {
-  "name": "655_Delphox_2",
+ "658-greninja-2": {
+  "name": "658_Greninja_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-3": {
-  "name": "655_Delphox_3",
+ "658-greninja-shiny-1": {
+  "name": "658_Greninja_Shiny_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-4": {
-  "name": "655_Delphox_4",
+ "658-greninja-6": {
+  "name": "658_Greninja_6",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-5": {
-  "name": "655_Delphox_5",
+ "658-greninja-5": {
+  "name": "658_Greninja_5",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-6": {
-  "name": "655_Delphox_6",
+ "658-greninja-3": {
+  "name": "658_Greninja_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-delphox-shiny-1": {
-  "name": "655_Delphox_Shiny_1",
+ "658-greninja-4": {
+  "name": "658_Greninja_4",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-mega-delphox-1": {
-  "name": "655_Mega_Delphox_1",
+ "658-greninja-8": {
+  "name": "658_Greninja_8",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-mega-delphox-2": {
-  "name": "655_Mega_Delphox_2",
+ "658-greninja-shiny-2": {
+  "name": "658_Greninja_Shiny_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
   }
  },
- "655-mega-delphox-3": {
-  "name": "655_Mega_Delphox_3",
+ "658-greninja-shiny-3": {
+  "name": "658_Greninja_Shiny_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 12,
-   "ja": 7
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-2": {
+  "name": "658_Greninja_Tera_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-3": {
+  "name": "658_Greninja_Tera_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-1": {
+  "name": "658_Greninja_Tera_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-ash-greninja-2": {
+  "name": "658_Ash_Greninja_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-ash-greninja-1": {
+  "name": "658_Ash_Greninja_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-4": {
+  "name": "658_Mega_Greninja_4",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-shiny-1": {
+  "name": "658_Mega_Greninja_Shiny_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-5": {
+  "name": "658_Mega_Greninja_5",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-gold": {
+  "name": "658_Mega_Greninja_Gold",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-1": {
+  "name": "658_Mega_Greninja_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-3": {
+  "name": "658_Mega_Greninja_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-2": {
+  "name": "658_Mega_Greninja_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 48,
+   "ja": 26
   }
  }
 }

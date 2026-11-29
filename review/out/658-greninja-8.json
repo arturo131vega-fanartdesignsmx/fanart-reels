@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "658-greninja-8",
+  "name": "658_Greninja_8",
+  "pokemon": "Greninja",
+  "dex": 658,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921663/658_Greninja_8.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 48,
+  "ja": 26
+ },
+ "top": []
+}

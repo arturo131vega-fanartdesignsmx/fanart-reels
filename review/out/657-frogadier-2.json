@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "657-frogadier-2",
+  "name": "657_Frogadier_2",
+  "pokemon": "Frogadier",
+  "dex": 657,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921642/657_Frogadier_2.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 17,
+  "ja": 9
+ },
+ "top": []
+}
