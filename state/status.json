@@ -2835,14 +2835,15 @@
   ],
   "error_at": "2026-11-29T00:01:41.492832+00:00",
   "ig": {
-   "media_id": "18123065042076366",
-   "permalink": "https://www.instagram.com/p/DgTjOLsAABF/"
+   "media_id": "18132195994902336",
+   "permalink": "https://www.instagram.com/p/DgTgBGHnCj-/"
   },
   "fb": {
-   "post_id": "1199826319888363_122123985405449530",
-   "permalink": "https://www.facebook.com/1199826319888363_122123985405449530"
+   "post_id": "1199826319888363_122123982699449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122123982699449530"
   },
-  "done": "2026-11-29T00:32:58.452749+00:00"
+  "done": "2026-11-29T00:32:58.452749+00:00",
+  "note": "IG answered HTTP 500 at 18:00 but published; duplicates posted 18:04 and 18:32 (2026-11-28). Kept the 18:04 IG/FB posts."
  },
  "2026-11-28-r3": {
   "attempts": 0,
