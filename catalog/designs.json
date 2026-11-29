@@ -12846,18 +12846,6 @@
   "pocket": false,
   "added": "2026-11-28"
  },
- "658_mega_greninja_shiny_1": {
-  "pokemon": "Greninja",
-  "card_name": "Mega Greninja Shiny 1",
-  "listing_id": 4627989479,
-  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921685/658_Mega_Greninja_Shiny_1.jpg",
-  "used": [],
-  "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
- },
  "658_mega_greninja_5": {
   "pokemon": "Greninja",
   "card_name": "Mega Greninja 5",
