@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "729-brionne-3",
+  "name": "729_Brionne_3",
+  "pokemon": "Brionne",
+  "dex": 729,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976331/729_Brionne_3.jpg"
+ },
+ "official_cards_checked": 6,
+ "lookup": {
+  "en": 6,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "A3b-023",
+   "lang": "en",
+   "name": "Brionne",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "me05-019",
+   "lang": "en",
+   "name": "Brionne",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sm1-40",
+   "lang": "en",
+   "name": "Brionne",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "A3-047",
+   "lang": "en",
+   "name": "Brionne",
+   "pocket": true,
+   "inliers": 0
+  }
+ ]
+}
