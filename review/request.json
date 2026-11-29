@@ -1,32 +1,18 @@
 {
  "candidates": [
   {
-   "key": "728-popplio-1",
-   "name": "728_Popplio_1",
+   "key": "728-poplio-1",
+   "name": "728_Poplio_1",
    "pokemon": "Popplio",
    "dex": 728,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976327/728_Popplio_1.jpg"
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976627/728_Poplio_1.jpg"
   },
   {
-   "key": "729-brionne-1",
-   "name": "729_Brionne_1",
-   "pokemon": "Brionne",
-   "dex": 729,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976328/729_Brionne_1.jpg"
-  },
-  {
-   "key": "729-brionne-2",
-   "name": "729_Brionne_2",
-   "pokemon": "Brionne",
-   "dex": 729,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976330/729_Brionne_2.jpg"
-  },
-  {
-   "key": "729-brionne-3",
-   "name": "729_Brionne_3",
-   "pokemon": "Brionne",
-   "dex": 729,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976331/729_Brionne_3.jpg"
+   "key": "728-poplio-2",
+   "name": "728_Poplio_2",
+   "pokemon": "Popplio",
+   "dex": 728,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976629/728_Poplio_2.jpg"
   }
  ],
  "retry": 0
