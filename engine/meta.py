@@ -90,6 +90,37 @@ class Meta:
         info = call("GET", mid, {"fields": "permalink"}, token=self.page_token)
         return {"media_id": mid, "permalink": info.get("permalink")}
 
+    @staticmethod
+    def _norm(t):
+        import re
+        return re.sub(r"\s+", " ", (t or "")).strip().lower()[:120]
+
+    def ig_find_recent(self, caption, hours=12):
+        """Duplicate guard: an IG post with this caption already published in the last `hours` (IG can answer
+        HTTP 500 on media_publish and still publish the post)."""
+        import datetime as _dt
+        want = self._norm(caption)
+        r = call("GET", f"{self.ig_id}/media", {"fields": "id,caption,timestamp,permalink", "limit": 25},
+                 token=self.page_token)
+        lim = _dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=hours)
+        for m in r.get("data", []):
+            ts = _dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+            if ts >= lim and self._norm(m.get("caption")) == want:
+                return {"media_id": m["id"], "permalink": m.get("permalink"), "adopted": True}
+        return None
+
+    def fb_find_recent(self, message, hours=12):
+        import datetime as _dt
+        want = self._norm(message)
+        r = call("GET", f"{self.page_id}/posts", {"fields": "id,message,created_time,permalink_url", "limit": 25},
+                 token=self.page_token)
+        lim = _dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=hours)
+        for m in r.get("data", []):
+            ts = _dt.datetime.strptime(m["created_time"], "%Y-%m-%dT%H:%M:%S%z")
+            if ts >= lim and self._norm(m.get("message")) == want:
+                return {"post_id": m["id"], "permalink": m.get("permalink_url"), "adopted": True}
+        return None
+
     def ig_reel(self, video_url, caption, cover_url=None):
         p = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
         if cover_url:

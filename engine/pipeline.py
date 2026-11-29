@@ -208,6 +208,15 @@ def main():
     if mode == "fbfix":  # delete / edit Page posts listed in tests/fbfix.json (requested by Arturo)
         from meta import call
         m, cfg, res = api(), json.load(open("tests/fbfix.json")), {}
+        if cfg.get("list"):  # recent posts, to find duplicates
+            res["ig_recent"] = call("GET", f"{m.ig_id}/media", {"fields": "id,caption,timestamp,permalink", "limit": 15},
+                                    token=m.page_token).get("data", [])
+            res["fb_recent"] = call("GET", f"{m.page_id}/posts", {"fields": "id,message,created_time,permalink_url",
+                                    "limit": 15}, token=m.page_token).get("data", [])
+            for x in res["ig_recent"] + res["fb_recent"]:
+                for f in ("caption", "message"):
+                    if x.get(f):
+                        x[f] = x[f][:70]
         for mid in cfg.get("ig_delete", []):
             try:
                 res["ig:" + mid] = call("DELETE", mid, token=m.page_token)
@@ -317,15 +326,23 @@ def main():
                 continue  # "hold": render now, publish only after the video is checked
             if it["type"] == "reel" and st.get("video_url"):
                 if not st.get("ig"):
+                    st["ig"] = api().ig_find_recent(fix_caption(it["caption_ig"]))  # duplicate guard
+                if not st.get("ig"):
                     st["ig"] = api().ig_reel(st["video_url"], fix_caption(it["caption_ig"]), st.get("cover_url"))
                     changed = True
+                if not st.get("fb") and it.get("caption_fb"):
+                    st["fb"] = api().fb_find_recent(fix_caption(it["caption_fb"]))
                 if not st.get("fb") and it.get("caption_fb"):
                     st["fb"] = api().fb_reel(st["video_url"], fix_caption(it["caption_fb"]))
                     changed = True
             elif it["type"] == "carousel":
                 if not st.get("ig"):
+                    st["ig"] = api().ig_find_recent(fix_caption(it["caption_ig"]))  # duplicate guard
+                if not st.get("ig"):
                     st["ig"] = api().ig_carousel(st.get("slides") or it["slides"], fix_caption(it["caption_ig"]))
                     changed = True
+                if not st.get("fb") and it.get("caption_fb"):
+                    st["fb"] = api().fb_find_recent(fix_caption(it["caption_fb"]))
                 if not st.get("fb") and it.get("caption_fb"):
                     sl_ = [x for x in (st.get("slides") or it["slides"]) if x.get("image")]
                     st["fb"] = api().fb_album([x["image"] for x in sl_], fix_caption(it["caption_fb"]),
