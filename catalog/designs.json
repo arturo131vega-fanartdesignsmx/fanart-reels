@@ -5431,7 +5431,9 @@
   "listing_id": 4543731314,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/379_Registeel_4.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -5745,7 +5747,9 @@
   "listing_id": 4543716779,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_2.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -5762,7 +5766,9 @@
   "listing_id": 4543716779,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_1.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 171,
@@ -5779,7 +5785,9 @@
   "listing_id": 4543716779,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_4.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 2,
@@ -5796,7 +5804,9 @@
   "listing_id": 4543716779,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_3.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -7525,7 +7535,9 @@
   "listing_id": 4543715595,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332911/490_Manaphy_5.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -9451,15 +9463,17 @@
   "card_name": "Clodsire",
   "listing_id": 4605353769,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641791/980_Clodsire_2.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
    "pocket_max": 5
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + attacks (Paldean Clodsire ex, Venoshock) are the TCG Pocket A2b card -> pocket (2026-11-28)",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "980-clodsire-5": {
@@ -9467,7 +9481,9 @@
   "card_name": "Clodsire",
   "listing_id": 4605353769,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641795/980_Clodsire_5.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -9483,7 +9499,9 @@
   "card_name": "Clodsire",
   "listing_id": 4605353769,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641794/980_Clodsire_4.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -9515,7 +9533,9 @@
   "card_name": "Clodsire",
   "listing_id": 4605353769,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641792/980_Clodsire_3.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -9862,8 +9882,8 @@
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + attacks (Flutter Mane ex, Spellbinding Gaze) are the TCG Pocket Paradox Drive card -> pocket (2026-11-28)",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "987-flutter-mane-1": {
@@ -9903,15 +9923,17 @@
   "card_name": "Flutter Mane",
   "listing_id": 4625720479,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641811/987_Flutter_Mane_4.jpg",
-  "used": [],
+  "used": [
+   "2026-11-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + attacks (Flutter Mane ex, Spellbinding Gaze) are the TCG Pocket Paradox Drive card -> pocket (2026-11-28)",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "989-sandy-shocks-1": {
@@ -12893,6 +12915,126 @@
   "own": false,
   "verdict": "needs_check",
   "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-blaziken-2": {
+  "pokemon": "Blaziken",
+  "card_name": "Blaziken 2",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788424/257_Blaziken_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-blaziken-3": {
+  "pokemon": "Blaziken",
+  "card_name": "Blaziken 3",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788389/257_Blaziken_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-blaziken-vmax": {
+  "pokemon": "Blaziken",
+  "card_name": "Blaziken VMAX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788342/257_Blaziken_VMAX.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use. By eye it looks like the official Blaziken VMAX alternate art (Chilling Reign): likely reject",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-blaziken-1": {
+  "pokemon": "Blaziken",
+  "card_name": "Blaziken 1",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788277/257_Blaziken_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-1": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken 1",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788209/257_Mega_Blaziken_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-2": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken 2",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788098/257_Mega_Blaziken_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-shiny": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken Shiny",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788020/257_Mega_Blaziken_Shiny.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use. Shiny recolor of Mega Blaziken 4 (same artwork)",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-5": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken 5",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787931/257_Mega_Blaziken_5.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-4": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken 4",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787890/257_Mega_Blaziken_4.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "257-mega-blaziken-3": {
+  "pokemon": "Blaziken",
+  "card_name": "Mega Blaziken 3",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787844/257_Mega_Blaziken_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-28"
  }

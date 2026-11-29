@@ -1,0 +1,266 @@
+{
+ "items": [
+  {
+   "id": "2026-11-29-r1",
+   "type": "reel",
+   "publish_at": "2026-11-29T08:00:00-06:00",
+   "pokemon": "Registeel",
+   "listing_id": 4543731314,
+   "design_key": "379-registeel-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/379_Registeel_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Registeel EX",
+      "is harder than any metal...",
+      "try to dent it."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "steel-bright holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Lock in two or more",
+      [
+       "to save twenty-five percent",
+       "to save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Tap my bio link... it won't rust."
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 730736,
+   "music_seed": 254018,
+   "highlight": [
+    "Registeel",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Harder than any metal: meet this Registeel EX Pokémon card 🛡️✨\nRegisteel is the Steel-type Iron Pokémon of Hoenn's Regi trio.\nHandmade holographic full art proxy card, real card size.\n\nRegirock, Regice or Registeel: who's guarding your binder? 👇\n\n🔩 Buy 2+ cards, save 25% with code 25OFF\n🛒 Registeel EX is standing guard at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#registeel #hoenn #pokemoncards #customcards #fanartdesignsmx",
+   "caption_fb": "Harder than any metal: meet this Registeel EX Pokémon card 🛡️✨\nRegisteel is the Steel-type Iron Pokémon of Hoenn's Regi trio.\nHandmade holographic full art proxy card, real card size.\n\nRegirock, Regice or Registeel: who's guarding your binder? 👇\n\n🔩 Buy 2+ cards, save 25% with code 25OFF\n🛒 Claim your Registeel EX: https://fanartsdesignsmx.etsy.com/listing/4543731314\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#registeel #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-29-c1",
+   "type": "carousel",
+   "publish_at": "2026-11-29T12:00:00-06:00",
+   "pokemon": "Clodsire",
+   "listing_id": 4605353769,
+   "design_keys": [
+    "980-clodsire-4",
+    "980-clodsire-2",
+    "980-clodsire-3",
+    "980-clodsire-5"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1795641794/980_Clodsire_4.jpg",
+     "alt": "Clodsire EX Pokémon fan art card with Clodsire floating in a sparkling lake with Paldean Wooper, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795641791/980_Clodsire_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795641792/980_Clodsire_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795641795/980_Clodsire_5.jpg"
+     ],
+     "alt": "Clodsire EX lounging in a golden marsh, Clodsire EX under green sparkles and Clodsire with two Wooper by a forest pond: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Clodsire EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Meet the comfiest Clodsire EX Pokémon card in all of Paldea 💧\n\nHandmade holographic full art proxy, true card size.\nSlide 3: more Clodsire, two of them TCG Pocket cards made real.\n\nWooper or Clodsire: who wins your heart? 👇\n\n💜 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#clodsire #wooper #pokemonfanart #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Meet the comfiest Clodsire EX Pokémon card in all of Paldea 💧\n\nHandmade holographic full art proxy, true card size.\nSlide 3: more Clodsire, two of them TCG Pocket cards made real.\n\nWooper or Clodsire: who wins your heart? 👇\n\n💜 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4605353769\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#clodsire #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-29-r2",
+   "type": "reel",
+   "publish_at": "2026-11-29T14:00:00-06:00",
+   "pokemon": "Manaphy",
+   "listing_id": 4543715595,
+   "design_key": "490-manaphy-5",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332911/490_Manaphy_5.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Manaphy EX,",
+      "the Prince of the Sea,",
+      "just made a splash."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "ocean-sparkle holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Scoop up two or more",
+      [
+       "and twenty-five percent floats away",
+       "and 25% floats away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Dive into the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 980111,
+   "music_seed": 392930,
+   "highlight": [
+    "Manaphy",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Ever seen a Manaphy EX Pokémon card sparkle like the open sea? 🌊💙\nManaphy, the Mythical Seafaring Pokémon, is said to bond with any Pokémon.\nA handmade holographic full art proxy card in real card size.\n\nManaphy or Phione: which sea sprite earns the binder spot? 👇\n\n💧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Manaphy EX is swimming at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#manaphy #mythicalpokemon #pokemoncollector #holocards #fanartdesignsmx",
+   "caption_fb": "Ever seen a Manaphy EX Pokémon card sparkle like the open sea? 🌊💙\nManaphy, the Mythical Seafaring Pokémon, is said to bond with any Pokémon.\nA handmade holographic full art proxy card in real card size.\n\nManaphy or Phione: which sea sprite earns the binder spot? 👇\n\n💧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Reel in Manaphy EX: https://fanartsdesignsmx.etsy.com/listing/4543715595\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#manaphy #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-29-c2",
+   "type": "carousel",
+   "publish_at": "2026-11-29T18:00:00-06:00",
+   "pokemon": "Regieleki",
+   "listing_id": 4543716779,
+   "design_keys": [
+    "894-regieleki-2",
+    "894-regieleki-1",
+    "894-regieleki-3",
+    "894-regieleki-4"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_2.jpg",
+     "alt": "Regieleki EX Pokémon fan art card bursting through a blue and gold lightning storm, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/894_Regieleki_4.jpg"
+     ],
+     "alt": "Regieleki charging in a green electric storm, Regieleki zapping under a purple night sky and Regieleki EX glowing on gold: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Regieleki EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Fastest Regi alive? This Regieleki EX Pokémon card says yes ⚡\n\nHandmade full art holo proxy, real card size, sleeve-ready.\nSwipe to slide 3 for three more Regieleki designs ➡️\n\nWhich design would you pull first: 1, 2, 3 or 4? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regieleki #legendarypokemon #holocards #pokemoncards #fanartdesignsmx",
+   "caption_fb": "Fastest Regi alive? This Regieleki EX Pokémon card says yes ⚡\n\nHandmade full art holo proxy, real card size, sleeve-ready.\nSwipe to slide 3 for three more Regieleki designs ➡️\n\nWhich design would you pull first: 1, 2, 3 or 4? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4543716779\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regieleki #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-29-r3",
+   "type": "reel",
+   "publish_at": "2026-11-29T20:30:00-06:00",
+   "pokemon": "Flutter Mane",
+   "listing_id": 4625720479,
+   "design_key": "987-flutter-mane-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641811/987_Flutter_Mane_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Flutter Mane EX",
+      "drifted out of TCG Pocket...",
+      "into the real world."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "shifting holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Pair up two or more cards",
+      [
+       "and twenty-five percent fades away",
+       "and 25% fades away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Haunt the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 724928,
+   "music_seed": 612716,
+   "highlight": [
+    "Flutter",
+    "Mane",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "This Flutter Mane EX Pokémon card might haunt your binder tonight 👻💜\nFlutter Mane: a Ghost/Fairy Paradox Pokémon, like an ancient Misdreavus.\nThe TCG Pocket card made physical: handmade holo full art proxy.\n\nFlutter Mane is Scarlet-only: Team Scarlet or Team Violet? 👇\n\n👻 Buy 2+ cards, save 25% with code 25OFF\n🛒 Flutter Mane EX is floating at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#fluttermane #paradoxpokemon #tcgpocket #pokemontcg #fanartdesignsmx",
+   "caption_fb": "This Flutter Mane EX Pokémon card might haunt your binder tonight 👻💜\nFlutter Mane: a Ghost/Fairy Paradox Pokémon, like an ancient Misdreavus.\nThe TCG Pocket card made physical: handmade holo full art proxy.\n\nFlutter Mane is Scarlet-only: Team Scarlet or Team Violet? 👇\n\n👻 Buy 2+ cards, save 25% with code 25OFF\n🛒 Summon Flutter Mane EX: https://fanartsdesignsmx.etsy.com/listing/4625720479\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#fluttermane #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
