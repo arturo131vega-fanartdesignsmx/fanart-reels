@@ -13025,5 +13025,65 @@
   "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-28"
+ },
+ "722_rowlet_1": {
+  "pokemon": "Rowlet",
+  "card_name": "Rowlet 1",
+  "listing_id": 4628034063,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929623/722_Rowlet_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "722_rowlet_2": {
+  "pokemon": "Rowlet",
+  "card_name": "Rowlet 2",
+  "listing_id": 4628034063,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929624/722_Rowlet_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "722_rowlet_3": {
+  "pokemon": "Rowlet",
+  "card_name": "Rowlet 3",
+  "listing_id": 4628034063,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929626/722_Rowlet_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "722_rowlet_4": {
+  "pokemon": "Rowlet",
+  "card_name": "Rowlet 4",
+  "listing_id": 4628034063,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
+ },
+ "722_rowlet_5": {
+  "pokemon": "Rowlet",
+  "card_name": "Rowlet 5",
+  "listing_id": 4628034063,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929629/722_Rowlet_5.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-28"
  }
 }
