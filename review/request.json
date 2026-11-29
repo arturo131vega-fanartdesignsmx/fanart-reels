@@ -1,25 +1,74 @@
 {
  "candidates": [
   {
-   "key": "723-dartrix-1",
-   "name": "723_Dartrix_1",
-   "pokemon": "Dartrix",
-   "dex": 723,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930556/723_Dartrix_1.jpg"
+   "key": "724-decidueye-1",
+   "name": "724_Decidueye_1",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934508/724_Decidueye_1.jpg"
   },
   {
-   "key": "723-dartrix-2",
-   "name": "723_Dartrix_2",
-   "pokemon": "Dartrix",
-   "dex": 723,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930558/723_Dartrix_2.jpg"
+   "key": "724-decidueye-2",
+   "name": "724_Decidueye_2",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934510/724_Decidueye_2.jpg"
   },
   {
-   "key": "723-dartrix-3",
-   "name": "723_Dartrix_3",
-   "pokemon": "Dartrix",
-   "dex": 723,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930560/723_Dartrix_3.jpg"
+   "key": "724-decidueye-3",
+   "name": "724_Decidueye_3",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934512/724_Decidueye_3.jpg"
+  },
+  {
+   "key": "724-decidueye-4",
+   "name": "724_Decidueye_4",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934516/724_Decidueye_4.jpg"
+  },
+  {
+   "key": "724-decidueye-shiny-1",
+   "name": "724_Decidueye_Shiny_1",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934518/724_Decidueye_Shiny_1.jpg"
+  },
+  {
+   "key": "724-decidueye-hisui-1",
+   "name": "724_Decidueye_Hisui_1",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934520/724_Decidueye_Hisui_1.jpg"
+  },
+  {
+   "key": "724-decidueye-hisui-2",
+   "name": "724_Decidueye_Hisui_2",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934521/724_Decidueye_Hisui_2.jpg"
+  },
+  {
+   "key": "724-decidueye-hisui-3",
+   "name": "724_Decidueye_Hisui_3",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934523/724_Decidueye_Hisui_3.jpg"
+  },
+  {
+   "key": "724-decidueye-hisui-4",
+   "name": "724_Decidueye_Hisui_4",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934525/724_Decidueye_Hisui_4.jpg"
+  },
+  {
+   "key": "724-decidueye-hisui-shiny-1",
+   "name": "724_Decidueye_Hisui_Shiny_1",
+   "pokemon": "Decidueye",
+   "dex": 724,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934527/724_Decidueye_Hisui_Shiny_1.jpg"
   }
  ],
  "retry": 0
