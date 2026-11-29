@@ -2934,5 +2934,98 @@
    "permalink": "https://www.facebook.com/reel/2438855623585539/"
   },
   "done": "2026-11-29T02:31:04.587268+00:00"
+ },
+ "2026-11-29-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-29_2026-11-29-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-29_2026-11-29-r1.jpg",
+  "render": {
+   "duration": 14.9,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 57,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 1.18,
+    "text": "Registeel EX"
+   },
+   {
+    "t0": 1.18,
+    "t1": 2.89,
+    "text": "is harder than any metal..."
+   },
+   {
+    "t0": 2.89,
+    "t1": 3.712,
+    "text": "try to dent it."
+   },
+   {
+    "t0": 4.012,
+    "t1": 4.762,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 4.762,
+    "t1": 5.732,
+    "text": "steel-bright holo,"
+   },
+   {
+    "t0": 5.732,
+    "t1": 6.934,
+    "text": "real card size."
+   },
+   {
+    "t0": 7.194,
+    "t1": 8.384,
+    "text": "Lock in two or more"
+   },
+   {
+    "t0": 8.384,
+    "t1": 9.994,
+    "text": "to save 25%"
+   },
+   {
+    "t0": 9.994,
+    "t1": 11.451,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 11.751,
+    "t1": 13.869,
+    "text": "Tap my bio link... it won't rust."
+   }
+  ],
+  "rendered_at": "2026-11-29T11:32:40.050813+00:00",
+  "render_seconds": 87
+ },
+ "2026-11-29-c1": {
+  "attempts": 0
+ },
+ "2026-11-29-r2": {
+  "attempts": 0
+ },
+ "2026-11-29-c2": {
+  "attempts": 0
+ },
+ "2026-11-29-r3": {
+  "attempts": 0
  }
 }
