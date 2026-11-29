@@ -13313,5 +13313,77 @@
   "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "727_incineroar_1": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar 1",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974523/727_Incineroar_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3-200 Incineroar ex, 99 inliers), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "727_incineroar_2": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar 2",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974525/727_Incineroar_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3-182 Incineroar ex, 162 inliers), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "727_incineroar_shiny_1": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar Shiny 1",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974531/727_Incineroar_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork (A3-200 Incineroar ex, 66 inliers), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "727_incineroar_3": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar 3",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974526/727_Incineroar_3.jpg",
+  "used": [],
+  "own": true,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match Incineroar V swsh3.5-8, 31 inliers, different illustration by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "727_incineroar_4": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar 4",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974528/727_Incineroar_4.jpg",
+  "used": [],
+  "own": true,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "727_incineroar_5": {
+  "pokemon": "Incineroar",
+  "card_name": "Incineroar 5",
+  "listing_id": 4628336267,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974529/727_Incineroar_5.jpg",
+  "used": [],
+  "own": true,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
