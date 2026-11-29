@@ -2815,7 +2815,7 @@
   "done": "2026-11-28T20:02:00.340066+00:00"
  },
  "2026-11-28-c2": {
-  "attempts": 0,
+  "attempts": 1,
   "slides": [
    {
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-c2_slide1.jpg",
@@ -2832,9 +2832,89 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Sylveon EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "error": "HTTP 500 on https://graph.facebook.com/v26.0/17841439102137781/media_publish -> OAuthException 2/None: An unexpected error has occurred. Please retry your request later.",
+  "error_at": "2026-11-29T00:01:41.492832+00:00"
  },
  "2026-11-28-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-11-28_2026-11-28-r3.jpg",
+  "render": {
+   "duration": 15.933333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 59,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 1.08,
+    "text": "Snivy"
+   },
+   {
+    "t0": 1.08,
+    "t1": 2.3,
+    "text": "is soaking up the sun..."
+   },
+   {
+    "t0": 2.3,
+    "t1": 3.669,
+    "text": "and judging you a little."
+   },
+   {
+    "t0": 3.969,
+    "t1": 5.229,
+    "text": "Handmade with care,"
+   },
+   {
+    "t0": 5.229,
+    "t1": 6.599,
+    "text": "holo from edge to edge,"
+   },
+   {
+    "t0": 6.599,
+    "t1": 7.531,
+    "text": "true-to-size."
+   },
+   {
+    "t0": 7.791,
+    "t1": 9.171,
+    "text": "Grab a second card"
+   },
+   {
+    "t0": 9.171,
+    "t1": 11.201,
+    "text": "and knock 25% off"
+   },
+   {
+    "t0": 11.201,
+    "t1": 12.761,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.061,
+    "t1": 14.921,
+    "text": "Slither over to my bio link."
+   }
+  ],
+  "rendered_at": "2026-11-29T00:02:50.517167+00:00",
+  "render_seconds": 69
  }
 }
