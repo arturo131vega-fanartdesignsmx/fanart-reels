@@ -13541,5 +13541,53 @@
   "reason": "Card prints a set number (13/95) and a (c) Pokemon/Nintendo line; rejected by eye (rule 1)",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "730_primarina_6": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 6",
+  "listing_id": 4628391926,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994600/730_Primarina_6.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Card prints a set number (13/95) and a (c)2017 Pokemon line; rejected by eye (rule 1). Matcher top 5 inliers",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_7": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 7",
+  "listing_id": 4628391926,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994602/730_Primarina_7.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_8": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 8",
+  "listing_id": 4628391926,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994604/730_Primarina_8.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_9": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 9",
+  "listing_id": 4628391926,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994605/730_Primarina_9.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
