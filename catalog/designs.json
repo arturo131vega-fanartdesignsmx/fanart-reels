@@ -13385,5 +13385,77 @@
   "reason": "Artwork not official (top match 4 inliers)",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "728_poplio_1": {
+  "pokemon": "Popplio",
+  "card_name": "Popplio 2 (file Poplio 1)",
+  "listing_id": 4628368786,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976627/728_Poplio_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Official artwork: Popplio sm1-39 (133 inliers; also TCG Pocket A3-046) — extended art of that card (official illustration widened to full art); kept out until Arturo decides on extended arts",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "728_poplio_2": {
+  "pokemon": "Popplio",
+  "card_name": "Popplio 3 (file Poplio 2)",
+  "listing_id": 4628368786,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976629/728_Poplio_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 3 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "728_popplio_1": {
+  "pokemon": "Popplio",
+  "card_name": "Popplio 1",
+  "listing_id": 4628368786,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976327/728_Popplio_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "729_brionne_1": {
+  "pokemon": "Brionne",
+  "card_name": "Brionne 1",
+  "listing_id": 4628368894,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976328/729_Brionne_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 3 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "729_brionne_2": {
+  "pokemon": "Brionne",
+  "card_name": "Brionne 2",
+  "listing_id": 4628368894,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976330/729_Brionne_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "729_brionne_3": {
+  "pokemon": "Brionne",
+  "card_name": "Brionne 3",
+  "listing_id": 4628368894,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976331/729_Brionne_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
