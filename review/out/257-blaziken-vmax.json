@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "257-blaziken-vmax",
+  "name": "257_Blaziken_VMAX",
+  "pokemon": "Blaziken",
+  "dex": 257,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788342/257_Blaziken_VMAX.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 36,
+  "ja": 11
+ },
+ "top": []
+}

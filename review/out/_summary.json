@@ -1,350 +1,122 @@
 {
- "656-froakie-1": {
-  "name": "656_Froakie_1",
+ "257-blaziken-1": {
+  "name": "257_Blaziken_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 24,
-   "ja": 12
+   "en": 36,
+   "ja": 11
   }
  },
- "656-froakie-2": {
-  "name": "656_Froakie_2",
+ "257-blaziken-2": {
+  "name": "257_Blaziken_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 24,
-   "ja": 12
+   "en": 36,
+   "ja": 11
   }
  },
- "656-froakie-3": {
-  "name": "656_Froakie_3",
+ "257-blaziken-3": {
+  "name": "257_Blaziken_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 24,
-   "ja": 12
+   "en": 36,
+   "ja": 11
   }
  },
- "657-frogadier-1": {
-  "name": "657_Frogadier_1",
+ "257-blaziken-vmax": {
+  "name": "257_Blaziken_VMAX",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 17,
-   "ja": 9
+   "en": 36,
+   "ja": 11
   }
  },
- "657-frogadier-2": {
-  "name": "657_Frogadier_2",
+ "257-mega-blaziken-1": {
+  "name": "257_Mega_Blaziken_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 17,
-   "ja": 9
+   "en": 36,
+   "ja": 11
   }
  },
- "657-frogadier-3": {
-  "name": "657_Frogadier_3",
+ "257-mega-blaziken-2": {
+  "name": "257_Mega_Blaziken_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 17,
-   "ja": 9
+   "en": 36,
+   "ja": 11
   }
  },
- "658-greninja-7": {
-  "name": "658_Greninja_7",
+ "257-mega-blaziken-3": {
+  "name": "257_Mega_Blaziken_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 48,
-   "ja": 26
+   "en": 36,
+   "ja": 11
   }
  },
- "658-greninja-1": {
-  "name": "658_Greninja_1",
+ "257-mega-blaziken-4": {
+  "name": "257_Mega_Blaziken_4",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 48,
-   "ja": 26
+   "en": 36,
+   "ja": 11
   }
  },
- "658-greninja-2": {
-  "name": "658_Greninja_2",
+ "257-mega-blaziken-5": {
+  "name": "257_Mega_Blaziken_5",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 48,
-   "ja": 26
+   "en": 36,
+   "ja": 11
   }
  },
- "658-greninja-shiny-1": {
-  "name": "658_Greninja_Shiny_1",
+ "257-mega-blaziken-shiny": {
+  "name": "257_Mega_Blaziken_Shiny",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-6": {
-  "name": "658_Greninja_6",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-5": {
-  "name": "658_Greninja_5",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-3": {
-  "name": "658_Greninja_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-4": {
-  "name": "658_Greninja_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-8": {
-  "name": "658_Greninja_8",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-shiny-2": {
-  "name": "658_Greninja_Shiny_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-shiny-3": {
-  "name": "658_Greninja_Shiny_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-tera-2": {
-  "name": "658_Greninja_Tera_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-tera-3": {
-  "name": "658_Greninja_Tera_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-greninja-tera-1": {
-  "name": "658_Greninja_Tera_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-ash-greninja-2": {
-  "name": "658_Ash_Greninja_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-ash-greninja-1": {
-  "name": "658_Ash_Greninja_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-4": {
-  "name": "658_Mega_Greninja_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-shiny-1": {
-  "name": "658_Mega_Greninja_Shiny_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-5": {
-  "name": "658_Mega_Greninja_5",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-gold": {
-  "name": "658_Mega_Greninja_Gold",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-1": {
-  "name": "658_Mega_Greninja_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-3": {
-  "name": "658_Mega_Greninja_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
-  }
- },
- "658-mega-greninja-2": {
-  "name": "658_Mega_Greninja_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 48,
-   "ja": 26
+   "en": 36,
+   "ja": 11
   }
  }
 }

@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "257-blaziken-2",
+  "name": "257_Blaziken_2",
+  "pokemon": "Blaziken",
+  "dex": 257,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788424/257_Blaziken_2.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 36,
+  "ja": 11
+ },
+ "top": []
+}
