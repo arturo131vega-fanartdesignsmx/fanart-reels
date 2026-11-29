@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "722-rowlet-2",
+  "name": "722_Rowlet_2",
+  "pokemon": "Rowlet",
+  "dex": 722,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929624/722_Rowlet_2.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 29,
+  "ja": 14
+ },
+ "top": []
+}

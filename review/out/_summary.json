@@ -1,122 +1,62 @@
 {
- "257-blaziken-1": {
-  "name": "257_Blaziken_1",
+ "722-rowlet-1": {
+  "name": "722_Rowlet_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 36,
-   "ja": 11
+   "en": 29,
+   "ja": 14
   }
  },
- "257-blaziken-2": {
-  "name": "257_Blaziken_2",
+ "722-rowlet-2": {
+  "name": "722_Rowlet_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 36,
-   "ja": 11
+   "en": 29,
+   "ja": 14
   }
  },
- "257-blaziken-3": {
-  "name": "257_Blaziken_3",
+ "722-rowlet-3": {
+  "name": "722_Rowlet_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 36,
-   "ja": 11
+   "en": 29,
+   "ja": 14
   }
  },
- "257-blaziken-vmax": {
-  "name": "257_Blaziken_VMAX",
+ "722-rowlet-4": {
+  "name": "722_Rowlet_4",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 36,
-   "ja": 11
+   "en": 29,
+   "ja": 14
   }
  },
- "257-mega-blaziken-1": {
-  "name": "257_Mega_Blaziken_1",
+ "722-rowlet-5": {
+  "name": "722_Rowlet_5",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 36,
-   "ja": 11
-  }
- },
- "257-mega-blaziken-2": {
-  "name": "257_Mega_Blaziken_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 36,
-   "ja": 11
-  }
- },
- "257-mega-blaziken-3": {
-  "name": "257_Mega_Blaziken_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 36,
-   "ja": 11
-  }
- },
- "257-mega-blaziken-4": {
-  "name": "257_Mega_Blaziken_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 36,
-   "ja": 11
-  }
- },
- "257-mega-blaziken-5": {
-  "name": "257_Mega_Blaziken_5",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 36,
-   "ja": 11
-  }
- },
- "257-mega-blaziken-shiny": {
-  "name": "257_Mega_Blaziken_Shiny",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 36,
-   "ja": 11
+   "en": 29,
+   "ja": 14
   }
  }
 }
