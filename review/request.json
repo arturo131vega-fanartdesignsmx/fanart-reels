@@ -1,25 +1,46 @@
 {
  "candidates": [
   {
-   "key": "726-torracat-1",
-   "name": "726_Torracat_1",
-   "pokemon": "Torracat",
-   "dex": 726,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938572/726_Torracat_1.jpg"
+   "key": "727-incineroar-1",
+   "name": "727_Incineroar_1",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974523/727_Incineroar_1.jpg"
   },
   {
-   "key": "726-torracat-2",
-   "name": "726_Torracat_2",
-   "pokemon": "Torracat",
-   "dex": 726,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938574/726_Torracat_2.jpg"
+   "key": "727-incineroar-2",
+   "name": "727_Incineroar_2",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974525/727_Incineroar_2.jpg"
   },
   {
-   "key": "726-torracat-3",
-   "name": "726_Torracat_3",
-   "pokemon": "Torracat",
-   "dex": 726,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938575/726_Torracat_3.jpg"
+   "key": "727-incineroar-3",
+   "name": "727_Incineroar_3",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974526/727_Incineroar_3.jpg"
+  },
+  {
+   "key": "727-incineroar-4",
+   "name": "727_Incineroar_4",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974528/727_Incineroar_4.jpg"
+  },
+  {
+   "key": "727-incineroar-5",
+   "name": "727_Incineroar_5",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974529/727_Incineroar_5.jpg"
+  },
+  {
+   "key": "727-incineroar-shiny-1",
+   "name": "727_Incineroar_Shiny_1",
+   "pokemon": "Incineroar",
+   "dex": 727,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974531/727_Incineroar_Shiny_1.jpg"
   }
  ],
  "retry": 0
