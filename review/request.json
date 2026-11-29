@@ -1,18 +1,53 @@
 {
  "candidates": [
   {
-   "key": "728-poplio-1",
-   "name": "728_Poplio_1",
-   "pokemon": "Popplio",
-   "dex": 728,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976627/728_Poplio_1.jpg"
+   "key": "730-primarina-1",
+   "name": "730_Primarina_1",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978703/730_Primarina_1.jpg"
   },
   {
-   "key": "728-poplio-2",
-   "name": "728_Poplio_2",
-   "pokemon": "Popplio",
-   "dex": 728,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976629/728_Poplio_2.jpg"
+   "key": "730-primarina-2",
+   "name": "730_Primarina_2",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978704/730_Primarina_2.jpg"
+  },
+  {
+   "key": "730-primarina-3",
+   "name": "730_Primarina_3",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978706/730_Primarina_3.jpg"
+  },
+  {
+   "key": "730-primarina-4",
+   "name": "730_Primarina_4",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978707/730_Primarina_4.jpg"
+  },
+  {
+   "key": "730-primarina-5",
+   "name": "730_Primarina_5",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978709/730_Primarina_5.jpg"
+  },
+  {
+   "key": "730-primarina-shiny-1",
+   "name": "730_Primarina_Shiny_1",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978711/730_Primarina_Shiny_1.jpg"
+  },
+  {
+   "key": "730-primarina-tera-1",
+   "name": "730_Primarina_Tera_1",
+   "pokemon": "Primarina",
+   "dex": 730,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978713/730_Primarina_Tera_1.jpg"
   }
  ],
  "retry": 0
