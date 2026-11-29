@@ -1,221 +1,206 @@
 {
- "650-chespin-1": {
-  "name": "650_Chespin_1",
-  "verdict": "ART_MATCH",
+ "653-fennekin-1": {
+  "name": "653_Fennekin_1",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "me04-087",
-   "lang": "en",
-   "name": "Chespin",
-   "pocket": false,
-   "inliers": 163,
-   "set": "Chaos Rising",
-   "illustrator": "Atsushi Furusawa",
-   "hp": 70,
-   "attacks": [
-    "Beat",
-    "Spike Sting"
-   ]
-  },
-  "official_cards_checked": 10,
-  "lookup": {
-   "en": 13,
-   "ja": 4
-  }
- },
- "650-chespin-2": {
-  "name": "650_Chespin_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "xy0-3",
-   "lang": "en",
-   "name": "Chespin",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 10,
-  "lookup": {
-   "en": 13,
-   "ja": 4
-  }
- },
- "650-chespin-3": {
-  "name": "650_Chespin_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "xy8-7",
-   "lang": "en",
-   "name": "Chespin",
-   "pocket": false,
-   "inliers": 289,
-   "set": "BREAKthrough",
-   "illustrator": "Megumi Mizutani",
-   "hp": 60,
-   "attacks": [
-    "Nosh",
-    "Seed Bomb"
-   ]
-  },
-  "official_cards_checked": 10,
-  "lookup": {
-   "en": 13,
-   "ja": 4
-  }
- },
- "651-quilladin-1": {
-  "name": "651_Quilladin_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me04-006",
-   "lang": "en",
-   "name": "Quilladin",
-   "pocket": false,
-   "inliers": 164,
-   "set": "Chaos Rising",
-   "illustrator": "Hideki Ishikawa",
-   "hp": 100,
-   "attacks": [
-    "Leafy Charge",
-    "Vine Whip"
-   ]
-  },
-  "official_cards_checked": 5,
-  "lookup": {
-   "en": 5,
-   "ja": 1
-  }
- },
- "651-quilladin-2": {
-  "name": "651_Quilladin_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "xy0-4",
-   "lang": "en",
-   "name": "Quilladin",
-   "pocket": false,
    "inliers": 0
   },
-  "official_cards_checked": 5,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 5,
-   "ja": 1
+   "en": 15,
+   "ja": 8
   }
  },
- "652-chesnaught-1": {
-  "name": "652_Chesnaught_1",
-  "verdict": "NO_ART_MATCH",
+ "653-fennekin-2": {
+  "name": "653_Fennekin_2",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "S12-009",
-   "lang": "ja",
-   "name": "ブリガロンV",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 11,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "652-chesnaught-2": {
-  "name": "652_Chesnaught_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "xy0-5",
-   "lang": "en",
-   "name": "Chesnaught",
-   "pocket": false,
    "inliers": 0
   },
-  "official_cards_checked": 11,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 10,
-   "ja": 3
+   "en": 15,
+   "ja": 8
   }
  },
- "652-chesnaught-3": {
-  "name": "652_Chesnaught_3",
-  "verdict": "NO_ART_MATCH",
+ "653-fennekin-3": {
+  "name": "653_Fennekin_3",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "xy0-5",
-   "lang": "en",
-   "name": "Chesnaught",
-   "pocket": false,
-   "inliers": 8
-  },
-  "official_cards_checked": 11,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "652-chesnaught-4": {
-  "name": "652_Chesnaught_4",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "swsh12-171",
-   "lang": "en",
-   "name": "Chesnaught V",
-   "pocket": false,
-   "inliers": 13,
-   "set": "Silver Tempest",
-   "illustrator": "N-DESIGN Inc.",
-   "hp": 230,
-   "attacks": [
-    "Touchdown"
-   ]
-  },
-  "official_cards_checked": 11,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "652-chesnaught-5": {
-  "name": "652_Chesnaught_5",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "me04-007",
-   "lang": "en",
-   "name": "Chesnaught",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 11,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "652-chesnaught-shiny-1": {
-  "name": "652_Chesnaught_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "S12-009",
-   "lang": "ja",
-   "name": "ブリガロンV",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 11,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "652-mega-chesnaught-1": {
-  "name": "652_Mega_Chesnaught_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "xy0-5",
-   "lang": "en",
-   "name": "Chesnaught",
-   "pocket": false,
    "inliers": 0
   },
-  "official_cards_checked": 11,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 10,
-   "ja": 3
+   "en": 15,
+   "ja": 8
+  }
+ },
+ "654-braixen-1": {
+  "name": "654_Braixen_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 13,
+   "ja": 10
+  }
+ },
+ "654-braixen-2": {
+  "name": "654_Braixen_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 13,
+   "ja": 10
+  }
+ },
+ "654-braixen-3": {
+  "name": "654_Braixen_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 13,
+   "ja": 10
+  }
+ },
+ "654-braixen-charizard-tag-team": {
+  "name": "654_Braixen_Charizard_Tag_Team",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 13,
+   "ja": 10
+  }
+ },
+ "655-delphox-1": {
+  "name": "655_Delphox_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-2": {
+  "name": "655_Delphox_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-3": {
+  "name": "655_Delphox_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-4": {
+  "name": "655_Delphox_4",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-5": {
+  "name": "655_Delphox_5",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-6": {
+  "name": "655_Delphox_6",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-delphox-shiny-1": {
+  "name": "655_Delphox_Shiny_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-mega-delphox-1": {
+  "name": "655_Mega_Delphox_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-mega-delphox-2": {
+  "name": "655_Mega_Delphox_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
+  }
+ },
+ "655-mega-delphox-3": {
+  "name": "655_Mega_Delphox_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": 12,
+   "ja": 7
   }
  }
 }

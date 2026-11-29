@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "653-fennekin-3",
+  "name": "653_Fennekin_3",
+  "pokemon": "Fennekin",
+  "dex": 653,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911893/653_Fennekin_3.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": []
+}

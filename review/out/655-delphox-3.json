@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "655-delphox-3",
+  "name": "655_Delphox_3",
+  "pokemon": "Delphox",
+  "dex": 655,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911907/655_Delphox_3.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 12,
+  "ja": 7
+ },
+ "top": []
+}

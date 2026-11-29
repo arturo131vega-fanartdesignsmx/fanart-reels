@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "654-braixen-1",
+  "name": "654_Braixen_1",
+  "pokemon": "Braixen",
+  "dex": 654,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911894/654_Braixen_1.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 13,
+  "ja": 10
+ },
+ "top": []
+}
