@@ -13241,5 +13241,41 @@
   "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "725_litten_1": {
+  "pokemon": "Litten",
+  "card_name": "Litten 1",
+  "listing_id": 4628070231,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937356/725_Litten_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "725_litten_2": {
+  "pokemon": "Litten",
+  "card_name": "Litten 2",
+  "listing_id": 4628070231,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937358/725_Litten_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "725_litten_3": {
+  "pokemon": "Litten",
+  "card_name": "Litten 3",
+  "listing_id": 4628070231,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937359/725_Litten_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
