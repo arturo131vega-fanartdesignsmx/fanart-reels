@@ -1,25 +1,25 @@
 {
  "candidates": [
   {
-   "key": "725-litten-1",
-   "name": "725_Litten_1",
-   "pokemon": "Litten",
-   "dex": 725,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937356/725_Litten_1.jpg"
+   "key": "726-torracat-1",
+   "name": "726_Torracat_1",
+   "pokemon": "Torracat",
+   "dex": 726,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938572/726_Torracat_1.jpg"
   },
   {
-   "key": "725-litten-2",
-   "name": "725_Litten_2",
-   "pokemon": "Litten",
-   "dex": 725,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937358/725_Litten_2.jpg"
+   "key": "726-torracat-2",
+   "name": "726_Torracat_2",
+   "pokemon": "Torracat",
+   "dex": 726,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938574/726_Torracat_2.jpg"
   },
   {
-   "key": "725-litten-3",
-   "name": "725_Litten_3",
-   "pokemon": "Litten",
-   "dex": 725,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937359/725_Litten_3.jpg"
+   "key": "726-torracat-3",
+   "name": "726_Torracat_3",
+   "pokemon": "Torracat",
+   "dex": 726,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938575/726_Torracat_3.jpg"
   }
  ],
  "retry": 0
