@@ -1,208 +1,74 @@
 {
  "candidates": [
   {
-   "key": "656-froakie-1",
-   "name": "656_Froakie_1",
-   "pokemon": "Froakie",
-   "dex": 656,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921635/656_Froakie_1.jpg"
+   "key": "257-blaziken-1",
+   "name": "257_Blaziken_1",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788277/257_Blaziken_1.jpg"
   },
   {
-   "key": "656-froakie-2",
-   "name": "656_Froakie_2",
-   "pokemon": "Froakie",
-   "dex": 656,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921637/656_Froakie_2.jpg"
+   "key": "257-blaziken-2",
+   "name": "257_Blaziken_2",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788424/257_Blaziken_2.jpg"
   },
   {
-   "key": "656-froakie-3",
-   "name": "656_Froakie_3",
-   "pokemon": "Froakie",
-   "dex": 656,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921639/656_Froakie_3.jpg"
+   "key": "257-blaziken-3",
+   "name": "257_Blaziken_3",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788389/257_Blaziken_3.jpg"
   },
   {
-   "key": "657-frogadier-1",
-   "name": "657_Frogadier_1",
-   "pokemon": "Frogadier",
-   "dex": 657,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921640/657_Frogadier_1.jpg"
+   "key": "257-blaziken-vmax",
+   "name": "257_Blaziken_VMAX",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788342/257_Blaziken_VMAX.jpg"
   },
   {
-   "key": "657-frogadier-2",
-   "name": "657_Frogadier_2",
-   "pokemon": "Frogadier",
-   "dex": 657,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921642/657_Frogadier_2.jpg"
+   "key": "257-mega-blaziken-1",
+   "name": "257_Mega_Blaziken_1",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788209/257_Mega_Blaziken_1.jpg"
   },
   {
-   "key": "657-frogadier-3",
-   "name": "657_Frogadier_3",
-   "pokemon": "Frogadier",
-   "dex": 657,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921644/657_Frogadier_3.jpg"
+   "key": "257-mega-blaziken-2",
+   "name": "257_Mega_Blaziken_2",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788098/257_Mega_Blaziken_2.jpg"
   },
   {
-   "key": "658-greninja-7",
-   "name": "658_Greninja_7",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921661/658_Greninja_7.jpg"
+   "key": "257-mega-blaziken-3",
+   "name": "257_Mega_Blaziken_3",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787844/257_Mega_Blaziken_3.jpg"
   },
   {
-   "key": "658-greninja-1",
-   "name": "658_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921649/658_Greninja_1.jpg"
+   "key": "257-mega-blaziken-4",
+   "name": "257_Mega_Blaziken_4",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787890/257_Mega_Blaziken_4.jpg"
   },
   {
-   "key": "658-greninja-2",
-   "name": "658_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921650/658_Greninja_2.jpg"
+   "key": "257-mega-blaziken-5",
+   "name": "257_Mega_Blaziken_5",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787931/257_Mega_Blaziken_5.jpg"
   },
   {
-   "key": "658-greninja-shiny-1",
-   "name": "658_Greninja_Shiny_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921664/658_Greninja_Shiny_1.jpg"
-  },
-  {
-   "key": "658-greninja-6",
-   "name": "658_Greninja_6",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921660/658_Greninja_6.jpg"
-  },
-  {
-   "key": "658-greninja-5",
-   "name": "658_Greninja_5",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921658/658_Greninja_5.jpg"
-  },
-  {
-   "key": "658-greninja-3",
-   "name": "658_Greninja_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921655/658_Greninja_3.jpg"
-  },
-  {
-   "key": "658-greninja-4",
-   "name": "658_Greninja_4",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921656/658_Greninja_4.jpg"
-  },
-  {
-   "key": "658-greninja-8",
-   "name": "658_Greninja_8",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921663/658_Greninja_8.jpg"
-  },
-  {
-   "key": "658-greninja-shiny-2",
-   "name": "658_Greninja_Shiny_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921665/658_Greninja_Shiny_2.jpg"
-  },
-  {
-   "key": "658-greninja-shiny-3",
-   "name": "658_Greninja_Shiny_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921667/658_Greninja_Shiny_3.jpg"
-  },
-  {
-   "key": "658-greninja-tera-2",
-   "name": "658_Greninja_Tera_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921672/658_Greninja_Tera_2.jpg"
-  },
-  {
-   "key": "658-greninja-tera-3",
-   "name": "658_Greninja_Tera_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921674/658_Greninja_Tera_3.jpg"
-  },
-  {
-   "key": "658-greninja-tera-1",
-   "name": "658_Greninja_Tera_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921668/658_Greninja_Tera_1.jpg"
-  },
-  {
-   "key": "658-ash-greninja-2",
-   "name": "658_Ash_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg"
-  },
-  {
-   "key": "658-ash-greninja-1",
-   "name": "658_Ash_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921645/658_Ash_Greninja_1.jpg"
-  },
-  {
-   "key": "658-mega-greninja-4",
-   "name": "658_Mega_Greninja_4",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921680/658_Mega_Greninja_4.jpg"
-  },
-  {
-   "key": "658-mega-greninja-shiny-1",
-   "name": "658_Mega_Greninja_Shiny_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921685/658_Mega_Greninja_Shiny_1.jpg"
-  },
-  {
-   "key": "658-mega-greninja-5",
-   "name": "658_Mega_Greninja_5",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921681/658_Mega_Greninja_5.jpg"
-  },
-  {
-   "key": "658-mega-greninja-gold",
-   "name": "658_Mega_Greninja_Gold",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921683/658_Mega_Greninja_Gold.jpg"
-  },
-  {
-   "key": "658-mega-greninja-1",
-   "name": "658_Mega_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921675/658_Mega_Greninja_1.jpg"
-  },
-  {
-   "key": "658-mega-greninja-3",
-   "name": "658_Mega_Greninja_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921678/658_Mega_Greninja_3.jpg"
-  },
-  {
-   "key": "658-mega-greninja-2",
-   "name": "658_Mega_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921677/658_Mega_Greninja_2.jpg"
+   "key": "257-mega-blaziken-shiny",
+   "name": "257_Mega_Blaziken_Shiny",
+   "pokemon": "Blaziken",
+   "dex": 257,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788020/257_Mega_Blaziken_Shiny.jpg"
   }
- ],
- "retry": 1
+ ]
 }
