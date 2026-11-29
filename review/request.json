@@ -1,39 +1,25 @@
 {
  "candidates": [
   {
-   "key": "722-rowlet-1",
-   "name": "722_Rowlet_1",
-   "pokemon": "Rowlet",
-   "dex": 722,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929623/722_Rowlet_1.jpg"
+   "key": "723-dartrix-1",
+   "name": "723_Dartrix_1",
+   "pokemon": "Dartrix",
+   "dex": 723,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930556/723_Dartrix_1.jpg"
   },
   {
-   "key": "722-rowlet-2",
-   "name": "722_Rowlet_2",
-   "pokemon": "Rowlet",
-   "dex": 722,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929624/722_Rowlet_2.jpg"
+   "key": "723-dartrix-2",
+   "name": "723_Dartrix_2",
+   "pokemon": "Dartrix",
+   "dex": 723,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930558/723_Dartrix_2.jpg"
   },
   {
-   "key": "722-rowlet-3",
-   "name": "722_Rowlet_3",
-   "pokemon": "Rowlet",
-   "dex": 722,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929626/722_Rowlet_3.jpg"
-  },
-  {
-   "key": "722-rowlet-4",
-   "name": "722_Rowlet_4",
-   "pokemon": "Rowlet",
-   "dex": 722,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg"
-  },
-  {
-   "key": "722-rowlet-5",
-   "name": "722_Rowlet_5",
-   "pokemon": "Rowlet",
-   "dex": 722,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929629/722_Rowlet_5.jpg"
+   "key": "723-dartrix-3",
+   "name": "723_Dartrix_3",
+   "pokemon": "Dartrix",
+   "dex": 723,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795930560/723_Dartrix_3.jpg"
   }
  ],
  "retry": 0
