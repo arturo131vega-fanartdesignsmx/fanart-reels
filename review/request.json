@@ -1,88 +1,123 @@
 {
  "candidates": [
   {
-   "key": "650-chespin-1",
-   "name": "650_Chespin_1",
-   "pokemon": "Chespin",
-   "dex": 650,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846454/650_Chespin_1.jpg"
+   "key": "653-fennekin-1",
+   "name": "653_Fennekin_1",
+   "pokemon": "Fennekin",
+   "dex": 653,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911889/653_Fennekin_1.jpg"
   },
   {
-   "key": "650-chespin-2",
-   "name": "650_Chespin_2",
-   "pokemon": "Chespin",
-   "dex": 650,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846455/650_Chespin_2.jpg"
+   "key": "653-fennekin-2",
+   "name": "653_Fennekin_2",
+   "pokemon": "Fennekin",
+   "dex": 653,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911891/653_Fennekin_2.jpg"
   },
   {
-   "key": "650-chespin-3",
-   "name": "650_Chespin_3",
-   "pokemon": "Chespin",
-   "dex": 650,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846457/650_Chespin_3.jpg"
+   "key": "653-fennekin-3",
+   "name": "653_Fennekin_3",
+   "pokemon": "Fennekin",
+   "dex": 653,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911893/653_Fennekin_3.jpg"
   },
   {
-   "key": "651-quilladin-1",
-   "name": "651_Quilladin_1",
-   "pokemon": "Quilladin",
-   "dex": 651,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846458/651_Quilladin_1.jpg"
+   "key": "654-braixen-1",
+   "name": "654_Braixen_1",
+   "pokemon": "Braixen",
+   "dex": 654,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911894/654_Braixen_1.jpg"
   },
   {
-   "key": "651-quilladin-2",
-   "name": "651_Quilladin_2",
-   "pokemon": "Quilladin",
-   "dex": 651,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846460/651_Quilladin_2.jpg"
+   "key": "654-braixen-2",
+   "name": "654_Braixen_2",
+   "pokemon": "Braixen",
+   "dex": 654,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911896/654_Braixen_2.jpg"
   },
   {
-   "key": "652-chesnaught-1",
-   "name": "652_Chesnaught_1",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846461/652_Chesnaught_1.jpg"
+   "key": "654-braixen-3",
+   "name": "654_Braixen_3",
+   "pokemon": "Braixen",
+   "dex": 654,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911898/654_Braixen_3.jpg"
   },
   {
-   "key": "652-chesnaught-2",
-   "name": "652_Chesnaught_2",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846463/652_Chesnaught_2.jpg"
+   "key": "654-braixen-charizard-tag-team",
+   "name": "654_Braixen_Charizard_Tag_Team",
+   "pokemon": "Braixen",
+   "dex": 654,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911900/654_Braixen_Charizard_Tag_Team.jpg"
   },
   {
-   "key": "652-chesnaught-3",
-   "name": "652_Chesnaught_3",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846467/652_Chesnaught_3.jpg"
+   "key": "655-delphox-1",
+   "name": "655_Delphox_1",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911901/655_Delphox_1.jpg"
   },
   {
-   "key": "652-chesnaught-4",
-   "name": "652_Chesnaught_4",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846468/652_Chesnaught_4.jpg"
+   "key": "655-delphox-2",
+   "name": "655_Delphox_2",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911903/655_Delphox_2.jpg"
   },
   {
-   "key": "652-chesnaught-5",
-   "name": "652_Chesnaught_5",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846470/652_Chesnaught_5.jpg"
+   "key": "655-delphox-3",
+   "name": "655_Delphox_3",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911907/655_Delphox_3.jpg"
   },
   {
-   "key": "652-chesnaught-shiny-1",
-   "name": "652_Chesnaught_Shiny_1",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846471/652_Chesnaught_Shiny_1.jpg"
+   "key": "655-delphox-4",
+   "name": "655_Delphox_4",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911908/655_Delphox_4.jpg"
   },
   {
-   "key": "652-mega-chesnaught-1",
-   "name": "652_Mega_Chesnaught_1",
-   "pokemon": "Chesnaught",
-   "dex": 652,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846473/652_Mega_Chesnaught_1.jpg"
+   "key": "655-delphox-5",
+   "name": "655_Delphox_5",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911911/655_Delphox_5.jpg"
+  },
+  {
+   "key": "655-delphox-6",
+   "name": "655_Delphox_6",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911913/655_Delphox_6.jpg"
+  },
+  {
+   "key": "655-delphox-shiny-1",
+   "name": "655_Delphox_Shiny_1",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911914/655_Delphox_Shiny_1.jpg"
+  },
+  {
+   "key": "655-mega-delphox-1",
+   "name": "655_Mega_Delphox_1",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911917/655_Mega_Delphox_1.jpg"
+  },
+  {
+   "key": "655-mega-delphox-2",
+   "name": "655_Mega_Delphox_2",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911919/655_Mega_Delphox_2.jpg"
+  },
+  {
+   "key": "655-mega-delphox-3",
+   "name": "655_Mega_Delphox_3",
+   "pokemon": "Delphox",
+   "dex": 655,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795911921/655_Mega_Delphox_3.jpg"
   }
  ]
 }
