@@ -2833,8 +2833,16 @@
     "alt": "More handmade holographic Pokémon proxy cards like Sylveon EX from Fanart Designs MX"
    }
   ],
-  "error": "HTTP 500 on https://graph.facebook.com/v26.0/17841439102137781/media_publish -> OAuthException 2/None: An unexpected error has occurred. Please retry your request later.",
-  "error_at": "2026-11-29T00:01:41.492832+00:00"
+  "error_at": "2026-11-29T00:01:41.492832+00:00",
+  "ig": {
+   "media_id": "18123065042076366",
+   "permalink": "https://www.instagram.com/p/DgTjOLsAABF/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122123985405449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122123985405449530"
+  },
+  "done": "2026-11-29T00:32:58.452749+00:00"
  },
  "2026-11-28-r3": {
   "attempts": 0,
