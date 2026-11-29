@@ -1,122 +1,38 @@
 {
- "724-decidueye-1": {
-  "name": "724_Decidueye_1",
+ "725-litten-1": {
+  "name": "725_Litten_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 19,
+   "ja": 11
   }
  },
- "724-decidueye-2": {
-  "name": "724_Decidueye_2",
+ "725-litten-2": {
+  "name": "725_Litten_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 19,
+   "ja": 11
   }
  },
- "724-decidueye-3": {
-  "name": "724_Decidueye_3",
+ "725-litten-3": {
+  "name": "725_Litten_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-4": {
-  "name": "724_Decidueye_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-shiny-1": {
-  "name": "724_Decidueye_Shiny_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-1": {
-  "name": "724_Decidueye_Hisui_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-2": {
-  "name": "724_Decidueye_Hisui_2",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-3": {
-  "name": "724_Decidueye_Hisui_3",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-4": {
-  "name": "724_Decidueye_Hisui_4",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-shiny-1": {
-  "name": "724_Decidueye_Hisui_Shiny_1",
-  "verdict": "NO_OFFICIAL_DATA",
-  "best": {
-   "inliers": 0
-  },
-  "official_cards_checked": 0,
-  "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 19,
+   "ja": 11
   }
  }
 }

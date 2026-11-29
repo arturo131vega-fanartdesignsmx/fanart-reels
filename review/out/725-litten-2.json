@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "725-litten-2",
+  "name": "725_Litten_2",
+  "pokemon": "Litten",
+  "dex": 725,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795937358/725_Litten_2.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 19,
+  "ja": 11
+ },
+ "top": []
+}
