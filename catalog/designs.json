@@ -13277,5 +13277,41 @@
   "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "726_torracat_1": {
+  "pokemon": "Torracat",
+  "card_name": "Torracat 1",
+  "listing_id": 4628089632,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938572/726_Torracat_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "726_torracat_2": {
+  "pokemon": "Torracat",
+  "card_name": "Torracat 2",
+  "listing_id": 4628089632,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938574/726_Torracat_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "726_torracat_3": {
+  "pokemon": "Torracat",
+  "card_name": "Torracat 3",
+  "listing_id": 4628089632,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938575/726_Torracat_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "needs_check",
+  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
