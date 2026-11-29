@@ -13457,5 +13457,89 @@
   "reason": "Artwork not official (top match 4 inliers)",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "730_primarina_2": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 2",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978704/730_Primarina_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-088 Primarina ex, 17 inliers, same art by eye), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "730_primarina_shiny_1": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina Shiny 1",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978711/730_Primarina_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork (A3b-088 Primarina ex), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "730_primarina_3": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 3",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978706/730_Primarina_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-080 Primarina ex, 83 inliers), not a physical card",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "730_primarina_4": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 4",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978707/730_Primarina_4.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Official artwork: Primarina me05-088 (52 inliers, same illustration and crop by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_1": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 1",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978703/730_Primarina_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 3 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_5": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina 5",
+  "listing_id": 4628391800,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978709/730_Primarina_5.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "730_primarina_tera_1": {
+  "pokemon": "Primarina",
+  "card_name": "Primarina Tera 1",
+  "listing_id": 4628391926,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978713/730_Primarina_Tera_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Card prints a set number (13/95) and a (c) Pokemon/Nintendo line; rejected by eye (rule 1)",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
