@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "730-primarina-4",
+  "name": "730_Primarina_4",
+  "pokemon": "Primarina",
+  "dex": 730,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978707/730_Primarina_4.jpg"
+ },
+ "official_cards_checked": 12,
+ "lookup": {
+  "en": 12,
+  "ja": 6
+ },
+ "top": [
+  {
+   "id": "me05-088",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 52,
+   "set": "Pitch Black",
+   "illustrator": "satoma",
+   "hp": 150,
+   "attacks": [
+    "Aqua Return"
+   ]
+  },
+  {
+   "id": "sm8-67",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A3b-088",
+   "lang": "en",
+   "name": "Primarina ex",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "me05-020",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

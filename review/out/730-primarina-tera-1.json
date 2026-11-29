@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "730-primarina-tera-1",
+  "name": "730_Primarina_Tera_1",
+  "pokemon": "Primarina",
+  "dex": 730,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978713/730_Primarina_Tera_1.jpg"
+ },
+ "official_cards_checked": 12,
+ "lookup": {
+  "en": 12,
+  "ja": 6
+ },
+ "top": [
+  {
+   "id": "A3-048",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": true,
+   "inliers": 12,
+   "set": "Celestial Guardians",
+   "illustrator": "Kagemaru Himeno",
+   "hp": 140,
+   "attacks": [
+    "Surf"
+   ]
+  },
+  {
+   "id": "me05-020",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "A3b-024",
+   "lang": "en",
+   "name": "Primarina ex",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "sm8-67",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

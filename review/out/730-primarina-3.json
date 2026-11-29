@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "730-primarina-3",
+  "name": "730_Primarina_3",
+  "pokemon": "Primarina",
+  "dex": 730,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978706/730_Primarina_3.jpg"
+ },
+ "official_cards_checked": 12,
+ "lookup": {
+  "en": 12,
+  "ja": 6
+ },
+ "top": [
+  {
+   "id": "A3b-080",
+   "lang": "en",
+   "name": "Primarina ex",
+   "pocket": true,
+   "inliers": 83,
+   "set": "Eevee Grove",
+   "illustrator": "PLANETA CG Works",
+   "hp": 180,
+   "attacks": [
+    "Hydro Pump",
+    "Sparkling Aria"
+   ]
+  },
+  {
+   "id": "sm1-41",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sm2-149",
+   "lang": "en",
+   "name": "Primarina GX",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "B1-320",
+   "lang": "en",
+   "name": "Primarina ex",
+   "pocket": true,
+   "inliers": 3
+  }
+ ]
+}
