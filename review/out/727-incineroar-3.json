@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "727-incineroar-3",
+  "name": "727_Incineroar_3",
+  "pokemon": "Incineroar",
+  "dex": 727,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974526/727_Incineroar_3.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 18,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swsh3.5-8",
+   "lang": "en",
+   "name": "Incineroar V",
+   "pocket": false,
+   "inliers": 31,
+   "set": "Champion's Path",
+   "illustrator": "Kouki Saitou",
+   "hp": 220,
+   "attacks": [
+    "Grand Flame",
+    "Flare Blitzer"
+   ]
+  },
+  {
+   "id": "A3b-013",
+   "lang": "en",
+   "name": "Incineroar",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sm1-26",
+   "lang": "en",
+   "name": "Incineroar",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "sm9-188",
+   "lang": "en",
+   "name": "Incineroar GX",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

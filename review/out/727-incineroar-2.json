@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "727-incineroar-2",
+  "name": "727_Incineroar_2",
+  "pokemon": "Incineroar",
+  "dex": 727,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974525/727_Incineroar_2.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 18,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A3-182",
+   "lang": "en",
+   "name": "Incineroar ex",
+   "pocket": true,
+   "inliers": 162,
+   "set": "Celestial Guardians",
+   "illustrator": "PLANETA Tsuji",
+   "hp": 180,
+   "attacks": [
+    "Fire Fang",
+    "Scar-Charged Smash"
+   ]
+  },
+  {
+   "id": "B1-318",
+   "lang": "en",
+   "name": "Incineroar ex",
+   "pocket": true,
+   "inliers": 21,
+   "set": "Mega Rising",
+   "illustrator": "PLANETA CG Works",
+   "hp": 180,
+   "attacks": [
+    "Fire Fang",
+    "Scar-Charged Smash"
+   ]
+  },
+  {
+   "id": "swsh3.5-8",
+   "lang": "en",
+   "name": "Incineroar V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm2-147",
+   "lang": "en",
+   "name": "Incineroar GX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

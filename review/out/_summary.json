@@ -1,38 +1,126 @@
 {
- "726-torracat-1": {
-  "name": "726_Torracat_1",
-  "verdict": "NO_OFFICIAL_DATA",
+ "727-incineroar-1": {
+  "name": "727_Incineroar_1",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "A3-200",
+   "lang": "en",
+   "name": "Incineroar ex",
+   "pocket": true,
+   "inliers": 99,
+   "set": "Celestial Guardians",
+   "illustrator": "Kazumasa Yasukuni",
+   "hp": 180,
+   "attacks": [
+    "Fire Fang",
+    "Scar-Charged Smash"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": 9,
-   "ja": 8
+   "en": 18,
+   "ja": 14
   }
  },
- "726-torracat-2": {
-  "name": "726_Torracat_2",
-  "verdict": "NO_OFFICIAL_DATA",
+ "727-incineroar-2": {
+  "name": "727_Incineroar_2",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "A3-182",
+   "lang": "en",
+   "name": "Incineroar ex",
+   "pocket": true,
+   "inliers": 162,
+   "set": "Celestial Guardians",
+   "illustrator": "PLANETA Tsuji",
+   "hp": 180,
+   "attacks": [
+    "Fire Fang",
+    "Scar-Charged Smash"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": 9,
-   "ja": 8
+   "en": 18,
+   "ja": 14
   }
  },
- "726-torracat-3": {
-  "name": "726_Torracat_3",
-  "verdict": "NO_OFFICIAL_DATA",
+ "727-incineroar-3": {
+  "name": "727_Incineroar_3",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh3.5-8",
+   "lang": "en",
+   "name": "Incineroar V",
+   "pocket": false,
+   "inliers": 31,
+   "set": "Champion's Path",
+   "illustrator": "Kouki Saitou",
+   "hp": 220,
+   "attacks": [
+    "Grand Flame",
+    "Flare Blitzer"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": 9,
-   "ja": 8
+   "en": 18,
+   "ja": 14
+  }
+ },
+ "727-incineroar-4": {
+  "name": "727_Incineroar_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A3b-013",
+   "lang": "en",
+   "name": "Incineroar",
+   "pocket": true,
+   "inliers": 5
+  },
+  "official_cards_checked": 18,
+  "lookup": {
+   "en": 18,
+   "ja": 14
+  }
+ },
+ "727-incineroar-5": {
+  "name": "727_Incineroar_5",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm1-27",
+   "lang": "en",
+   "name": "Incineroar GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 18,
+  "lookup": {
+   "en": 18,
+   "ja": 14
+  }
+ },
+ "727-incineroar-shiny-1": {
+  "name": "727_Incineroar_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3-200",
+   "lang": "en",
+   "name": "Incineroar ex",
+   "pocket": true,
+   "inliers": 66,
+   "set": "Celestial Guardians",
+   "illustrator": "Kazumasa Yasukuni",
+   "hp": 180,
+   "attacks": [
+    "Fire Fang",
+    "Scar-Charged Smash"
+   ]
+  },
+  "official_cards_checked": 18,
+  "lookup": {
+   "en": 18,
+   "ja": 14
   }
  }
 }

@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "727-incineroar-4",
+  "name": "727_Incineroar_4",
+  "pokemon": "Incineroar",
+  "dex": 727,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974528/727_Incineroar_4.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 18,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A3b-013",
+   "lang": "en",
+   "name": "Incineroar",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "sm9-188",
+   "lang": "en",
+   "name": "Incineroar GX",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh3.5-8",
+   "lang": "en",
+   "name": "Incineroar V",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sm1-26",
+   "lang": "en",
+   "name": "Incineroar",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}
