@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "730-primarina-7",
+  "name": "730_Primarina_7",
+  "pokemon": "Primarina",
+  "dex": 730,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994602/730_Primarina_7.jpg"
+ },
+ "official_cards_checked": 12,
+ "lookup": {
+  "en": 12,
+  "ja": 6
+ },
+ "top": [
+  {
+   "id": "A3b-024",
+   "lang": "en",
+   "name": "Primarina ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "smp-SM39",
+   "lang": "en",
+   "name": "Primarina GX",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "me05-020",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sm1-41",
+   "lang": "en",
+   "name": "Primarina",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}
