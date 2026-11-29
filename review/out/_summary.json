@@ -1,38 +1,38 @@
 {
- "725-litten-1": {
-  "name": "725_Litten_1",
+ "726-torracat-1": {
+  "name": "726_Torracat_1",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 19,
-   "ja": 11
+   "en": 9,
+   "ja": 8
   }
  },
- "725-litten-2": {
-  "name": "725_Litten_2",
+ "726-torracat-2": {
+  "name": "726_Torracat_2",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 19,
-   "ja": 11
+   "en": 9,
+   "ja": 8
   }
  },
- "725-litten-3": {
-  "name": "725_Litten_3",
+ "726-torracat-3": {
+  "name": "726_Torracat_3",
   "verdict": "NO_OFFICIAL_DATA",
   "best": {
    "inliers": 0
   },
   "official_cards_checked": 0,
   "lookup": {
-   "en": 19,
-   "ja": 11
+   "en": 9,
+   "ja": 8
   }
  }
 }

@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "726-torracat-1",
+  "name": "726_Torracat_1",
+  "pokemon": "Torracat",
+  "dex": 726,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795938572/726_Torracat_1.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": 9,
+  "ja": 8
+ },
+ "top": []
+}
