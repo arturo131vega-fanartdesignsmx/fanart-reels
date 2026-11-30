@@ -1,32 +1,25 @@
 {
  "candidates": [
   {
-   "key": "730-primarina-6",
-   "name": "730_Primarina_6",
-   "pokemon": "Primarina",
-   "dex": 730,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994600/730_Primarina_6.jpg"
+   "key": "810-grookey-1",
+   "name": "810_Grookey_1",
+   "pokemon": "Grookey",
+   "dex": 810,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002384/810_Grookey_1.jpg"
   },
   {
-   "key": "730-primarina-7",
-   "name": "730_Primarina_7",
-   "pokemon": "Primarina",
-   "dex": 730,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994602/730_Primarina_7.jpg"
+   "key": "810-grookey-2",
+   "name": "810_Grookey_2",
+   "pokemon": "Grookey",
+   "dex": 810,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002386/810_Grookey_2.jpg"
   },
   {
-   "key": "730-primarina-8",
-   "name": "730_Primarina_8",
-   "pokemon": "Primarina",
-   "dex": 730,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994604/730_Primarina_8.jpg"
-  },
-  {
-   "key": "730-primarina-9",
-   "name": "730_Primarina_9",
-   "pokemon": "Primarina",
-   "dex": 730,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994605/730_Primarina_9.jpg"
+   "key": "810-grookey-3",
+   "name": "810_Grookey_3",
+   "pokemon": "Grookey",
+   "dex": 810,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002387/810_Grookey_3.jpg"
   }
  ],
  "retry": 0
