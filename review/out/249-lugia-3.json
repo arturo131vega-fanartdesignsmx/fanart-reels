@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "249-lugia-3",
+  "name": "249_Lugia_3",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640532/249_Lugia_3.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "sm8-159",
+   "lang": "en",
+   "name": "Lugia GX",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "swsh12-138",
+   "lang": "en",
+   "name": "Lugia V",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv08.5-082",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "hgss1-114",
+   "lang": "en",
+   "name": "Lugia LEGEND",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "249-lugia-2",
+  "name": "249_Lugia_2",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640345/249_Lugia_2.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "swsh3-140",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh12-202",
+   "lang": "en",
+   "name": "Lugia VSTAR",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "hgssp-HGSS02",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

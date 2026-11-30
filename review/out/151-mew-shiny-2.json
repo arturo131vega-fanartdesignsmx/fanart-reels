@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "151-mew-shiny-2",
+  "name": "151_Mew_Shiny_2",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450395/151_Mew_Shiny_2.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "sv04.5-232",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 119,
+   "set": "Paldean Fates",
+   "illustrator": "USGMEN",
+   "hp": 180,
+   "attacks": [
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "SV4a-347",
+   "lang": "ja",
+   "name": "ミュウex",
+   "pocket": false,
+   "inliers": 69,
+   "set": "シャイニートレジャーex",
+   "illustrator": "USGMEN",
+   "hp": 180,
+   "attacks": [
+    "ゲノムハック"
+   ]
+  },
+  {
+   "id": "bw4-54",
+   "lang": "en",
+   "name": "Mewtwo-EX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh8-114",
+   "lang": "en",
+   "name": "Mew VMAX",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

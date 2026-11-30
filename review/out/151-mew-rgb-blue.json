@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-rgb-blue",
+  "name": "151_Mew_RGB_Blue",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450627/151_Mew_RGB_Blue.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "ecard1-55",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "basep-9",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ru1-10",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

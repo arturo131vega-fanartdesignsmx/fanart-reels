@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "249-lugia-shiny-2",
+  "name": "249_Lugia_Shiny_2",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640363/249_Lugia_Shiny_2.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 45,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  {
+   "id": "xy10-79",
+   "lang": "en",
+   "name": "Lugia BREAK",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A4-149",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "B2-232",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

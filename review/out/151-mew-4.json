@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "151-mew-4",
+  "name": "151_Mew_4",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450438/151_Mew_4.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "A1-283",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": true,
+   "inliers": 40,
+   "set": "Genetic Apex",
+   "illustrator": "Amelicart",
+   "hp": 60,
+   "attacks": [
+    "Psy Report"
+   ]
+  },
+  {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ru1-10",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ex12-10",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

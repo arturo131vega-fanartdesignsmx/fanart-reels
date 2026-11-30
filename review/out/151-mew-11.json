@@ -1,0 +1,57 @@
+{
+ "candidate": {
+  "key": "151-mew-11",
+  "name": "151_Mew_11",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450526/151_Mew_11.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "A1a-031",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": true,
+   "inliers": 148,
+   "set": "Mythical Island",
+   "illustrator": "Saya Tsuruta",
+   "hp": 60,
+   "attacks": [
+    "Psy Report"
+   ]
+  },
+  {
+   "id": "xyp-XY192",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 139,
+   "set": "XY Black Star Promos",
+   "illustrator": "Kouki Saitou",
+   "hp": 70,
+   "attacks": [
+    "Clairvoyance",
+    "Psychic"
+   ]
+  },
+  {
+   "id": "ecard1-19",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "si1-1",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

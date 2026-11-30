@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "151-mew-shiny-3",
+  "name": "151_Mew_Shiny_3",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450583/151_Mew_Shiny_3.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "30th-152",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 47,
+   "set": "30th Celebration",
+   "illustrator": "Kuroimori",
+   "hp": 160,
+   "attacks": [
+    "Teleportation Burst"
+   ]
+  },
+  {
+   "id": "bwp-BW98",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "ru1-10",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-010",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": true,
+   "inliers": 5
+  }
+ ]
+}

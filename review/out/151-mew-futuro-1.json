@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "151-mew-futuro-1",
+  "name": "151_Mew_Futuro_1",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450389/151_Mew_Futuro_1.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "30th-158",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 72,
+   "set": "30th Celebration",
+   "illustrator": "YOSHIROTTEN",
+   "hp": 160,
+   "attacks": [
+    "Teleportation Burst"
+   ]
+  },
+  {
+   "id": "swshp-SWSH161",
+   "lang": "en",
+   "name": "Mewtwo V-UNION",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh9-056",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv04-058",
+   "lang": "en",
+   "name": "Mewtwo ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

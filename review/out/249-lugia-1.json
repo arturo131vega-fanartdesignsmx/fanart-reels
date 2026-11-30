@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "249-lugia-1",
+  "name": "249_Lugia_1",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640588/249_Lugia_1.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "xyp-XY156",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 73,
+   "set": "XY Black Star Promos",
+   "illustrator": "Hajime Kusajima",
+   "hp": 120,
+   "attacks": [
+    "Gust",
+    "Aeroblast"
+   ]
+  },
+  {
+   "id": "A4-195",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "S12-079",
+   "lang": "ja",
+   "name": "ルギアV",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xy10-79",
+   "lang": "en",
+   "name": "Lugia BREAK",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

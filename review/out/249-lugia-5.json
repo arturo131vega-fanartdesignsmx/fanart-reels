@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "249-lugia-5",
+  "name": "249_Lugia_5",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640477/249_Lugia_5.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swsh12-186",
+   "lang": "en",
+   "name": "Lugia V",
+   "pocket": false,
+   "inliers": 98,
+   "set": "Silver Tempest",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "Read the Wind",
+    "Aero Dive"
+   ]
+  },
+  {
+   "id": "S12-110",
+   "lang": "ja",
+   "name": "ルギアV",
+   "pocket": false,
+   "inliers": 67,
+   "set": "パラダイムトリガー",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "かぜよみ",
+    "エアロダイブ"
+   ]
+  },
+  {
+   "id": "B2-131",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "ecard2-149",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

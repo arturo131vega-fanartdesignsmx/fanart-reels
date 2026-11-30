@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "249-lugia-9",
+  "name": "249_Lugia_9",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640334/249_Lugia_9.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A4-195",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 88,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "PLANETA CG Works",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  {
+   "id": "A4-241",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 10
+  },
+  {
+   "id": "B2-232",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 8
+  },
+  {
+   "id": "xy7-94",
+   "lang": "en",
+   "name": "Lugia EX",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

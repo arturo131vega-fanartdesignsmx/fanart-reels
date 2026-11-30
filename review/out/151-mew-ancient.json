@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-ancient",
+  "name": "151_Mew_Ancient",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450626/151_Mew_Ancient.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "bwp-BW98",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-010",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sm115-32",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "151-mew-15",
+  "name": "151_Mew_15",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450388/151_Mew_15.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "A1a-086",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 76,
+   "set": "Mythical Island",
+   "illustrator": "PLANETA CG Works",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "A1a-077",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 18,
+   "set": "Mythical Island",
+   "illustrator": "PLANETA CG Works",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "A4a-102",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 8
+  },
+  {
+   "id": "ru1-10",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

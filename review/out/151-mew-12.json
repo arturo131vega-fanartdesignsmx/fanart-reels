@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-12",
+  "name": "151_Mew_12",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450524/151_Mew_12.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "sm115-31",
+   "lang": "en",
+   "name": "Mewtwo GX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "svp-052",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv04.5-232",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xyp-XY110",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

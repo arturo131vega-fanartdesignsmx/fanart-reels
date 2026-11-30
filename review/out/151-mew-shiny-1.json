@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "151-mew-shiny-1",
+  "name": "151_Mew_Shiny_1",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450453/151_Mew_Shiny_1.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "A1a-083",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 24,
+   "set": "Mythical Island",
+   "illustrator": "HYOGONOSUKE",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "swshp-SWSH229",
+   "lang": "en",
+   "name": "Mewtwo V",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SV10-039",
+   "lang": "ja",
+   "name": "ロケット団のミュウツーex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "bw11-53",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

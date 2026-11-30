@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-10",
+  "name": "151_Mew_10",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450346/151_Mew_10.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "ex13-111",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "dp3-15",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "30th-065",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "ex1-101",
+   "lang": "en",
+   "name": "Mewtwo ex",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

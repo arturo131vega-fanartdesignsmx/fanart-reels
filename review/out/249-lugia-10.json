@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "249-lugia-10",
+  "name": "249_Lugia_10",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640556/249_Lugia_10.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "sv08.5-082",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "bw8-134",
+   "lang": "en",
+   "name": "Lugia-EX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "neo1-9",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

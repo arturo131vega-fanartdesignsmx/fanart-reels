@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "151-mew-18",
+  "name": "151_Mew_18",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450394/151_Mew_18.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "bw11-RC24",
+   "lang": "en",
+   "name": "Mew-EX",
+   "pocket": false,
+   "inliers": 26,
+   "set": "Legendary Treasures",
+   "illustrator": "MAHOU",
+   "hp": 120,
+   "attacks": [
+    "Replace"
+   ]
+  },
+  {
+   "id": "xy8-144",
+   "lang": "en",
+   "name": "Mewtwo Spirit Link",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "np-40",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "si1-1",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

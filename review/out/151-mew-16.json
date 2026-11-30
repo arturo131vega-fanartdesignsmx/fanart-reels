@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-16",
+  "name": "151_Mew_16",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450455/151_Mew_16.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "xy8-144",
+   "lang": "en",
+   "name": "Mewtwo Spirit Link",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh8-268",
+   "lang": "en",
+   "name": "Mew VMAX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "me02.5-281",
+   "lang": "en",
+   "name": "Team Rocket's Mewtwo ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "lc-29",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

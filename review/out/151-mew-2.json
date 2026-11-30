@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "151-mew-2",
+  "name": "151_Mew_2",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450440/151_Mew_2.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "cel25-11",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 77,
+   "set": "Celebrations",
+   "illustrator": "Yuu Nishida",
+   "hp": 60,
+   "attacks": [
+    "Psyshot"
+   ]
+  },
+  {
+   "id": "S12a-052",
+   "lang": "ja",
+   "name": "ミュウ",
+   "pocket": false,
+   "inliers": 49,
+   "set": "VSTARユニバース",
+   "illustrator": "Yuu Nishida",
+   "hp": 60,
+   "attacks": [
+    "サイコショット"
+   ]
+  },
+  {
+   "id": "30th-063",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "pop5-3",
+   "lang": "en",
+   "name": "Mew δ",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

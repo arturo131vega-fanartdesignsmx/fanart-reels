@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "249-lugia-shadow",
+  "name": "249_Lugia_Shadow",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640487/249_Lugia_Shadow.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swsh12-186",
+   "lang": "en",
+   "name": "Lugia V",
+   "pocket": false,
+   "inliers": 32,
+   "set": "Silver Tempest",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "Read the Wind",
+    "Aero Dive"
+   ]
+  },
+  {
+   "id": "S12-110",
+   "lang": "ja",
+   "name": "ルギアV",
+   "pocket": false,
+   "inliers": 18,
+   "set": "パラダイムトリガー",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "かぜよみ",
+    "エアロダイブ"
+   ]
+  },
+  {
+   "id": "swsh3-140",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm8-207",
+   "lang": "en",
+   "name": "Lugia GX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

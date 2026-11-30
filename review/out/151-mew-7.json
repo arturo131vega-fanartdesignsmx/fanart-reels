@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-7",
+  "name": "151_Mew_7",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450612/151_Mew_7.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "xyp-XY107",
+   "lang": "en",
+   "name": "Mewtwo EX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "base1-10",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A1-283",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": true,
+   "inliers": 5
+  }
+ ]
+}

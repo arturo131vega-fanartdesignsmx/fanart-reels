@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "151-mew-17",
+  "name": "151_Mew_17",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450527/151_Mew_17.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "S12a-183",
+   "lang": "ja",
+   "name": "ミュウ",
+   "pocket": false,
+   "inliers": 124,
+   "set": "VSTARユニバース",
+   "illustrator": "Ryota Murayama",
+   "hp": 60,
+   "attacks": [
+    "サイコショット"
+   ]
+  },
+  {
+   "id": "sm115-31",
+   "lang": "en",
+   "name": "Mewtwo GX",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "P-A-050",
+   "lang": "en",
+   "name": "Mewtwo ex",
+   "pocket": true,
+   "inliers": 7
+  },
+  {
+   "id": "bwp-BW98",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 7
+  }
+ ]
+}

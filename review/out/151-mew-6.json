@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "151-mew-6",
+  "name": "151_Mew_6",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450439/151_Mew_6.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "xy12-53",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "30th-065",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh3-69",
+   "lang": "en",
+   "name": "Mew V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm11-71",
+   "lang": "en",
+   "name": "Mewtwo & Mew GX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

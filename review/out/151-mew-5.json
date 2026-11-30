@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "151-mew-5",
+  "name": "151_Mew_5",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450515/151_Mew_5.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "SV2a-205",
+   "lang": "ja",
+   "name": "ミュウex",
+   "pocket": false,
+   "inliers": 90,
+   "set": "ポケモンカード151",
+   "illustrator": "Natsumi Yoshida",
+   "hp": 180,
+   "attacks": [
+    "ゲノムハック"
+   ]
+  },
+  {
+   "id": "svp-053",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 84,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Natsumi Yoshida",
+   "hp": 180,
+   "attacks": [
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "swshp-SWSH161",
+   "lang": "en",
+   "name": "Mewtwo V-UNION",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "dp5-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

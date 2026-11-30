@@ -1,62 +1,803 @@
 {
- "810-grookey-1": {
-  "name": "810_Grookey_1",
+ "151-mew-1": {
+  "name": "151_Mew_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh1-10",
+   "id": "sv04.5-216",
    "lang": "en",
-   "name": "Grookey",
+   "name": "Mew ex",
    "pocket": false,
-   "inliers": 148,
-   "set": "Sword & Shield",
-   "illustrator": "Naoki Saito",
-   "hp": 60,
+   "inliers": 26,
+   "set": "Paldean Fates",
+   "illustrator": "aky CG Works",
+   "hp": 180,
    "attacks": [
-    "Fury Swipes"
+    "Genome Hacking"
    ]
   },
-  "official_cards_checked": 11,
+  "official_cards_checked": 161,
   "lookup": {
-   "en": 12,
-   "ja": 4
+   "en": 166,
+   "ja": 68
   }
  },
- "810-grookey-2": {
-  "name": "810_Grookey_2",
+ "151-mew-2": {
+  "name": "151_Mew_2",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh6-16",
+   "id": "cel25-11",
    "lang": "en",
-   "name": "Grookey",
+   "name": "Mew",
    "pocket": false,
-   "inliers": 178,
-   "set": "Chilling Reign",
-   "illustrator": "kodama",
+   "inliers": 77,
+   "set": "Celebrations",
+   "illustrator": "Yuu Nishida",
    "hp": 60,
    "attacks": [
-    "Hit Twice"
+    "Psyshot"
    ]
   },
-  "official_cards_checked": 11,
+  "official_cards_checked": 161,
   "lookup": {
-   "en": 12,
-   "ja": 4
+   "en": 166,
+   "ja": 68
   }
  },
- "810-grookey-3": {
-  "name": "810_Grookey_3",
+ "151-mew-3": {
+  "name": "151_Mew_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1a-083",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 36,
+   "set": "Mythical Island",
+   "illustrator": "HYOGONOSUKE",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-4": {
+  "name": "151_Mew_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1-283",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": true,
+   "inliers": 40,
+   "set": "Genetic Apex",
+   "illustrator": "Amelicart",
+   "hp": 60,
+   "attacks": [
+    "Psy Report"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-5": {
+  "name": "151_Mew_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "SV2a-205",
+   "lang": "ja",
+   "name": "ミュウex",
+   "pocket": false,
+   "inliers": 90,
+   "set": "ポケモンカード151",
+   "illustrator": "Natsumi Yoshida",
+   "hp": 180,
+   "attacks": [
+    "ゲノムハック"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-6": {
+  "name": "151_Mew_6",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swshp-SWSH001",
+   "id": "xy12-53",
    "lang": "en",
-   "name": "Grookey",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-7": {
+  "name": "151_Mew_7",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-8": {
+  "name": "151_Mew_8",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1a-077",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 56,
+   "set": "Mythical Island",
+   "illustrator": "PLANETA CG Works",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-9": {
+  "name": "151_Mew_9",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "30th-152",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 43,
+   "set": "30th Celebration",
+   "illustrator": "Kuroimori",
+   "hp": 160,
+   "attacks": [
+    "Teleportation Burst"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-10": {
+  "name": "151_Mew_10",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ex13-111",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-11": {
+  "name": "151_Mew_11",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1a-031",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": true,
+   "inliers": 148,
+   "set": "Mythical Island",
+   "illustrator": "Saya Tsuruta",
+   "hp": 60,
+   "attacks": [
+    "Psy Report"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-12": {
+  "name": "151_Mew_12",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm115-31",
+   "lang": "en",
+   "name": "Mewtwo GX",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-13": {
+  "name": "151_Mew_13",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh10.5-031",
+   "lang": "en",
+   "name": "Mewtwo VSTAR",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-14": {
+  "name": "151_Mew_14",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "30th-066",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-15": {
+  "name": "151_Mew_15",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1a-086",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 76,
+   "set": "Mythical Island",
+   "illustrator": "PLANETA CG Works",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-16": {
+  "name": "151_Mew_16",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "xy8-144",
+   "lang": "en",
+   "name": "Mewtwo Spirit Link",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-17": {
+  "name": "151_Mew_17",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "S12a-183",
+   "lang": "ja",
+   "name": "ミュウ",
+   "pocket": false,
+   "inliers": 124,
+   "set": "VSTARユニバース",
+   "illustrator": "Ryota Murayama",
+   "hp": 60,
+   "attacks": [
+    "サイコショット"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-18": {
+  "name": "151_Mew_18",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "bw11-RC24",
+   "lang": "en",
+   "name": "Mew-EX",
+   "pocket": false,
+   "inliers": 26,
+   "set": "Legendary Treasures",
+   "illustrator": "MAHOU",
+   "hp": 120,
+   "attacks": [
+    "Replace"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-19": {
+  "name": "151_Mew_19",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A1a-083",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 7
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-20": {
+  "name": "151_Mew_20",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "si1-1",
+   "lang": "en",
+   "name": "Mew",
    "pocket": false,
    "inliers": 4
   },
-  "official_cards_checked": 11,
+  "official_cards_checked": 161,
   "lookup": {
-   "en": 12,
-   "ja": 4
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-shiny-1": {
+  "name": "151_Mew_Shiny_1",
+  "verdict": "POSSIBLE",
+  "best": {
+   "id": "A1a-083",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": true,
+   "inliers": 24,
+   "set": "Mythical Island",
+   "illustrator": "HYOGONOSUKE",
+   "hp": 130,
+   "attacks": [
+    "Psyshot",
+    "Genome Hacking"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-shiny-2": {
+  "name": "151_Mew_Shiny_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv04.5-232",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 119,
+   "set": "Paldean Fates",
+   "illustrator": "USGMEN",
+   "hp": 180,
+   "attacks": [
+    "Genome Hacking"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-shiny-3": {
+  "name": "151_Mew_Shiny_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "30th-152",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 47,
+   "set": "30th Celebration",
+   "illustrator": "Kuroimori",
+   "hp": 160,
+   "attacks": [
+    "Teleportation Burst"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-rgb-red": {
+  "name": "151_Mew_RGB_Red",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-rgb-green": {
+  "name": "151_Mew_RGB_Green",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-rgb-blue": {
+  "name": "151_Mew_RGB_Blue",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ecard1-55",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-ancient": {
+  "name": "151_Mew_Ancient",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ru1-9",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "151-mew-futuro-1": {
+  "name": "151_Mew_Futuro_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "30th-158",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 72,
+   "set": "30th Celebration",
+   "illustrator": "YOSHIROTTEN",
+   "hp": 160,
+   "attacks": [
+    "Teleportation Burst"
+   ]
+  },
+  "official_cards_checked": 161,
+  "lookup": {
+   "en": 166,
+   "ja": 68
+  }
+ },
+ "249-lugia-1": {
+  "name": "249_Lugia_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "xyp-XY156",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 73,
+   "set": "XY Black Star Promos",
+   "illustrator": "Hajime Kusajima",
+   "hp": 120,
+   "attacks": [
+    "Gust",
+    "Aeroblast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-2": {
+  "name": "249_Lugia_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 5
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-3": {
+  "name": "249_Lugia_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm8-159",
+   "lang": "en",
+   "name": "Lugia GX",
+   "pocket": false,
+   "inliers": 8
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-4": {
+  "name": "249_Lugia_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "col1-15",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-5": {
+  "name": "249_Lugia_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh12-186",
+   "lang": "en",
+   "name": "Lugia V",
+   "pocket": false,
+   "inliers": 98,
+   "set": "Silver Tempest",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "Read the Wind",
+    "Aero Dive"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-6": {
+  "name": "249_Lugia_6",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 128,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-7": {
+  "name": "249_Lugia_7",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 53,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-8": {
+  "name": "249_Lugia_8",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "B2-131",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": true,
+   "inliers": 5
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-9": {
+  "name": "249_Lugia_9",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-195",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 88,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "PLANETA CG Works",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-10": {
+  "name": "249_Lugia_10",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sv08.5-082",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-shadow": {
+  "name": "249_Lugia_Shadow",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh12-186",
+   "lang": "en",
+   "name": "Lugia V",
+   "pocket": false,
+   "inliers": 32,
+   "set": "Silver Tempest",
+   "illustrator": "kawayoo",
+   "hp": 220,
+   "attacks": [
+    "Read the Wind",
+    "Aero Dive"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-shiny-1": {
+  "name": "249_Lugia_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 113,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
+  }
+ },
+ "249-lugia-shiny-2": {
+  "name": "249_Lugia_Shiny_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 45,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  "official_cards_checked": 50,
+  "lookup": {
+   "en": 46,
+   "ja": 14
   }
  }
 }

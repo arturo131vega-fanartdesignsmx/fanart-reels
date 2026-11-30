@@ -1,0 +1,68 @@
+{
+ "candidate": {
+  "key": "151-mew-1",
+  "name": "151_Mew_1",
+  "pokemon": "Mew",
+  "dex": 151,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450517/151_Mew_1.jpg"
+ },
+ "official_cards_checked": 161,
+ "lookup": {
+  "en": 166,
+  "ja": 68
+ },
+ "top": [
+  {
+   "id": "sv04.5-216",
+   "lang": "en",
+   "name": "Mew ex",
+   "pocket": false,
+   "inliers": 26,
+   "set": "Paldean Fates",
+   "illustrator": "aky CG Works",
+   "hp": 180,
+   "attacks": [
+    "Genome Hacking"
+   ]
+  },
+  {
+   "id": "smp-SM215",
+   "lang": "en",
+   "name": "Mew",
+   "pocket": false,
+   "inliers": 26,
+   "set": "SM Black Star Promos",
+   "illustrator": "Masakazu Fukuda",
+   "hp": 60,
+   "attacks": [
+    "Psypower"
+   ]
+  },
+  {
+   "id": "smp-SM77",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 25,
+   "set": "SM Black Star Promos",
+   "illustrator": "Kouki Saitou",
+   "hp": 120,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  {
+   "id": "sm10-75",
+   "lang": "en",
+   "name": "Mewtwo",
+   "pocket": false,
+   "inliers": 24,
+   "set": "Unbroken Bonds",
+   "illustrator": "Shin Nagasawa",
+   "hp": 120,
+   "attacks": [
+    "Psyshock"
+   ]
+  }
+ ]
+}

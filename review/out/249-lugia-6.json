@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "249-lugia-6",
+  "name": "249_Lugia_6",
+  "pokemon": "Lugia",
+  "dex": 249,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640538/249_Lugia_6.jpg"
+ },
+ "official_cards_checked": 50,
+ "lookup": {
+  "en": 46,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A4-211",
+   "lang": "en",
+   "name": "Lugia ex",
+   "pocket": true,
+   "inliers": 128,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "SIE NANAHARA",
+   "hp": 150,
+   "attacks": [
+    "Elemental Blast"
+   ]
+  },
+  {
+   "id": "dp3-14",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh4-132",
+   "lang": "en",
+   "name": "Lugia",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sm8-159",
+   "lang": "en",
+   "name": "Lugia GX",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}
