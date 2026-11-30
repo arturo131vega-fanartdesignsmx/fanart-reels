@@ -13589,5 +13589,41 @@
   "reason": "Artwork not official (top match 5 inliers)",
   "pocket": false,
   "added": "2026-11-29"
+ },
+ "810_grookey_1": {
+  "pokemon": "Grookey",
+  "card_name": "Grookey 1",
+  "listing_id": 4628627441,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002384/810_Grookey_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Official artwork: Grookey swsh1-10 (148 inliers, same illustration extended to full art by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "810_grookey_2": {
+  "pokemon": "Grookey",
+  "card_name": "Grookey 2",
+  "listing_id": 4628627441,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002386/810_Grookey_2.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Official artwork: Grookey swsh6-16 (178 inliers, same illustration extended to full art by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "810_grookey_3": {
+  "pokemon": "Grookey",
+  "card_name": "Grookey 3",
+  "listing_id": 4628627441,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002387/810_Grookey_3.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "approved",
+  "reason": "Artwork not official (top match 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
  }
 }
