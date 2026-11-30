@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "810-grookey-1",
+  "name": "810_Grookey_1",
+  "pokemon": "Grookey",
+  "dex": 810,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796002384/810_Grookey_1.jpg"
+ },
+ "official_cards_checked": 11,
+ "lookup": {
+  "en": 12,
+  "ja": 4
+ },
+ "top": [
+  {
+   "id": "swsh1-10",
+   "lang": "en",
+   "name": "Grookey",
+   "pocket": false,
+   "inliers": 148,
+   "set": "Sword & Shield",
+   "illustrator": "Naoki Saito",
+   "hp": 60,
+   "attacks": [
+    "Fury Swipes"
+   ]
+  },
+  {
+   "id": "swsh4.5-11",
+   "lang": "en",
+   "name": "Grookey",
+   "pocket": false,
+   "inliers": 127,
+   "set": "Shining Fates",
+   "illustrator": "Naoki Saito",
+   "hp": 60,
+   "attacks": [
+    "Fury Swipes"
+   ]
+  },
+  {
+   "id": "fut2020-3",
+   "lang": "en",
+   "name": "Grookey on the Ball",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swshp-SWSH001",
+   "lang": "en",
+   "name": "Grookey",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

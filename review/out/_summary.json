@@ -1,66 +1,62 @@
 {
- "730-primarina-6": {
-  "name": "730_Primarina_6",
-  "verdict": "NO_ART_MATCH",
+ "810-grookey-1": {
+  "name": "810_Grookey_1",
+  "verdict": "ART_MATCH",
   "best": {
-   "id": "A3b-024",
+   "id": "swsh1-10",
    "lang": "en",
-   "name": "Primarina ex",
-   "pocket": true,
-   "inliers": 5
+   "name": "Grookey",
+   "pocket": false,
+   "inliers": 148,
+   "set": "Sword & Shield",
+   "illustrator": "Naoki Saito",
+   "hp": 60,
+   "attacks": [
+    "Fury Swipes"
+   ]
   },
-  "official_cards_checked": 12,
+  "official_cards_checked": 11,
   "lookup": {
    "en": 12,
-   "ja": 6
+   "ja": 4
   }
  },
- "730-primarina-7": {
-  "name": "730_Primarina_7",
-  "verdict": "NO_ART_MATCH",
+ "810-grookey-2": {
+  "name": "810_Grookey_2",
+  "verdict": "ART_MATCH",
   "best": {
-   "id": "A3b-024",
+   "id": "swsh6-16",
    "lang": "en",
-   "name": "Primarina ex",
-   "pocket": true,
-   "inliers": 4
+   "name": "Grookey",
+   "pocket": false,
+   "inliers": 178,
+   "set": "Chilling Reign",
+   "illustrator": "kodama",
+   "hp": 60,
+   "attacks": [
+    "Hit Twice"
+   ]
   },
-  "official_cards_checked": 12,
+  "official_cards_checked": 11,
   "lookup": {
    "en": 12,
-   "ja": 6
+   "ja": 4
   }
  },
- "730-primarina-8": {
-  "name": "730_Primarina_8",
+ "810-grookey-3": {
+  "name": "810_Grookey_3",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sm1-41",
+   "id": "swshp-SWSH001",
    "lang": "en",
-   "name": "Primarina",
+   "name": "Grookey",
    "pocket": false,
    "inliers": 4
   },
-  "official_cards_checked": 12,
+  "official_cards_checked": 11,
   "lookup": {
    "en": 12,
-   "ja": 6
-  }
- },
- "730-primarina-9": {
-  "name": "730_Primarina_9",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "me05-020",
-   "lang": "en",
-   "name": "Primarina",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 12,
-  "lookup": {
-   "en": 12,
-   "ja": 6
+   "ja": 4
   }
  }
 }
