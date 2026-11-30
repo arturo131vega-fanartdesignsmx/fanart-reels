@@ -1,0 +1,264 @@
+{
+ "items": [
+  {
+   "id": "2026-11-30-r1",
+   "type": "reel",
+   "publish_at": "2026-11-30T08:00:00-06:00",
+   "pokemon": "Hawlucha",
+   "listing_id": 4627241390,
+   "design_key": "701-hawlucha-5",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795828140/701_Hawlucha_5.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Hawlucha EX",
+      "just leaped off the top rope!"
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "spotlight-bright holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Tag in two or more",
+      [
+       "and twenty-five percent gets pinned",
+       "and 25% gets pinned"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Step into the ring: link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 362218,
+   "music_seed": 553051,
+   "highlight": [
+    "Hawlucha",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Hawlucha EX just hit a flying press on this Pokémon card 🤼✨\nHawlucha, the Fighting/Flying Wrestling Pokémon of Kalos, owns the crowd here.\nHandmade holographic full art proxy card, real card size, binder-ready.\n\nWho's your favorite Fighting-type Pokémon? 👇\n\n🥊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Hawlucha EX is in the ring at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#hawlucha #kalos #pokemoncards #holocards #fanartdesignsmx",
+   "caption_fb": "Hawlucha EX just hit a flying press on this Pokémon card 🤼✨\nHawlucha, the Fighting/Flying Wrestling Pokémon of Kalos, owns the crowd here.\nHandmade holographic full art proxy card, real card size, binder-ready.\n\nWho's your favorite Fighting-type Pokémon? 👇\n\n🥊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Get Hawlucha EX in your corner: https://fanartsdesignsmx.etsy.com/listing/4627241390\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#hawlucha #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-30-c1",
+   "type": "carousel",
+   "publish_at": "2026-11-30T12:00:00-06:00",
+   "pokemon": "Mew",
+   "listing_id": null,
+   "design_keys": [
+    "151-mew-16",
+    "151-mew-7",
+    "151-mew-14",
+    "151-mew-19"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794450455/151_Mew_16.jpg",
+     "alt": "Mew EX Pokémon fan art card with Mew floating over a sunlit flower meadow, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450612/151_Mew_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450445/151_Mew_14.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450449/151_Mew_19.jpg"
+     ],
+     "alt": "Mew leaping by a forest waterfall, Mew EX glowing in a crimson starburst and Mew drifting through a blossom forest: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mew EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Pink, playful and pure magic: a Mew EX Pokémon card 🌸\n\nA handmade holographic full art proxy at true card size.\nSwipe to slide 3: three more Mew, two from TCG Pocket ➡️\n\nMew or Mewtwo: who gets the binder spot? 👇\n\n💗 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mew #mythicalpokemon #pokemontcg #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Pink, playful and pure magic: a Mew EX Pokémon card 🌸\n\nA handmade holographic full art proxy at true card size.\nSwipe to slide 3: three more Mew, two from TCG Pocket ➡️\n\nMew or Mewtwo: who gets the binder spot? 👇\n\n💗 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=mew\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mew #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-30-r2",
+   "type": "reel",
+   "publish_at": "2026-11-30T14:00:00-06:00",
+   "pokemon": "Palkia",
+   "listing_id": 4605370778,
+   "design_key": "484-palkia-10",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/484_Palkia_10.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Palkia EX",
+      "just bent space...",
+      "to fit in a card sleeve."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "rift-pink holo,",
+      "true card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Warp in two or more",
+      [
+       "and twenty-five percent disappears",
+       "and 25% disappears"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Open the portal: link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 324057,
+   "music_seed": 364784,
+   "highlight": [
+    "Palkia",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Palkia EX tore open a rift and dropped onto this Pokémon card 🌌💗\nPalkia, the Water/Dragon legend of Sinnoh, is said to rule over space itself.\nHandmade holo full art proxy card that slides into any standard sleeve.\n\nDiamond or Pearl: which side of Sinnoh did you pick? 👇\n\n💎 Buy 2+ cards, save 25% with code 25OFF\n🛒 Palkia EX is one warp away: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#palkia #sinnoh #pokemontcg #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Palkia EX tore open a rift and dropped onto this Pokémon card 🌌💗\nPalkia, the Water/Dragon legend of Sinnoh, is said to rule over space itself.\nHandmade holo full art proxy card that slides into any standard sleeve.\n\nDiamond or Pearl: which side of Sinnoh did you pick? 👇\n\n💎 Buy 2+ cards, save 25% with code 25OFF\n🛒 Warp to Palkia EX: https://fanartsdesignsmx.etsy.com/listing/4605370778\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#palkia #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-30-c2",
+   "type": "carousel",
+   "publish_at": "2026-11-30T18:00:00-06:00",
+   "pokemon": "Lugia",
+   "listing_id": null,
+   "design_keys": [
+    "249-lugia-4",
+    "249-lugia-3",
+    "249-lugia-2",
+    "249-lugia-9"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794640443/249_Lugia_4.jpg",
+     "alt": "Lugia EX Pokémon fan art card with Lugia soaring through a rain-lashed night storm, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640532/249_Lugia_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640345/249_Lugia_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640334/249_Lugia_9.jpg"
+     ],
+     "alt": "Lugia EX wrapped in purple psychic lightning, Lugia gliding over a mountain lake and Lugia EX roaring under a starry rainbow sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Lugia EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "The Guardian of the Seas rises on this Lugia EX Pokémon card 🌊\n\nHandmade holo full art proxy card, sized like the real thing.\nThree more Lugia on slide 3, one straight from TCG Pocket ➡️\n\nLugia or Ho-Oh: which legend guards your binder? 👇\n\n🌀 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lugia #legendarypokemon #holocards #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "The Guardian of the Seas rises on this Lugia EX Pokémon card 🌊\n\nHandmade holo full art proxy card, sized like the real thing.\nThree more Lugia on slide 3, one straight from TCG Pocket ➡️\n\nLugia or Ho-Oh: which legend guards your binder? 👇\n\n🌀 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=lugia\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lugia #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-11-30-r3",
+   "type": "reel",
+   "publish_at": "2026-11-30T20:30:00-06:00",
+   "pokemon": "Kabutops",
+   "listing_id": 4543731047,
+   "design_key": "141-kabutops-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810156/141_Kabutops_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Kabutops EX",
+      "hunted in prehistoric seas...",
+      "now it hunts your binder."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "fossil-gold holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Dig up two or more",
+      [
+       "and slice twenty-five percent off",
+       "and slice 25% off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Excavate the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 769234,
+   "music_seed": 600504,
+   "highlight": [
+    "Kabutops",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Revived from the Dome Fossil: a razor-sharp Kabutops EX Pokémon card 🦴⚔️\nKabutops, the Rock/Water Shellfish Pokémon of Kanto, swings both scythes here.\nCut, coated in holo and finished by hand: a real-size full art proxy.\n\nHelix or Dome: which fossil did you pick at Mt. Moon? 👇\n\n🦴 Buy 2+ cards, save 25% with code 25OFF\n🛒 Kabutops EX is waiting at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#kabutops #fossilpokemon #pokemoncollector #customcards #fanartdesignsmx",
+   "caption_fb": "Revived from the Dome Fossil: a razor-sharp Kabutops EX Pokémon card 🦴⚔️\nKabutops, the Rock/Water Shellfish Pokémon of Kanto, swings both scythes here.\nCut, coated in holo and finished by hand: a real-size full art proxy.\n\nHelix or Dome: which fossil did you pick at Mt. Moon? 👇\n\n🦴 Buy 2+ cards, save 25% with code 25OFF\n🛒 Dig up Kabutops EX: https://fanartsdesignsmx.etsy.com/listing/4543731047\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#kabutops #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

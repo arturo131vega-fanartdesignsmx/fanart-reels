@@ -3716,7 +3716,9 @@
   "listing_id": 4605370778,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/484_Palkia_10.jpg",
-  "used": [],
+  "used": [
+   "2026-11-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -11328,10 +11330,12 @@
  },
  "141-kabutops-3": {
   "pokemon": "Kabutops",
-  "card_name": "Kabutops 3",
+  "card_name": "Kabutops EX",
   "listing_id": 4543731047,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810156/141_Kabutops_3.jpg",
-  "used": [],
+  "used": [
+   "2026-11-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -11832,10 +11836,12 @@
  },
  "701-hawlucha-5": {
   "pokemon": "Hawlucha",
-  "card_name": "Hawlucha 5",
+  "card_name": "Hawlucha EX",
   "listing_id": 4627241390,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795828140/701_Hawlucha_5.jpg",
-  "used": [],
+  "used": [
+   "2026-11-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -13624,6 +13630,678 @@
   "verdict": "approved",
   "reason": "Artwork not official (top match 4 inliers)",
   "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-1": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450517/151_Mew_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 26,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (24-26 inliers on unrelated cards, checked by eye); name + attacks = TCG Pocket Mew A1-283 (Mythical Adaptation / Genome Echo)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-2": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450440/151_Mew_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 77,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Celebrations Mew cel25-11 (77 inliers): illustration expanded beyond the official art window, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-3": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450439/151_Mew_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 36
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1a-083), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-4": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450438/151_Mew_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 40
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1-283), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-5": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450515/151_Mew_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 90,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew ex SV2a-205 / svp-053 (90 inliers, same illustration rare art)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-6": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450439/151_Mew_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); TCG Pocket card by name + attacks (Mew ex A1a-032: Psyshot, Genome Hacking)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-7": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450612/151_Mew_7.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-8": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450386/151_Mew_8.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 56
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1a-077), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-9": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450611/151_Mew_9.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 43,
+   "pocket_max": 6
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew ex 30th-152 (43 inliers, same full art)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-10": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450346/151_Mew_10.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); TCG Pocket card by name + attacks (Mew ex A1a-032: Psyshot, Genome Hacking)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-11": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450526/151_Mew_11.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 139,
+   "pocket_max": 148
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Mew xyp-XY192 / Pocket A1a-031 (139/148 inliers): art expanded beyond the official window (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-12": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450524/151_Mew_12.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); name + attacks = TCG Pocket Mew A1-283 (Genome Echo)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-13": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450584/151_Mew_13.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); attacks Secret Guidance / Psyburn = TCG Pocket Mew ex",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-14": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450445/151_Mew_14.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); attacks Secret Guidance / Psyburn = TCG Pocket Mew ex",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-15": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450388/151_Mew_15.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 76
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1a-086), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-16": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450455/151_Mew_16.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-17": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450527/151_Mew_17.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 124,
+   "pocket_max": 7
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew S12a-183 (124 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-18": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450394/151_Mew_18.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 26,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew-EX bw11-RC24 (same full art, checked by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-19": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450449/151_Mew_19.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 7
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers); attack Miraculous Memory = TCG Pocket Mew B2b-30 (Mega Shine)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-20": {
+  "pokemon": "Mew",
+  "card_name": "Shiny Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450453/151_Mew_20.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of 151-mew-19, artwork not official (max 4 inliers); attack Miraculous Memory = TCG Pocket Mew B2b-30",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-shiny-1": {
+  "pokemon": "Mew",
+  "card_name": "Shiny Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450453/151_Mew_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 24
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork A1a-083 (24 inliers), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "151-mew-shiny-2": {
+  "pokemon": "Mew",
+  "card_name": "Shiny Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450395/151_Mew_Shiny_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 119,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew ex sv04.5-232 (119 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-shiny-3": {
+  "pokemon": "Mew",
+  "card_name": "Shiny Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450583/151_Mew_Shiny_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 47,
+   "pocket_max": 5
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: shiny recolor of Mew ex 30th-152 (47 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-rgb-red": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450631/151_Mew_RGB_Red.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Reproduces the official 30th Celebration Mew RGB card: shows Illus. YOSHIROTTEN and set code 30C R/RGB (checked by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-rgb-green": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450628/151_Mew_RGB_Green.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Reproduces the official 30th Celebration Mew RGB card: shows Illus. YOSHIROTTEN and set code 30C G/RGB (checked by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-rgb-blue": {
+  "pokemon": "Mew",
+  "card_name": "Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450627/151_Mew_RGB_Blue.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Reproduces the official 30th Celebration Mew RGB card: shows Illus. YOSHIROTTEN and set code 30C B/RGB (checked by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-ancient": {
+  "pokemon": "Mew",
+  "card_name": "Ancient Mew",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450626/151_Mew_Ancient.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Copies the famous Ancient Mew promo (checked by eye)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "151-mew-futuro-1": {
+  "pokemon": "Mew",
+  "card_name": "Mew EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450389/151_Mew_Futuro_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 72,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Mew ex 30th-158 (72 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-1": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640588/249_Lugia_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 73,
+   "pocket_max": 6
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Lugia xyp-XY156 (73 inliers): art expanded beyond the official window (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-2": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640345/249_Lugia_2.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-3": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640532/249_Lugia_3.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 8,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 8 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-4": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640443/249_Lugia_4.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-5": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640477/249_Lugia_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 98,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Lugia V swsh12-186 / S12-110 (98 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-6": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640538/249_Lugia_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 128
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A4-211), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "249-lugia-7": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640479/249_Lugia_7.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 53
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A4-211, alternate crop of 249-lugia-6: never in the same post)",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "249-lugia-8": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640508/249_Lugia_8.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); name + attack Elemental Blast = TCG Pocket Lugia ex",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "249-lugia-9": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640334/249_Lugia_9.jpg",
+  "used": [
+   "2026-11-30"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 88
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A4-195), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "249-lugia-10": {
+  "pokemon": "Lugia",
+  "card_name": "Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640556/249_Lugia_10.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-shadow": {
+  "pokemon": "Lugia",
+  "card_name": "Shadow Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640487/249_Lugia_Shadow.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 32,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: dark recolor of Lugia V swsh12-186 (32 inliers, same art)",
+  "pocket": false,
+  "added": "2026-11-29"
+ },
+ "249-lugia-shiny-1": {
+  "pokemon": "Lugia",
+  "card_name": "Shiny Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640388/249_Lugia_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 113
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork A4-211 (113 inliers), no physical card >=12",
+  "pocket": true,
+  "added": "2026-11-29"
+ },
+ "249-lugia-shiny-2": {
+  "pokemon": "Lugia",
+  "card_name": "Shiny Lugia EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640363/249_Lugia_Shiny_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 45
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork A4-211 (45 inliers, alternate crop of shiny-1)",
+  "pocket": true,
   "added": "2026-11-29"
  }
 }
