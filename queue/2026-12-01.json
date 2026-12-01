@@ -1,0 +1,264 @@
+{
+ "items": [
+  {
+   "id": "2026-12-01-r1",
+   "type": "reel",
+   "publish_at": "2026-12-01T08:00:00-06:00",
+   "pokemon": "Walking Wake",
+   "listing_id": 4625731540,
+   "design_key": "1009-walking-wake-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641829/1009_Walking_Wake_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Walking Wake EX",
+      "rode an ancient tidal wave...",
+      "right onto your screen."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "rainbow holo foil,",
+      "true card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Ride in with two or more",
+      [
+       "and twenty-five percent washes away",
+       "and 25% washes away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Catch the wave: link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 606036,
+   "music_seed": 604259,
+   "highlight": [
+    "Walking Wake",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Walking Wake EX surges out of the ancient past on this Pokémon card 🌊🐉\nWalking Wake is the Water/Dragon Paradox Pokémon that echoes Suicune.\nHandmade rainbow holo full art proxy card, cut to real card size.\n\nWould Walking Wake EX make your binder's front page? 👇\n\n🌊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Ride the wave to Walking Wake EX: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#walkingwake #paradoxpokemon #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Walking Wake EX surges out of the ancient past on this Pokémon card 🌊🐉\nWalking Wake is the Water/Dragon Paradox Pokémon that echoes Suicune.\nHandmade rainbow holo full art proxy card, cut to real card size.\n\nWould Walking Wake EX make your binder's front page? 👇\n\n🌊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Catch Walking Wake EX here: https://fanartsdesignsmx.etsy.com/listing/4625731540\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#walkingwake #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-01-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-01T12:00:00-06:00",
+   "pokemon": "Typhlosion",
+   "listing_id": null,
+   "design_keys": [
+    "157-typhlosion-3",
+    "157-typhlosion-hisui-5",
+    "157-typhlosion-hisui-4",
+    "157-typhlosion-2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794640184/157_Typhlosion_3.jpg",
+     "alt": "Typhlosion EX Pokémon fan art card with Typhlosion roaring through a blaze of fire and embers, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640229/157_Typhlosion_Hisui_5.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640161/157_Typhlosion_Hisui_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794640216/157_Typhlosion_2.jpg"
+     ],
+     "alt": "Hisuian Typhlosion EX in swirling purple ghost fire, Hisuian Typhlosion EX in a green aura and Typhlosion erupting over volcanic mountains: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Typhlosion EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Turn up the heat with this Typhlosion EX Pokémon card 🔥\n\nHandmade holo full art proxy card at real card size.\nSlide 3: two Hisuian Typhlosion and one more ➡️\n\nJohto flames or Hisui ghost fire: which one wins? 👇\n\n🌋 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#typhlosion #hisuiantyphlosion #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Turn up the heat with this Typhlosion EX Pokémon card 🔥\n\nHandmade holo full art proxy card at real card size.\nSlide 3: two Hisuian Typhlosion and one more ➡️\n\nJohto flames or Hisui ghost fire: which one wins? 👇\n\n🌋 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=typhlosion\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#typhlosion #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-01-r2",
+   "type": "reel",
+   "publish_at": "2026-12-01T14:00:00-06:00",
+   "pokemon": "Brionne",
+   "listing_id": 4628368894,
+   "design_key": "729_brionne_3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976331/729_Brionne_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Brionne just blew a bubble...",
+      "and it turned into a card!"
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "ocean-blue holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Pop two or more in your cart",
+      [
+       "for twenty-five percent off",
+       "for 25% off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Swim over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 882991,
+   "music_seed": 392304,
+   "highlight": [
+    "Brionne",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Bubbles, balloons and a big smile: a Brionne Pokémon card 🫧💙\nBrionne, the Water-type Pop Star Pokémon of Alola, evolves from Popplio.\nHandmade holographic full art proxy card at true card size, ready for your binder.\n\nPopplio, Brionne or Primarina: who's your favorite? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Swim to the link in bio for Brionne\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#brionne #popplio #pokemonfanart #customcards #fanartdesignsmx",
+   "caption_fb": "Bubbles, balloons and a big smile: a Brionne Pokémon card 🫧💙\nBrionne, the Water-type Pop Star Pokémon of Alola, evolves from Popplio.\nHandmade holographic full art proxy card at true card size, ready for your binder.\n\nPopplio, Brionne or Primarina: who's your favorite? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring Brionne home: https://fanartsdesignsmx.etsy.com/listing/4628368894\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#brionne #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-01-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-01T18:00:00-06:00",
+   "pokemon": "Blastoise",
+   "listing_id": null,
+   "design_keys": [
+    "9-blastoise-4",
+    "9-blastoise-9",
+    "9-mega-blastoise-5",
+    "9-blastoise-2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_4.jpg",
+     "alt": "Blastoise EX Pokémon fan art card with Blastoise aiming its glowing water cannons under a starry night sky, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794936679/09_Blastoise_9.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_5.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_2.jpg"
+     ],
+     "alt": "Blastoise on a rainbow-lit sea cliff, Mega Blastoise EX firing over sunset waves and Blastoise EX glowing in a starry sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Blastoise EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Cannons up! This Blastoise EX Pokémon card means business 💧\n\nHandmade holo full art proxy card, true card size.\nMega Blastoise EX and two more wait on slide 3 ➡️\n\nTeam Blastoise or Team Charizard? 👇\n\n💦 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#blastoise #megablastoise #pokemoncards #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Cannons up! This Blastoise EX Pokémon card means business 💧\n\nHandmade holo full art proxy card, true card size.\nMega Blastoise EX and two more wait on slide 3 ➡️\n\nTeam Blastoise or Team Charizard? 👇\n\n💦 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=blastoise\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#blastoise #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-01-r3",
+   "type": "reel",
+   "publish_at": "2026-12-01T20:30:00-06:00",
+   "pokemon": "Iron Valiant",
+   "listing_id": 4625726587,
+   "design_key": "1006-iron-valiant-1",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641871/1006_Iron_Valiant_1.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Iron Valiant",
+      "arrived from the future...",
+      "with its blades already drawn."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "neon-bright holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Team it up with a second card",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Time-travel to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 209021,
+   "music_seed": 857025,
+   "highlight": [
+    "Iron Valiant",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Straight out of the future: an Iron Valiant Pokémon card ⚔️✨\nIron Valiant, the Fairy/Fighting Paradox Pokémon, looks like Gardevoir and Gallade fused.\nHandmade neon holo full art proxy card, real card size and sleeve-ready.\n\nGardevoir or Gallade: which one do you see first? 👇\n\n⚔️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Warp to the future at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ironvaliant #pokemonviolet #pokemoncollector #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Straight out of the future: an Iron Valiant Pokémon card ⚔️✨\nIron Valiant, the Fairy/Fighting Paradox Pokémon, looks like Gardevoir and Gallade fused.\nHandmade neon holo full art proxy card, real card size and sleeve-ready.\n\nGardevoir or Gallade: which one do you see first? 👇\n\n⚔️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Claim Iron Valiant: https://fanartsdesignsmx.etsy.com/listing/4625726587\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ironvaliant #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

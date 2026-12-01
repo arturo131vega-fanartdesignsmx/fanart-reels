@@ -10084,10 +10084,12 @@
  },
  "1009-walking-wake-2": {
   "pokemon": "Walking Wake",
-  "card_name": "Walking Wake",
+  "card_name": "Walking Wake EX",
   "listing_id": 4625731540,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641829/1009_Walking_Wake_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -10489,7 +10491,9 @@
   "card_name": "Iron Valiant",
   "listing_id": 4625726587,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641871/1006_Iron_Valiant_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -13457,7 +13461,9 @@
   "card_name": "Brionne 3",
   "listing_id": 4628368894,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795976331/729_Brionne_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-01"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 4 inliers)",
@@ -14303,5 +14309,488 @@
   "reason": "Shiny recolor of TCG Pocket artwork A4-211 (45 inliers, alternate crop of shiny-1)",
   "pocket": true,
   "added": "2026-11-29"
+ },
+ "9-blastoise-1": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450321/09_Blastoise_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 19,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork by eye: same underwater composition as Blastoise ex SIR sv03.5-200 / SV2a-202 (19 inliers, redraw of the official illustration)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-2": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_2.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 120
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork: Blastoise ex A1-256 (120 inliers), no physical card (max 5); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-3": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 42
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork: Blastoise A1-055 (42 inliers), no physical card (max 4); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-4": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_4.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-5": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450382/09_Blastoise_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-6": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 91
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork: Blastoise promo P-A-029 (91 inliers), no physical card (max 4); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-7": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_7.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card credits official illustrator \"kodama\", not Arturo Vega (rule 1); no art match in TCGdex (5 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-8": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450323/09_Blastoise_8.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 79,
+   "pocket_max": 3
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Pokémon GO Blastoise swsh10.5-017 (79 inliers): illustration expanded beyond the official art window into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-30",
+  "extended_art": true
+ },
+ "9-blastoise-9": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794936679/09_Blastoise_9.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-shiny-1": {
+  "pokemon": "Blastoise",
+  "card_name": "Shiny Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 19,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork by eye: recolor of Blastoise ex SIR sv03.5-200 / SV2a-202 (19 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-shiny-2": {
+  "pokemon": "Blastoise",
+  "card_name": "Shiny Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_Shiny_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 50
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket Blastoise A1-055 artwork (50 inliers), no physical card (max 6); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-tera-1": {
+  "pokemon": "Blastoise",
+  "card_name": "Tera Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_Tera_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 9,
+   "pocket_max": 13
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: shows an official-style set symbol + number (13/95) and (c)2024 Pokémon copyright line (rule 1)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-blastoise-vmax": {
+  "pokemon": "Blastoise",
+  "card_name": "Blastoise VMAX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_VMAX.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 19,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork by eye: same art as Blastoise VMAX promo SWSH103 (19 inliers, same full-art crop)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-1": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450350/09_Mega_Blastoise_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 180
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork: Mega Blastoise ex B1a-084 (180 inliers), no physical card (max 5); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-2": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 25
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork: Mega Blastoise ex B1a-078 (25 inliers), no physical card (max 4); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-3": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); attacks Hydro Launcher / Bombard Cannons not found as a TCG Pocket card",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-4": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 4 inliers); name + attack Triple Bombardment = TCG Pocket Mega Blastoise ex (B1a)",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-5": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_5.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 3
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); attacks Hydro Launcher / Bombard Cannons not found as a TCG Pocket card",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "9-mega-blastoise-6": {
+  "pokemon": "Blastoise",
+  "card_name": "Mega Blastoise EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450309/09_Mega_Blastoise_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers); attacks Hydro Launcher / Bombard Cannons not found as a TCG Pocket card",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-1": {
+  "pokemon": "Typhlosion",
+  "card_name": "Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640204/157_Typhlosion_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 42,
+   "pocket_max": 5
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Ethan's Typhlosion SV9a-070 / sv10-190 (42 inliers), same illustration with the trainer removed",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-2": {
+  "pokemon": "Typhlosion",
+  "card_name": "Typhlosion",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640216/157_Typhlosion_2.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 110,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Ethan's Typhlosion sv10-034 / SV9a-017 (110 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-30",
+  "extended_art": true
+ },
+ "157-typhlosion-3": {
+  "pokemon": "Typhlosion",
+  "card_name": "Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640184/157_Typhlosion_3.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official in TCGdex (max 5 inliers); name + attack Destructive Inferno = TCG Pocket Typhlosion ex (B4 Ruler of the Skies); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-4": {
+  "pokemon": "Typhlosion",
+  "card_name": "Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640159/157_Typhlosion_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official in TCGdex (max 5 inliers); name + attack Destructive Inferno = TCG Pocket Typhlosion ex (B4 Ruler of the Skies); never claim authorship",
+  "pocket": true,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-hisui-1": {
+  "pokemon": "Typhlosion",
+  "card_name": "Hisuian Typhlosion",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640183/157_Typhlosion_Hisui_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 50,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Hisuian Typhlosion swsh10-052 (50 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-11-30",
+  "extended_art": true
+ },
+ "157-typhlosion-hisui-2": {
+  "pokemon": "Typhlosion",
+  "card_name": "Hisuian Typhlosion",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640208/157_Typhlosion_Hisui_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 59,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Hisuian Typhlosion V swsh10-053 / S9a-028 (59 inliers, same full-art crop)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-hisui-3": {
+  "pokemon": "Typhlosion",
+  "card_name": "Hisuian Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 8,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 8 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-hisui-4": {
+  "pokemon": "Typhlosion",
+  "card_name": "Hisuian Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640161/157_Typhlosion_Hisui_4.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-hisui-5": {
+  "pokemon": "Typhlosion",
+  "card_name": "Hisuian Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640229/157_Typhlosion_Hisui_5.jpg",
+  "used": [
+   "2026-12-01"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 26,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "26 inliers on Typhlosion sm8-42 but different artwork by eye (Hisuian form in purple fire vs Johto Typhlosion explosion)",
+  "pocket": false,
+  "added": "2026-11-30"
+ },
+ "157-typhlosion-shiny-1": {
+  "pokemon": "Typhlosion",
+  "card_name": "Shiny Typhlosion EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640182/157_Typhlosion_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 20,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: recolor of Ethan's Typhlosion SV9a-070 / sv10-190 (20 inliers, same illustration)",
+  "pocket": false,
+  "added": "2026-11-30"
  }
 }
