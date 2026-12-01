@@ -3670,9 +3670,14 @@
    "media_id": "18113534744630985",
    "permalink": "https://www.instagram.com/reel/DgaJOI2BQD8/"
   },
-  "fb": null,
+  "fb": {
+   "post_id": "1199826319888363_122125039659449530",
+   "permalink": "https://www.facebook.com/reel/2239534246594231/",
+   "adopted": true
+  },
   "error": "HTTP 400 on https://graph.facebook.com/v26.0/2239534246594231 -> GraphMethodException 100/33: Unsupported get request. Object with ID '2239534246594231' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-  "error_at": "2026-12-01T14:00:46.523416+00:00"
+  "error_at": "2026-12-01T14:00:46.523416+00:00",
+  "done": "2026-12-01T14:48:14.652153+00:00"
  },
  "2026-12-01-c1": {
   "attempts": 0
