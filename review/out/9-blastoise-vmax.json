@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "9-blastoise-vmax",
+  "name": "09_Blastoise_VMAX",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_VMAX.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swshp-SWSH103",
+   "lang": "en",
+   "name": "Blastoise VMAX",
+   "pocket": false,
+   "inliers": 19,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "5ban Graphics",
+   "hp": 330,
+   "attacks": [
+    "Grand Falls",
+    "G-Max Bombard"
+   ]
+  },
+  {
+   "id": "xy12-73",
+   "lang": "en",
+   "name": "Blastoise Spirit Link",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B1a-078",
+   "lang": "en",
+   "name": "Mega Blastoise ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "xyp-XY30",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

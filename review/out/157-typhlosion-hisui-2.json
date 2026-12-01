@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-hisui-2",
+  "name": "157_Typhlosion_Hisui_2",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640208/157_Typhlosion_Hisui_2.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "swsh10-053",
+   "lang": "en",
+   "name": "Hisuian Typhlosion V",
+   "pocket": false,
+   "inliers": 59,
+   "set": "Astral Radiance",
+   "illustrator": "Shin Nagasawa",
+   "hp": 210,
+   "attacks": [
+    "Singe",
+    "Petrifying Flame"
+   ]
+  },
+  {
+   "id": "S9a-028",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンV",
+   "pocket": false,
+   "inliers": 50,
+   "set": "バトルリージョン",
+   "illustrator": "Shin Nagasawa",
+   "hp": 210,
+   "attacks": [
+    "こがす",
+    "せんりつのほのお"
+   ]
+  },
+  {
+   "id": "SV9a-017",
+   "lang": "ja",
+   "name": "ヒビキのバクフーン",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "hgss1-32",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

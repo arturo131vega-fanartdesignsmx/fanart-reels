@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "9-mega-blastoise-2",
+  "name": "09_Mega_Blastoise_2",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_2.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "B1a-078",
+   "lang": "en",
+   "name": "Mega Blastoise ex",
+   "pocket": true,
+   "inliers": 25,
+   "set": "Crimson Blaze",
+   "illustrator": "PLANETA CG Works",
+   "hp": 230,
+   "attacks": [
+    "Triple Bombardment"
+   ]
+  },
+  {
+   "id": "xy1-30",
+   "lang": "en",
+   "name": "M Blastoise EX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "xy1-142",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv03.5-184",
+   "lang": "en",
+   "name": "Blastoise ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

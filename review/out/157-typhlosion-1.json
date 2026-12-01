@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-1",
+  "name": "157_Typhlosion_1",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640204/157_Typhlosion_1.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "SV9a-070",
+   "lang": "ja",
+   "name": "ヒビキのバクフーン",
+   "pocket": false,
+   "inliers": 42,
+   "set": "熱風のアリーナ",
+   "illustrator": "GIDORA",
+   "hp": 170,
+   "attacks": [
+    "バディブラスト",
+    "ばくねつほう"
+   ]
+  },
+  {
+   "id": "sv10-190",
+   "lang": "en",
+   "name": "Ethan's Typhlosion",
+   "pocket": false,
+   "inliers": 32,
+   "set": "Destined Rivals",
+   "illustrator": "GIDORA",
+   "hp": 170,
+   "attacks": [
+    "Buddy Blast",
+    "Steam Artillery"
+   ]
+  },
+  {
+   "id": "A4-029",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "SV9a-017",
+   "lang": "ja",
+   "name": "ヒビキのバクフーン",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

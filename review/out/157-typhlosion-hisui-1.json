@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-hisui-1",
+  "name": "157_Typhlosion_Hisui_1",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640183/157_Typhlosion_Hisui_1.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "swsh10-052",
+   "lang": "en",
+   "name": "Hisuian Typhlosion",
+   "pocket": false,
+   "inliers": 50,
+   "set": "Astral Radiance",
+   "illustrator": "Kouki Saitou",
+   "hp": 150,
+   "attacks": [
+    "Shadow Bind"
+   ]
+  },
+  {
+   "id": "sv10-190",
+   "lang": "en",
+   "name": "Ethan's Typhlosion",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "ecard1-64",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "dp2-16",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

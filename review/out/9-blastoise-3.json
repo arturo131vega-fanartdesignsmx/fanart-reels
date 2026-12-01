@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "9-blastoise-3",
+  "name": "09_Blastoise_3",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_3.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A1-055",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": true,
+   "inliers": 42,
+   "set": "Genetic Apex",
+   "illustrator": "Nurikabe",
+   "hp": 150,
+   "attacks": [
+    "Hydro Pump"
+   ]
+  },
+  {
+   "id": "B1a-019",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "pl1-2",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "base1-2",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

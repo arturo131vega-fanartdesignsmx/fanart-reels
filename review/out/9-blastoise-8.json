@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "9-blastoise-8",
+  "name": "09_Blastoise_8",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450323/09_Blastoise_8.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swsh10.5-017",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 79,
+   "set": "Pokémon GO",
+   "illustrator": "NC Empire",
+   "hp": 170,
+   "attacks": [
+    "Hydro Pump"
+   ]
+  },
+  {
+   "id": "xy12-21",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-029",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": true,
+   "inliers": 3
+  },
+  {
+   "id": "pop3-1",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

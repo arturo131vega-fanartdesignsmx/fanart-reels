@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-4",
+  "name": "157_Typhlosion_4",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640159/157_Typhlosion_4.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "np-34",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh10-169",
+   "lang": "en",
+   "name": "Hisuian Typhlosion V",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A4-029",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "ex2-99",
+   "lang": "en",
+   "name": "Typhlosion ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

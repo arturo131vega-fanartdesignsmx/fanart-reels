@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "9-blastoise-6",
+  "name": "09_Blastoise_6",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_6.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "P-A-029",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": true,
+   "inliers": 91,
+   "set": "Promos-A",
+   "illustrator": "danciao",
+   "hp": 150,
+   "attacks": [
+    "Hydro Pump"
+   ]
+  },
+  {
+   "id": "base1-2",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "base5-20",
+   "lang": "en",
+   "name": "Dark Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "lc-4",
+   "lang": "en",
+   "name": "Dark Blastoise",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

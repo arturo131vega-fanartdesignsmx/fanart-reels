@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-hisui-4",
+  "name": "157_Typhlosion_Hisui_4",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640161/157_Typhlosion_Hisui_4.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "neo1-18",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv10-190",
+   "lang": "en",
+   "name": "Ethan's Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "S9a-028",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンV",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "S9a-085",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンVSTAR",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

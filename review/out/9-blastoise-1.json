@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "9-blastoise-1",
+  "name": "09_Blastoise_1",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450321/09_Blastoise_1.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "SV2a-202",
+   "lang": "ja",
+   "name": "カメックスex",
+   "pocket": false,
+   "inliers": 19,
+   "set": "ポケモンカード151",
+   "illustrator": "Mitsuhiro Arita",
+   "hp": 330,
+   "attacks": [
+    "ツインカノン"
+   ]
+  },
+  {
+   "id": "sv03.5-200",
+   "lang": "en",
+   "name": "Blastoise ex",
+   "pocket": false,
+   "inliers": 12,
+   "set": "151",
+   "illustrator": "Mitsuhiro Arita",
+   "hp": 330,
+   "attacks": [
+    "Twin Cannons"
+   ]
+  },
+  {
+   "id": "xy1-29",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "xy1-142",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

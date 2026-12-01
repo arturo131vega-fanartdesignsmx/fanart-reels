@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "9-blastoise-4",
+  "name": "09_Blastoise_4",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_4.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "base5-3",
+   "lang": "en",
+   "name": "Dark Blastoise",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "g1-17",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "pop3-1",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh10.5-018",
+   "lang": "en",
+   "name": "Radiant Blastoise",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

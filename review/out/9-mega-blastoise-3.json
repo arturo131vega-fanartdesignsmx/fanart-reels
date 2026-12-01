@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "9-mega-blastoise-3",
+  "name": "09_Mega_Blastoise_3",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_3.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "swsh10.5-018",
+   "lang": "en",
+   "name": "Radiant Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ecard1-37",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH101",
+   "lang": "en",
+   "name": "Blastoise V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ex14-2",
+   "lang": "en",
+   "name": "Blastoise δ",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

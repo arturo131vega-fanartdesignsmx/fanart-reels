@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "9-blastoise-9",
+  "name": "09_Blastoise_9",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794936679/09_Blastoise_9.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "base5-20",
+   "lang": "en",
+   "name": "Dark Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A3-232",
+   "lang": "en",
+   "name": "Blastoise ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "xyp-XY122",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "pl1-2",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

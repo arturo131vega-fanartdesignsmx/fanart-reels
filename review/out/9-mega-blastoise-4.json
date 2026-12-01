@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "9-mega-blastoise-4",
+  "name": "09_Mega_Blastoise_4",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_4.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "base1-2",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ex14-14",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh10.5-018",
+   "lang": "en",
+   "name": "Radiant Blastoise",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A1-256",
+   "lang": "en",
+   "name": "Blastoise ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

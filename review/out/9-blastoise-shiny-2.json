@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "9-blastoise-shiny-2",
+  "name": "09_Blastoise_Shiny_2",
+  "pokemon": "Blastoise",
+  "dex": 9,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_Shiny_2.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 56,
+  "ja": 14
+ },
+ "top": [
+  {
+   "id": "A1-055",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": true,
+   "inliers": 50,
+   "set": "Genetic Apex",
+   "illustrator": "Nurikabe",
+   "hp": 150,
+   "attacks": [
+    "Hydro Pump"
+   ]
+  },
+  {
+   "id": "xy1-142",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sm9-25",
+   "lang": "en",
+   "name": "Blastoise",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xyp-XY122",
+   "lang": "en",
+   "name": "Blastoise EX",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

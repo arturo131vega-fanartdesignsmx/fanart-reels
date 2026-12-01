@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-3",
+  "name": "157_Typhlosion_3",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640184/157_Typhlosion_3.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "S9a-029",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンVSTAR",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "neo1-18",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "xy8-20",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ecard1-28",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

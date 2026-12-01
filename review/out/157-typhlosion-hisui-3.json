@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-hisui-3",
+  "name": "157_Typhlosion_Hisui_3",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "hgssp-HGSS09",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "neo1-17",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "S9a-076",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンV",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swshp-SWSH237",
+   "lang": "en",
+   "name": "Hisuian Typhlosion V",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

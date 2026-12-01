@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "157-typhlosion-hisui-5",
+  "name": "157_Typhlosion_Hisui_5",
+  "pokemon": "Typhlosion",
+  "dex": 157,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640229/157_Typhlosion_Hisui_5.jpg"
+ },
+ "official_cards_checked": 33,
+ "lookup": {
+  "en": 28,
+  "ja": 7
+ },
+ "top": [
+  {
+   "id": "sm8-42",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 26,
+   "set": "Lost Thunder",
+   "illustrator": "Kouki Saitou",
+   "hp": 160,
+   "attacks": [
+    "Lost Flame"
+   ]
+  },
+  {
+   "id": "dp2-16",
+   "lang": "en",
+   "name": "Typhlosion",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "S9a-029",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンVSTAR",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "S9a-076",
+   "lang": "ja",
+   "name": "ヒスイ バクフーンV",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}
