@@ -1,292 +1,207 @@
 {
  "candidates": [
   {
-   "key": "151-mew-1",
-   "name": "151_Mew_1",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450517/151_Mew_1.jpg"
+   "key": "9-blastoise-1",
+   "name": "09_Blastoise_1",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450321/09_Blastoise_1.jpg"
   },
   {
-   "key": "151-mew-2",
-   "name": "151_Mew_2",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450440/151_Mew_2.jpg"
+   "key": "9-blastoise-2",
+   "name": "09_Blastoise_2",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_2.jpg"
   },
   {
-   "key": "151-mew-3",
-   "name": "151_Mew_3",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450439/151_Mew_3.jpg"
+   "key": "9-blastoise-3",
+   "name": "09_Blastoise_3",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_3.jpg"
   },
   {
-   "key": "151-mew-4",
-   "name": "151_Mew_4",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450438/151_Mew_4.jpg"
+   "key": "9-blastoise-4",
+   "name": "09_Blastoise_4",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_4.jpg"
   },
   {
-   "key": "151-mew-5",
-   "name": "151_Mew_5",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450515/151_Mew_5.jpg"
+   "key": "9-blastoise-5",
+   "name": "09_Blastoise_5",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450382/09_Blastoise_5.jpg"
   },
   {
-   "key": "151-mew-6",
-   "name": "151_Mew_6",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450439/151_Mew_6.jpg"
+   "key": "9-blastoise-6",
+   "name": "09_Blastoise_6",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_6.jpg"
   },
   {
-   "key": "151-mew-7",
-   "name": "151_Mew_7",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450612/151_Mew_7.jpg"
+   "key": "9-blastoise-7",
+   "name": "09_Blastoise_7",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_7.jpg"
   },
   {
-   "key": "151-mew-8",
-   "name": "151_Mew_8",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450386/151_Mew_8.jpg"
+   "key": "9-blastoise-8",
+   "name": "09_Blastoise_8",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450323/09_Blastoise_8.jpg"
   },
   {
-   "key": "151-mew-9",
-   "name": "151_Mew_9",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450611/151_Mew_9.jpg"
+   "key": "9-blastoise-9",
+   "name": "09_Blastoise_9",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794936679/09_Blastoise_9.jpg"
   },
   {
-   "key": "151-mew-10",
-   "name": "151_Mew_10",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450346/151_Mew_10.jpg"
+   "key": "9-blastoise-shiny-1",
+   "name": "09_Blastoise_Shiny_1",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_Shiny_1.jpg"
   },
   {
-   "key": "151-mew-11",
-   "name": "151_Mew_11",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450526/151_Mew_11.jpg"
+   "key": "9-blastoise-shiny-2",
+   "name": "09_Blastoise_Shiny_2",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_Shiny_2.jpg"
   },
   {
-   "key": "151-mew-12",
-   "name": "151_Mew_12",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450524/151_Mew_12.jpg"
+   "key": "9-blastoise-tera-1",
+   "name": "09_Blastoise_Tera_1",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_Tera_1.jpg"
   },
   {
-   "key": "151-mew-13",
-   "name": "151_Mew_13",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450584/151_Mew_13.jpg"
+   "key": "9-blastoise-vmax",
+   "name": "09_Blastoise_VMAX",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_VMAX.jpg"
   },
   {
-   "key": "151-mew-14",
-   "name": "151_Mew_14",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450445/151_Mew_14.jpg"
+   "key": "9-mega-blastoise-1",
+   "name": "09_Mega_Blastoise_1",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450350/09_Mega_Blastoise_1.jpg"
   },
   {
-   "key": "151-mew-15",
-   "name": "151_Mew_15",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450388/151_Mew_15.jpg"
+   "key": "9-mega-blastoise-2",
+   "name": "09_Mega_Blastoise_2",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_2.jpg"
   },
   {
-   "key": "151-mew-16",
-   "name": "151_Mew_16",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450455/151_Mew_16.jpg"
+   "key": "9-mega-blastoise-3",
+   "name": "09_Mega_Blastoise_3",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_3.jpg"
   },
   {
-   "key": "151-mew-17",
-   "name": "151_Mew_17",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450527/151_Mew_17.jpg"
+   "key": "9-mega-blastoise-4",
+   "name": "09_Mega_Blastoise_4",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_4.jpg"
   },
   {
-   "key": "151-mew-18",
-   "name": "151_Mew_18",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450394/151_Mew_18.jpg"
+   "key": "9-mega-blastoise-5",
+   "name": "09_Mega_Blastoise_5",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_5.jpg"
   },
   {
-   "key": "151-mew-19",
-   "name": "151_Mew_19",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450449/151_Mew_19.jpg"
+   "key": "9-mega-blastoise-6",
+   "name": "09_Mega_Blastoise_6",
+   "pokemon": "Blastoise",
+   "dex": 9,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450309/09_Mega_Blastoise_6.jpg"
   },
   {
-   "key": "151-mew-20",
-   "name": "151_Mew_20",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450453/151_Mew_20.jpg"
+   "key": "157-typhlosion-1",
+   "name": "157_Typhlosion_1",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640204/157_Typhlosion_1.jpg"
   },
   {
-   "key": "151-mew-shiny-1",
-   "name": "151_Mew_Shiny_1",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450453/151_Mew_Shiny_1.jpg"
+   "key": "157-typhlosion-2",
+   "name": "157_Typhlosion_2",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640216/157_Typhlosion_2.jpg"
   },
   {
-   "key": "151-mew-shiny-2",
-   "name": "151_Mew_Shiny_2",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450395/151_Mew_Shiny_2.jpg"
+   "key": "157-typhlosion-3",
+   "name": "157_Typhlosion_3",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640184/157_Typhlosion_3.jpg"
   },
   {
-   "key": "151-mew-shiny-3",
-   "name": "151_Mew_Shiny_3",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450583/151_Mew_Shiny_3.jpg"
+   "key": "157-typhlosion-4",
+   "name": "157_Typhlosion_4",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640159/157_Typhlosion_4.jpg"
   },
   {
-   "key": "151-mew-rgb-red",
-   "name": "151_Mew_RGB_Red",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450631/151_Mew_RGB_Red.jpg"
+   "key": "157-typhlosion-hisui-1",
+   "name": "157_Typhlosion_Hisui_1",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640183/157_Typhlosion_Hisui_1.jpg"
   },
   {
-   "key": "151-mew-rgb-green",
-   "name": "151_Mew_RGB_Green",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450628/151_Mew_RGB_Green.jpg"
+   "key": "157-typhlosion-hisui-2",
+   "name": "157_Typhlosion_Hisui_2",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640208/157_Typhlosion_Hisui_2.jpg"
   },
   {
-   "key": "151-mew-rgb-blue",
-   "name": "151_Mew_RGB_Blue",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450627/151_Mew_RGB_Blue.jpg"
+   "key": "157-typhlosion-hisui-3",
+   "name": "157_Typhlosion_Hisui_3",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg"
   },
   {
-   "key": "151-mew-ancient",
-   "name": "151_Mew_Ancient",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450626/151_Mew_Ancient.jpg"
+   "key": "157-typhlosion-hisui-4",
+   "name": "157_Typhlosion_Hisui_4",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640161/157_Typhlosion_Hisui_4.jpg"
   },
   {
-   "key": "151-mew-futuro-1",
-   "name": "151_Mew_Futuro_1",
-   "pokemon": "Mew",
-   "dex": 151,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450389/151_Mew_Futuro_1.jpg"
+   "key": "157-typhlosion-hisui-5",
+   "name": "157_Typhlosion_Hisui_5",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640229/157_Typhlosion_Hisui_5.jpg"
   },
   {
-   "key": "249-lugia-1",
-   "name": "249_Lugia_1",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640588/249_Lugia_1.jpg"
-  },
-  {
-   "key": "249-lugia-2",
-   "name": "249_Lugia_2",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640345/249_Lugia_2.jpg"
-  },
-  {
-   "key": "249-lugia-3",
-   "name": "249_Lugia_3",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640532/249_Lugia_3.jpg"
-  },
-  {
-   "key": "249-lugia-4",
-   "name": "249_Lugia_4",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640443/249_Lugia_4.jpg"
-  },
-  {
-   "key": "249-lugia-5",
-   "name": "249_Lugia_5",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640477/249_Lugia_5.jpg"
-  },
-  {
-   "key": "249-lugia-6",
-   "name": "249_Lugia_6",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640538/249_Lugia_6.jpg"
-  },
-  {
-   "key": "249-lugia-7",
-   "name": "249_Lugia_7",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640479/249_Lugia_7.jpg"
-  },
-  {
-   "key": "249-lugia-8",
-   "name": "249_Lugia_8",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640508/249_Lugia_8.jpg"
-  },
-  {
-   "key": "249-lugia-9",
-   "name": "249_Lugia_9",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640334/249_Lugia_9.jpg"
-  },
-  {
-   "key": "249-lugia-10",
-   "name": "249_Lugia_10",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640556/249_Lugia_10.jpg"
-  },
-  {
-   "key": "249-lugia-shadow",
-   "name": "249_Lugia_Shadow",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640487/249_Lugia_Shadow.jpg"
-  },
-  {
-   "key": "249-lugia-shiny-1",
-   "name": "249_Lugia_Shiny_1",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640388/249_Lugia_Shiny_1.jpg"
-  },
-  {
-   "key": "249-lugia-shiny-2",
-   "name": "249_Lugia_Shiny_2",
-   "pokemon": "Lugia",
-   "dex": 249,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640363/249_Lugia_Shiny_2.jpg"
+   "key": "157-typhlosion-shiny-1",
+   "name": "157_Typhlosion_Shiny_1",
+   "pokemon": "Typhlosion",
+   "dex": 157,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640182/157_Typhlosion_Shiny_1.jpg"
   }
- ],
- "retry": 0
+ ]
 }
