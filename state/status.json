@@ -3680,10 +3680,109 @@
   "done": "2026-12-01T14:48:14.652153+00:00"
  },
  "2026-12-01-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-c1_slide1.jpg",
+    "alt": "Typhlosion EX Pokémon fan art card with Typhlosion roaring through a blaze of fire and embers, holographic full art handmade proxy card by Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-c1_slide3.jpg",
+    "alt": "Hisuian Typhlosion EX in swirling purple ghost fire, Hisuian Typhlosion EX in a green aura and Typhlosion erupting over volcanic mountains: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Typhlosion EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18120921611138266",
+   "permalink": "https://www.instagram.com/p/DgakwDAGqqa/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125099035449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125099035449530"
+  },
+  "done": "2026-12-01T18:01:06.406812+00:00"
  },
  "2026-12-01-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-r2.jpg",
+  "render": {
+   "duration": 14.233333333333333,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 128,
+    "root": 55,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 1.73,
+    "text": "Brionne just blew a bubble..."
+   },
+   {
+    "t0": 1.73,
+    "t1": 3.006,
+    "text": "and it turned into a card!"
+   },
+   {
+    "t0": 3.306,
+    "t1": 3.886,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 3.886,
+    "t1": 5.006,
+    "text": "ocean-blue holo,"
+   },
+   {
+    "t0": 5.006,
+    "t1": 6.219,
+    "text": "real card size."
+   },
+   {
+    "t0": 6.479,
+    "t1": 8.199,
+    "text": "Pop two or more in your cart"
+   },
+   {
+    "t0": 8.199,
+    "t1": 9.659,
+    "text": "for 25% off"
+   },
+   {
+    "t0": 9.659,
+    "t1": 11.067,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 11.367,
+    "t1": 13.204,
+    "text": "Swim over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-01T18:02:31.474772+00:00",
+  "render_seconds": 85
  },
  "2026-12-01-c2": {
   "attempts": 0
