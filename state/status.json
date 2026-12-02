@@ -3794,9 +3794,113 @@
   "done": "2026-12-01T20:01:04.520456+00:00"
  },
  "2026-12-01-c2": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-c2_slide1.jpg",
+    "alt": "Blastoise EX Pokémon fan art card with Blastoise aiming its glowing water cannons under a starry night sky, holographic full art handmade proxy card by Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-c2_slide3.jpg",
+    "alt": "Blastoise on a rainbow-lit sea cliff, Mega Blastoise EX firing over sunset waves and Blastoise EX glowing in a starry sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Blastoise EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18655195675001583",
+   "permalink": "https://www.instagram.com/p/DgbN-E9Hy1N/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125150587449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125150587449530"
+  },
+  "done": "2026-12-02T00:01:15.705894+00:00"
  },
  "2026-12-01-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-01_2026-12-01-r3.jpg",
+  "render": {
+   "duration": 15.7,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 117,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 1.44,
+    "text": "Iron Valiant"
+   },
+   {
+    "t0": 1.44,
+    "t1": 2.73,
+    "text": "arrived from the future..."
+   },
+   {
+    "t0": 2.73,
+    "t1": 4.374,
+    "text": "with its blades already drawn."
+   },
+   {
+    "t0": 4.674,
+    "t1": 5.404,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 5.404,
+    "t1": 6.404,
+    "text": "neon-bright holo,"
+   },
+   {
+    "t0": 6.404,
+    "t1": 7.598,
+    "text": "real card size."
+   },
+   {
+    "t0": 7.858,
+    "t1": 9.588,
+    "text": "Team it up with a second card"
+   },
+   {
+    "t0": 9.588,
+    "t1": 11.228,
+    "text": "and save 25%"
+   },
+   {
+    "t0": 11.228,
+    "t1": 12.559,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 12.859,
+    "t1": 14.675,
+    "text": "Time-travel to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-02T00:03:05.794620+00:00",
+  "render_seconds": 110
  }
 }
