@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "811-thwackey-3",
+  "name": "811_Thwackey_3",
+  "pokemon": "Thwackey",
+  "dex": 811,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239023/811_Thwackey_3.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+ },
+ "top": []
+}

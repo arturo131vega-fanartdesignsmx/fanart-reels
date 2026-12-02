@@ -1,615 +1,110 @@
 {
- "3-mega-venusaur-1": {
-  "name": "03_Mega_Venusaur_1",
-  "verdict": "ART_MATCH",
+ "811-thwackey-1": {
+  "name": "811_Thwackey_1",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "me01-177",
-   "lang": "en",
-   "name": "Mega Venusaur ex",
-   "pocket": false,
-   "inliers": 153,
-   "set": "Mega Evolution",
-   "illustrator": "mashu",
-   "hp": 380,
-   "attacks": [
-    "Jungle Dump"
-   ]
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-2": {
-  "name": "03_Mega_Venusaur_2",
-  "verdict": "NO_ART_MATCH",
+ "811-thwackey-2": {
+  "name": "811_Thwackey_2",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "xy12-2",
-   "lang": "en",
-   "name": "M Venusaur EX",
-   "pocket": false,
-   "inliers": 6
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-3": {
-  "name": "03_Mega_Venusaur_3",
-  "verdict": "NO_ART_MATCH",
+ "811-thwackey-3": {
+  "name": "811_Thwackey_3",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "gym2-4",
-   "lang": "en",
-   "name": "Erika's Venusaur",
-   "pocket": false,
-   "inliers": 7
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-4": {
-  "name": "03_Mega_Venusaur_4",
-  "verdict": "ART_MATCH",
+ "812-rillaboom-1": {
+  "name": "812_Rillaboom_1",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "B1a-083",
-   "lang": "en",
-   "name": "Mega Venusaur ex",
-   "pocket": true,
-   "inliers": 153,
-   "set": "Crimson Blaze",
-   "illustrator": "Mori Yuu",
-   "hp": 240,
-   "attacks": [
-    "Critical Bloom"
-   ]
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-5": {
-  "name": "03_Mega_Venusaur_5",
-  "verdict": "ART_MATCH",
+ "812-rillaboom-2": {
+  "name": "812_Rillaboom_2",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "B1a-076",
-   "lang": "en",
-   "name": "Mega Venusaur ex",
-   "pocket": true,
-   "inliers": 74,
-   "set": "Crimson Blaze",
-   "illustrator": "PLANETA CG Works",
-   "hp": 240,
-   "attacks": [
-    "Critical Bloom"
-   ]
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-6": {
-  "name": "03_Mega_Venusaur_6",
-  "verdict": "NO_ART_MATCH",
+ "812-rillaboom-3": {
+  "name": "812_Rillaboom_3",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "xy12-2",
-   "lang": "en",
-   "name": "M Venusaur EX",
-   "pocket": false,
-   "inliers": 6
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-7": {
-  "name": "03_Mega_Venusaur_7",
-  "verdict": "NO_ART_MATCH",
+ "812-rillaboom-4": {
+  "name": "812_Rillaboom_4",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "g1-2",
-   "lang": "en",
-   "name": "M Venusaur EX",
-   "pocket": false,
-   "inliers": 9
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-mega-venusaur-8": {
-  "name": "03_Mega_Venusaur_8",
-  "verdict": "ART_MATCH",
+ "812-rillaboom-shiny-1": {
+  "name": "812_Rillaboom_Shiny_1",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "me01-155",
-   "lang": "en",
-   "name": "Mega Venusaur ex",
-   "pocket": false,
-   "inliers": 75,
-   "set": "Mega Evolution",
-   "illustrator": "5ban Graphics",
-   "hp": 380,
-   "attacks": [
-    "Jungle Dump"
-   ]
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  },
- "3-venusaur-1": {
-  "name": "03_Venusaur_1",
-  "verdict": "ART_MATCH",
+ "812-rillaboom-vmax": {
+  "name": "812_Rillaboom_VMAX",
+  "verdict": "NO_OFFICIAL_DATA",
   "best": {
-   "id": "P-A-018",
-   "lang": "en",
-   "name": "Venusaur",
-   "pocket": true,
-   "inliers": 142,
-   "set": "Promos-A",
-   "illustrator": "Kuroimori",
-   "hp": 160,
-   "attacks": [
-    "Mega Drain"
-   ]
+   "inliers": 0
   },
-  "official_cards_checked": 57,
+  "official_cards_checked": 0,
   "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-2": {
-  "name": "03_Venusaur_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV2a-200",
-   "lang": "ja",
-   "name": "フシギバナex",
-   "pocket": false,
-   "inliers": 45,
-   "set": "ポケモンカード151",
-   "illustrator": "Yoriyuki Ikegami",
-   "hp": 340,
-   "attacks": [
-    "もうどくウィップ"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-3": {
-  "name": "03_Venusaur_3",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "A1-003",
-   "lang": "en",
-   "name": "Venusaur",
-   "pocket": true,
-   "inliers": 12,
-   "set": "Genetic Apex",
-   "illustrator": "Ryota Murayama",
-   "hp": 160,
-   "attacks": [
-    "Mega Drain"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-4": {
-  "name": "03_Venusaur_4",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A1-251",
-   "lang": "en",
-   "name": "Venusaur ex",
-   "pocket": true,
-   "inliers": 80,
-   "set": "Genetic Apex",
-   "illustrator": "PLANETA CG Works",
-   "hp": 190,
-   "attacks": [
-    "Razor Leaf",
-    "Giant Bloom"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-5": {
-  "name": "03_Venusaur_5",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "B1a-003",
-   "lang": "en",
-   "name": "Venusaur",
-   "pocket": true,
-   "inliers": 5
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-6": {
-  "name": "03_Venusaur_6",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "dp3-20",
-   "lang": "en",
-   "name": "Venusaur",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-shiny": {
-  "name": "03_Venusaur_Shiny",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV2a-200",
-   "lang": "ja",
-   "name": "フシギバナex",
-   "pocket": false,
-   "inliers": 25,
-   "set": "ポケモンカード151",
-   "illustrator": "Yoriyuki Ikegami",
-   "hp": 340,
-   "attacks": [
-    "もうどくウィップ"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "3-venusaur-vmax": {
-  "name": "03_Venusaur_VMAX",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "bw5-3",
-   "lang": "en",
-   "name": "Venusaur",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 60,
-   "ja": 18
-  }
- },
- "133-eevee-1": {
-  "name": "133_Eevee_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A1-248",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": true,
-   "inliers": 199,
-   "set": "Genetic Apex",
-   "illustrator": "sowsow",
-   "hp": 60,
-   "attacks": [
-    "Tackle"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-2": {
-  "name": "133_Eevee_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "pop3-13",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-4": {
-  "name": "133_Eevee_4",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3b-078",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": true,
-   "inliers": 98,
-   "set": "Eevee Grove",
-   "illustrator": "Narumi Sato",
-   "hp": 60,
-   "attacks": [
-    "Collect"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-5": {
-  "name": "133_Eevee_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "svp-173",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 154,
-   "set": "SVP Black Star Promos",
-   "illustrator": "Makura Tami",
-   "hp": 50,
-   "attacks": [
-    "Reckless Charge"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-6": {
-  "name": "133_Eevee_6",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv06-188",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 201,
-   "set": "Twilight Masquerade",
-   "illustrator": "Narumi Sato",
-   "hp": 50,
-   "attacks": [
-    "Ascension",
-    "Quick Attack"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-7": {
-  "name": "133_Eevee_7",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "svp-043",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-8": {
-  "name": "133_Eevee_8",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "bw11-RC14",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 7
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-9": {
-  "name": "133_Eevee_9",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3b-092",
-   "lang": "en",
-   "name": "Eevee ex",
-   "pocket": true,
-   "inliers": 135,
-   "set": "Eevee Grove",
-   "illustrator": "kurumitsu",
-   "hp": 90,
-   "attacks": [
-    "Bite"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-10": {
-  "name": "133_Eevee_10",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me06-114",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 126,
-   "set": "Delta Reign",
-   "illustrator": "Hideki Ishikawa",
-   "hp": 70,
-   "attacks": [
-    "Nap",
-    "Headbutt"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-11": {
-  "name": "133_Eevee_11",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3b-083",
-   "lang": "en",
-   "name": "Eevee ex",
-   "pocket": true,
-   "inliers": 53,
-   "set": "Eevee Grove",
-   "illustrator": "PLANETA CG Works",
-   "hp": 90,
-   "attacks": [
-    "Bite"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-shiny-1": {
-  "name": "133_Eevee_Shiny_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3b-092",
-   "lang": "en",
-   "name": "Eevee ex",
-   "pocket": true,
-   "inliers": 105,
-   "set": "Eevee Grove",
-   "illustrator": "kurumitsu",
-   "hp": 90,
-   "attacks": [
-    "Bite"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-shiny-2": {
-  "name": "133_Eevee_Shiny_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "bw5-83",
-   "lang": "en",
-   "name": "Eevee",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-tera-1": {
-  "name": "133_Eevee_Tera_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv08.5-167",
-   "lang": "en",
-   "name": "Eevee ex",
-   "pocket": false,
-   "inliers": 77,
-   "set": "Prismatic Evolutions",
-   "illustrator": "tono",
-   "hp": 200,
-   "attacks": [
-    "Coruscating Quartz"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-tera-2": {
-  "name": "133_Eevee_Tera_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "svp-174",
-   "lang": "en",
-   "name": "Eevee ex",
-   "pocket": false,
-   "inliers": 129,
-   "set": "SVP Black Star Promos",
-   "illustrator": "Natsuko Shoji été",
-   "hp": 200,
-   "attacks": [
-    "Coruscating Quartz"
-   ]
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
-  }
- },
- "133-eevee-vmax": {
-  "name": "133_Eevee_VMAX",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swshp-SWSH087",
-   "lang": "en",
-   "name": "Eevee VMAX",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 108,
-  "lookup": {
-   "en": 112,
-   "ja": 49
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
  }
 }

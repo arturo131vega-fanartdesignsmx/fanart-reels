@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "812-rillaboom-4",
+  "name": "812_Rillaboom_4",
+  "pokemon": "Rillaboom",
+  "dex": 812,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239031/812_Rillaboom_4.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+ },
+ "top": []
+}
