@@ -3911,5 +3911,93 @@
    "permalink": "https://www.facebook.com/reel/2348899215865777/"
   },
   "done": "2026-12-02T02:32:02.163618+00:00"
+ },
+ "2026-12-02-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r1.jpg",
+  "render": {
+   "duration": 14.933333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.42,
+    "text": "Gouging Fire is running so hot..."
+   },
+   {
+    "t0": 2.42,
+    "t1": 4.112,
+    "text": "your card sleeves might melt."
+   },
+   {
+    "t0": 4.412,
+    "t1": 4.822,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 4.822,
+    "t1": 5.612,
+    "text": "glowing holo,"
+   },
+   {
+    "t0": 5.612,
+    "t1": 6.683,
+    "text": "true card size."
+   },
+   {
+    "t0": 6.943,
+    "t1": 8.163,
+    "text": "Pick up two or more"
+   },
+   {
+    "t0": 8.163,
+    "t1": 10.403,
+    "text": "and 25% cools right off"
+   },
+   {
+    "t0": 10.403,
+    "t1": 11.734,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 12.034,
+    "t1": 13.916,
+    "text": "Follow the heat to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-02T11:22:24.455854+00:00",
+  "render_seconds": 105
+ },
+ "2026-12-02-c1": {
+  "attempts": 0
+ },
+ "2026-12-02-r2": {
+  "attempts": 0
+ },
+ "2026-12-02-c2": {
+  "attempts": 0
+ },
+ "2026-12-02-r3": {
+  "attempts": 0
  }
 }
