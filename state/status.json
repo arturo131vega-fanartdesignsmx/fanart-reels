@@ -4015,10 +4015,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Eevee EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17932874403180906",
+   "permalink": "https://www.instagram.com/p/DgdJj94D0-A/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125366395449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125366395449530"
+  },
+  "done": "2026-12-02T18:01:16.132393+00:00"
  },
  "2026-12-02-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r2.jpg",
+  "render": {
+   "duration": 15.766666666666667,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 126,
+    "root": 58,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.1,
+    "text": "Azelf just jumped out of TCG Pocket..."
+   },
+   {
+    "t0": 3.1,
+    "t1": 4.528,
+    "text": "and refuses to go back."
+   },
+   {
+    "t0": 4.828,
+    "t1": 5.898,
+    "text": "Now it's handmade,"
+   },
+   {
+    "t0": 5.898,
+    "t1": 6.808,
+    "text": "shimmering holo,"
+   },
+   {
+    "t0": 6.808,
+    "t1": 8.114,
+    "text": "and real card size."
+   },
+   {
+    "t0": 8.374,
+    "t1": 9.404,
+    "text": "Bundle two or more"
+   },
+   {
+    "t0": 9.404,
+    "t1": 11.124,
+    "text": "to knock off 25%"
+   },
+   {
+    "t0": 11.124,
+    "t1": 12.552,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 12.852,
+    "t1": 14.738,
+    "text": "Your Azelf is waiting in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-02T18:03:16.205346+00:00",
+  "render_seconds": 120
  },
  "2026-12-02-c2": {
   "attempts": 0
