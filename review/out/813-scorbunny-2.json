@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "813-scorbunny-2",
+  "name": "813_Scorbunny_2",
+  "pokemon": "Scorbunny",
+  "dex": 813,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241233/813_Scorbunny_2.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+ },
+ "top": []
+}

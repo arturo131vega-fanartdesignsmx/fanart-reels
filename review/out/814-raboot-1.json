@@ -1,0 +1,15 @@
+{
+ "candidate": {
+  "key": "814-raboot-1",
+  "name": "814_Raboot_1",
+  "pokemon": "Raboot",
+  "dex": 814,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241236/814_Raboot_1.jpg"
+ },
+ "official_cards_checked": 0,
+ "lookup": {
+  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+ },
+ "top": []
+}

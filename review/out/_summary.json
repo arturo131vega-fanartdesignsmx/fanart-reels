@@ -106,5 +106,77 @@
    "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
    "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
   }
+ },
+ "813-scorbunny-1": {
+  "name": "813_Scorbunny_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
+ },
+ "813-scorbunny-2": {
+  "name": "813_Scorbunny_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
+ },
+ "813-scorbunny-3": {
+  "name": "813_Scorbunny_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
+ },
+ "814-raboot-1": {
+  "name": "814_Raboot_1",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
+ },
+ "814-raboot-2": {
+  "name": "814_Raboot_2",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
+ },
+ "814-raboot-3": {
+  "name": "814_Raboot_3",
+  "verdict": "NO_OFFICIAL_DATA",
+  "best": {
+   "inliers": 0
+  },
+  "official_cards_checked": 0,
+  "lookup": {
+   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
+   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  }
  }
 }
