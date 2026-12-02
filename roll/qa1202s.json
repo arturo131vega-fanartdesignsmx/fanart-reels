@@ -1,0 +1,50 @@
+[
+ {
+  "id": 4630867754,
+  "d": 0,
+  "t": "Scorbunny Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9017537027,
+   9017537299,
+   8969734388,
+   8969734680
+  ],
+  "del": [],
+  "how": 8969734816,
+  "sfx": {
+   "9017537027": "all 3 designs",
+   "9017537299": "Design 1",
+   "8969734388": "Design 2",
+   "8969734680": "Design 3"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ },
+ {
+  "id": 4605373294,
+  "d": 0,
+  "t": "Raboot Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   8969735094,
+   9017538485,
+   8969735432,
+   9017538783
+  ],
+  "del": [
+   8836038676,
+   8905700578,
+   8905700488
+  ],
+  "how": 8905700398,
+  "sfx": {
+   "8969735094": "all 3 designs",
+   "9017538485": "Design 1",
+   "8969735432": "Design 2",
+   "9017538783": "Design 3"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ }
+]
