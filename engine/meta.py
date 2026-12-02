@@ -168,7 +168,13 @@ class Meta:
             raise GraphError(f"FB finish not accepted: {fin}")
         permalink = None
         for _ in range(40):
-            info = call("GET", vid, {"fields": "status,permalink_url"}, token=self.page_token)
+            try:
+                info = call("GET", vid, {"fields": "status,permalink_url"}, token=self.page_token)
+            except GraphError:
+                # Right after "finish" the reel can briefly be unreadable (GraphMethodException 100/33,
+                # 2026-12-01-r1) although it is already published: keep polling instead of failing the item.
+                time.sleep(15)
+                continue
             st = info.get("status", {})
             permalink = info.get("permalink_url")
             if st.get("video_status") in ("error", "upload_failed", "expired"):
@@ -178,7 +184,7 @@ class Meta:
             time.sleep(15)
         if permalink and permalink.startswith("/"):
             permalink = "https://www.facebook.com" + permalink
-        return {"video_id": vid, "permalink": permalink}
+        return {"video_id": vid, "permalink": permalink or f"https://www.facebook.com/reel/{vid}/"}
 
     def fb_album(self, image_urls, message, alts=None):
         ids = []

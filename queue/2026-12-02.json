@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-02-r1",
+   "type": "reel",
+   "publish_at": "2026-12-02T08:00:00-06:00",
+   "pokemon": "Gouging Fire",
+   "listing_id": 4625723223,
+   "design_key": "1020-gouging-fire-1",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641835/1020_Gouging_Fire_1.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Gouging Fire is running so hot...",
+      "your card sleeves might melt."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "glowing holo,",
+      "true card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Pick up two or more",
+      [
+       "and twenty-five percent cools right off",
+       "and 25% cools right off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the heat to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 528260,
+   "music_seed": 100806,
+   "highlight": [
+    "Gouging Fire",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Too hot to handle: a Gouging Fire Pokémon card 🌋🔥\nGouging Fire is the Fire/Dragon Ancient Paradox Pokémon that echoes Entei.\nHandmade holo full art proxy card at real card size, glowing like fresh lava.\n\nEntei or Gouging Fire: which beast guards your binder? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the lava to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gougingfire #pokemonscarlet #pokemoncards #customcards #fanartdesignsmx",
+   "caption_fb": "Too hot to handle: a Gouging Fire Pokémon card 🌋🔥\nGouging Fire is the Fire/Dragon Ancient Paradox Pokémon that echoes Entei.\nHandmade holo full art proxy card at real card size, glowing like fresh lava.\n\nEntei or Gouging Fire: which beast guards your binder? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Gouging Fire is waiting here: https://fanartsdesignsmx.etsy.com/listing/4625723223\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gougingfire #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-02-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-02T12:00:00-06:00",
+   "pokemon": "Eevee",
+   "listing_id": null,
+   "design_keys": [
+    "133-eevee-8",
+    "133-eevee-2",
+    "133-eevee-7",
+    "133-eevee-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_8.jpg",
+     "alt": "Eevee EX Pokémon fan art card with Eevee smiling on a shining gold background wrapped in purple ribbons, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450550/133_Eevee_1.jpg"
+     ],
+     "alt": "Eevee EX partying with a crowd of starter Pokémon, Eevee bounding over a rainbow flower hill and Eevee exploring a cozy room next to a treasure chest: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Eevee EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Eight ways to evolve, one golden Eevee EX Pokémon card 🌟\n\nTCG Pocket Eevee, now a handmade holo proxy at real card size.\nThree more Eevee are hiding on slide 3 ➡️\n\nWhich Eeveelution would you evolve it into? 👇\n\n✨ Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#eevee #eeveelution #tcgpocket #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Eight ways to evolve, one golden Eevee EX Pokémon card 🌟\n\nTCG Pocket Eevee, now a handmade holo proxy at real card size.\nThree more Eevee are hiding on slide 3 ➡️\n\nWhich Eeveelution would you evolve it into? 👇\n\n✨ Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=eevee\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#eevee #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-02-r2",
+   "type": "reel",
+   "publish_at": "2026-12-02T14:00:00-06:00",
+   "pokemon": "Azelf",
+   "listing_id": 4553591000,
+   "design_key": "482-azelf-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/482_Azelf_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Azelf just jumped out of TCG Pocket...",
+      "and refuses to go back."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Now it's handmade,",
+      "shimmering holo,",
+      "and real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Bundle two or more",
+      [
+       "to knock off twenty-five percent",
+       "to knock off 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Your Azelf is waiting in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 148823,
+   "music_seed": 277040,
+   "highlight": [
+    "Azelf",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Willpower you can hold: an Azelf Pokémon card from TCG Pocket 💙✨\nAzelf, the Willpower Pokémon, guards Lake Valor in Sinnoh with Uxie and Mesprit.\nThis Pocket-only card, now physical: a handmade holo proxy at real card size.\n\nUxie, Mesprit or Azelf: which lake guardian is yours? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Azelf is one tap away: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#azelf #lakeguardians #tcgpocket #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Willpower you can hold: an Azelf Pokémon card from TCG Pocket 💙✨\nAzelf, the Willpower Pokémon, guards Lake Valor in Sinnoh with Uxie and Mesprit.\nThis Pocket-only card, now physical: a handmade holo proxy at real card size.\n\nUxie, Mesprit or Azelf: which lake guardian is yours? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring Azelf off the screen: https://fanartsdesignsmx.etsy.com/listing/4553591000\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#azelf #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-02-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-02T18:00:00-06:00",
+   "pokemon": "Incineroar",
+   "listing_id": 4628336267,
+   "design_keys": [
+    "727_incineroar_5",
+    "727_incineroar_3",
+    "727_incineroar_4",
+    "727_incineroar_2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1795974529/727_Incineroar_5.jpg",
+     "alt": "Incineroar EX Pokémon fan art card with Incineroar flexing in a wrestling ring under arena lights, championship belt on, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795974526/727_Incineroar_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795974528/727_Incineroar_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795974525/727_Incineroar_2.jpg"
+     ],
+     "alt": "Incineroar roaring through a sea of flames, Incineroar flexing in front of a purple volcano and Incineroar EX posing under a starry sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Incineroar EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Ding ding! This Incineroar EX Pokémon card wins by knockout 🔥\n\nA handmade holo full art proxy, built to real card size.\nSlide 3 has three more Incineroar, one a TCG Pocket card ➡️\n\nWhich Incineroar takes the title belt? 👇\n\n🥊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#incineroar #litten #pokemoncards #holocards #fanartdesignsmx",
+   "caption_fb": "Ding ding! This Incineroar EX Pokémon card wins by knockout 🔥\n\nA handmade holo full art proxy, built to real card size.\nSlide 3 has three more Incineroar, one a TCG Pocket card ➡️\n\nWhich Incineroar takes the title belt? 👇\n\n🥊 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4628336267\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#incineroar #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-02-r3",
+   "type": "reel",
+   "publish_at": "2026-12-02T20:30:00-06:00",
+   "pokemon": "Scream Tail",
+   "listing_id": 4625728868,
+   "design_key": "985-scream-tail-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641801/985_Scream_Tail_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Scream Tail looks like a sweet Jigglypuff...",
+      "until it opens its mouth."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade,",
+      "jungle-green holo,",
+      "real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Scoop up two or more",
+      [
+       "and you'll keep twenty-five percent",
+       "and you'll keep 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the scream to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 678506,
+   "music_seed": 946305,
+   "highlight": [
+    "Scream Tail",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Cute until it screams: a Scream Tail Pokémon card 🌴🩷\nScream Tail is the Fairy/Psychic Ancient Paradox Pokémon that echoes Jigglypuff.\nHandmade holo full art proxy card, real card size, jungle vibes and all.\n\nJigglypuff or Scream Tail: who sings you to sleep? 👇\n\n🩷 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the scream to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#screamtail #jigglypuff #pokemonfanart #holocards #fanartdesignsmx",
+   "caption_fb": "Cute until it screams: a Scream Tail Pokémon card 🌴🩷\nScream Tail is the Fairy/Psychic Ancient Paradox Pokémon that echoes Jigglypuff.\nHandmade holo full art proxy card, real card size, jungle vibes and all.\n\nJigglypuff or Scream Tail: who sings you to sleep? 👇\n\n🩷 Buy 2+ cards, save 25% with code 25OFF\n🛒 Scream Tail is right here: https://fanartsdesignsmx.etsy.com/listing/4625728868\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#screamtail #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

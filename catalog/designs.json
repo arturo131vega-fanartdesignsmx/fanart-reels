@@ -3457,7 +3457,9 @@
   "listing_id": 4553591000,
   "design_label": "Design 3 Azelf",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/482_Azelf_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -9845,7 +9847,9 @@
   "card_name": "Scream Tail",
   "listing_id": 4625728868,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641801/985_Scream_Tail_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -10185,7 +10189,9 @@
   "card_name": "Gouging Fire",
   "listing_id": 4625723223,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641835/1020_Gouging_Fire_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -13341,7 +13347,9 @@
   "card_name": "Incineroar 2",
   "listing_id": 4628336267,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974525/727_Incineroar_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "TCG Pocket artwork (A3-182 Incineroar ex, 162 inliers), not a physical card",
@@ -13365,7 +13373,9 @@
   "card_name": "Incineroar 3",
   "listing_id": 4628336267,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974526/727_Incineroar_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match Incineroar V swsh3.5-8, 31 inliers, different illustration by eye)",
@@ -13377,7 +13387,9 @@
   "card_name": "Incineroar 4",
   "listing_id": 4628336267,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974528/727_Incineroar_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 5 inliers)",
@@ -13389,7 +13401,9 @@
   "card_name": "Incineroar 5",
   "listing_id": 4628336267,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795974529/727_Incineroar_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-02"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 4 inliers)",
@@ -14792,5 +14806,509 @@
   "reason": "Official artwork: recolor of Ethan's Typhlosion SV9a-070 / sv10-190 (20 inliers, same illustration)",
   "pocket": false,
   "added": "2026-11-30"
+ },
+ "3-mega-venusaur-1": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450291/03_Mega_Venusaur_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 153,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as physical Mega Venusaur ex me01-177 (153 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-2": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-3": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-4": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 153
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (B1a-083 Mega Venusaur ex, 153 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-5": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 74
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (B1a-076 Mega Venusaur ex, 74 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-6": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); name + attack Critical Bloom = TCG Pocket Mega Venusaur ex (Crimson Blaze)",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-7": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_7.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 9,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 9 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-mega-venusaur-8": {
+  "pokemon": "Venusaur",
+  "card_name": "Mega Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_8.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 75,
+   "pocket_max": 6
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as physical Mega Venusaur ex me01-155 (75 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-1": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450307/03_Venusaur_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 142
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (P-A-018 Venusaur, 142 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-2": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/03_Venusaur_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 45,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Venusaur ex special art rare SV2a-200 / sv03.5-198 (45/33 inliers, same art and crop)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-3": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450300/03_Venusaur_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 12
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (12 inliers on Pocket A1-003, different illustration by eye)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-4": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450288/03_Venusaur_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 80
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1-251 Venusaur ex, 80 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-5": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450313/03_Venusaur_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 5
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: prints an official illustrator name (Illus. Yuriko Akase), not Arturo Vega",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-6": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450302/03_Venusaur_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); name + attacks (Sunny Heal / Solar Beam) look like the TCG Pocket Crimson Blaze Venusaur",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-shiny": {
+  "pokemon": "Venusaur",
+  "card_name": "Shiny Venusaur EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450295/03_Venusaur_Shiny.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 25,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: shiny recolor of Venusaur ex SV2a-200 / sv03.5-198 (25/20 inliers, same illustration)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "3-venusaur-vmax": {
+  "pokemon": "Venusaur",
+  "card_name": "Venusaur VMAX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450303/03_Venusaur_VMAX.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 3
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card prints a set symbol + set number 13/95 (rule 1); artwork no official match (max 4 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-1": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450550/133_Eevee_1.jpg",
+  "used": [
+   "2026-12-02"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 199
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A1-248 Eevee, 199 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-2": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_2.jpg",
+  "used": [
+   "2026-12-02"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); name + attacks = TCG Pocket Eevee ex (Veevee 'volve / Bite)",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-4": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450551/133_Eevee_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 98
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-078 Eevee, 98 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-5": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450496/133_Eevee_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 154,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as physical promo Eevee svp-173 (154 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-6": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450607/133_Eevee_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 201,
+   "pocket_max": 5
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as illustration rare Eevee sv06-188 / SV5a-078 (201 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-7": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_7.jpg",
+  "used": [
+   "2026-12-02"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); name + attack Continuous Steps = TCG Pocket Eevee A1a-061",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-8": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_8.jpg",
+  "used": [
+   "2026-12-02"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers); name + attacks = TCG Pocket Eevee ex (Veevee 'volve / Bite)",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-9": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450494/133_Eevee_9.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 135
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-092 Eevee ex, 135 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-10": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_10.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 126,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as physical Eevee me06-114 (126 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-11": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450366/133_Eevee_11.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 53
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-083 Eevee ex, 53 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-shiny-1": {
+  "pokemon": "Eevee",
+  "card_name": "Shiny Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450416/133_Eevee_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 105
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork (A3b-092 Eevee ex, 105 inliers), not a physical card",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-shiny-2": {
+  "pokemon": "Eevee",
+  "card_name": "Shiny Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450420/133_Eevee_Shiny_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); shiny recolor of design 133-eevee-2 (do not pair them); Pocket Eevee ex name + attacks",
+  "pocket": true,
+  "added": "2026-12-01"
+ },
+ "133-eevee-tera-1": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450603/133_Eevee_Tera_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 77,
+   "pocket_max": 21
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Eevee ex sv08.5-167 / SV8a-223 (77 inliers); also prints set number 13/95 and (c)2024 Pokemon line",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-tera-2": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_Tera_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 129,
+   "pocket_max": 21
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Eevee ex svp-174 / SV8a-224 (129 inliers); also prints set number 13/95 and (c)2024 Pokemon line",
+  "pocket": false,
+  "added": "2026-12-01"
+ },
+ "133-eevee-vmax": {
+  "pokemon": "Eevee",
+  "card_name": "Eevee VMAX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_VMAX.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 5
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card prints a set symbol + set number 13/95 (rule 1); artwork itself no official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-12-01"
  }
 }
