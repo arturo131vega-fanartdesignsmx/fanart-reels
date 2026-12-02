@@ -1,207 +1,221 @@
 {
  "candidates": [
   {
-   "key": "9-blastoise-1",
-   "name": "09_Blastoise_1",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450321/09_Blastoise_1.jpg"
+   "key": "3-mega-venusaur-1",
+   "name": "03_Mega_Venusaur_1",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450291/03_Mega_Venusaur_1.jpg"
   },
   {
-   "key": "9-blastoise-2",
-   "name": "09_Blastoise_2",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_2.jpg"
+   "key": "3-mega-venusaur-2",
+   "name": "03_Mega_Venusaur_2",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_2.jpg"
   },
   {
-   "key": "9-blastoise-3",
-   "name": "09_Blastoise_3",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_3.jpg"
+   "key": "3-mega-venusaur-3",
+   "name": "03_Mega_Venusaur_3",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_3.jpg"
   },
   {
-   "key": "9-blastoise-4",
-   "name": "09_Blastoise_4",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450341/09_Blastoise_4.jpg"
+   "key": "3-mega-venusaur-4",
+   "name": "03_Mega_Venusaur_4",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_4.jpg"
   },
   {
-   "key": "9-blastoise-5",
-   "name": "09_Blastoise_5",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450382/09_Blastoise_5.jpg"
+   "key": "3-mega-venusaur-5",
+   "name": "03_Mega_Venusaur_5",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_5.jpg"
   },
   {
-   "key": "9-blastoise-6",
-   "name": "09_Blastoise_6",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_6.jpg"
+   "key": "3-mega-venusaur-6",
+   "name": "03_Mega_Venusaur_6",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_6.jpg"
   },
   {
-   "key": "9-blastoise-7",
-   "name": "09_Blastoise_7",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_7.jpg"
+   "key": "3-mega-venusaur-7",
+   "name": "03_Mega_Venusaur_7",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_7.jpg"
   },
   {
-   "key": "9-blastoise-8",
-   "name": "09_Blastoise_8",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450323/09_Blastoise_8.jpg"
+   "key": "3-mega-venusaur-8",
+   "name": "03_Mega_Venusaur_8",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_8.jpg"
   },
   {
-   "key": "9-blastoise-9",
-   "name": "09_Blastoise_9",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794936679/09_Blastoise_9.jpg"
+   "key": "3-venusaur-1",
+   "name": "03_Venusaur_1",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450307/03_Venusaur_1.jpg"
   },
   {
-   "key": "9-blastoise-shiny-1",
-   "name": "09_Blastoise_Shiny_1",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450298/09_Blastoise_Shiny_1.jpg"
+   "key": "3-venusaur-2",
+   "name": "03_Venusaur_2",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/03_Venusaur_2.jpg"
   },
   {
-   "key": "9-blastoise-shiny-2",
-   "name": "09_Blastoise_Shiny_2",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450306/09_Blastoise_Shiny_2.jpg"
+   "key": "3-venusaur-3",
+   "name": "03_Venusaur_3",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450300/03_Venusaur_3.jpg"
   },
   {
-   "key": "9-blastoise-tera-1",
-   "name": "09_Blastoise_Tera_1",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_Tera_1.jpg"
+   "key": "3-venusaur-4",
+   "name": "03_Venusaur_4",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450288/03_Venusaur_4.jpg"
   },
   {
-   "key": "9-blastoise-vmax",
-   "name": "09_Blastoise_VMAX",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450392/09_Blastoise_VMAX.jpg"
+   "key": "3-venusaur-5",
+   "name": "03_Venusaur_5",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450313/03_Venusaur_5.jpg"
   },
   {
-   "key": "9-mega-blastoise-1",
-   "name": "09_Mega_Blastoise_1",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450350/09_Mega_Blastoise_1.jpg"
+   "key": "3-venusaur-6",
+   "name": "03_Venusaur_6",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450302/03_Venusaur_6.jpg"
   },
   {
-   "key": "9-mega-blastoise-2",
-   "name": "09_Mega_Blastoise_2",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_2.jpg"
+   "key": "3-venusaur-shiny",
+   "name": "03_Venusaur_Shiny",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450295/03_Venusaur_Shiny.jpg"
   },
   {
-   "key": "9-mega-blastoise-3",
-   "name": "09_Mega_Blastoise_3",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_3.jpg"
+   "key": "3-venusaur-vmax",
+   "name": "03_Venusaur_VMAX",
+   "pokemon": "Venusaur",
+   "dex": 3,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450303/03_Venusaur_VMAX.jpg"
   },
   {
-   "key": "9-mega-blastoise-4",
-   "name": "09_Mega_Blastoise_4",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450325/09_Mega_Blastoise_4.jpg"
+   "key": "133-eevee-1",
+   "name": "133_Eevee_1",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450550/133_Eevee_1.jpg"
   },
   {
-   "key": "9-mega-blastoise-5",
-   "name": "09_Mega_Blastoise_5",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450308/09_Mega_Blastoise_5.jpg"
+   "key": "133-eevee-2",
+   "name": "133_Eevee_2",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_2.jpg"
   },
   {
-   "key": "9-mega-blastoise-6",
-   "name": "09_Mega_Blastoise_6",
-   "pokemon": "Blastoise",
-   "dex": 9,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450309/09_Mega_Blastoise_6.jpg"
+   "key": "133-eevee-4",
+   "name": "133_Eevee_4",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450551/133_Eevee_4.jpg"
   },
   {
-   "key": "157-typhlosion-1",
-   "name": "157_Typhlosion_1",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640204/157_Typhlosion_1.jpg"
+   "key": "133-eevee-5",
+   "name": "133_Eevee_5",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450496/133_Eevee_5.jpg"
   },
   {
-   "key": "157-typhlosion-2",
-   "name": "157_Typhlosion_2",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640216/157_Typhlosion_2.jpg"
+   "key": "133-eevee-6",
+   "name": "133_Eevee_6",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450607/133_Eevee_6.jpg"
   },
   {
-   "key": "157-typhlosion-3",
-   "name": "157_Typhlosion_3",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640184/157_Typhlosion_3.jpg"
+   "key": "133-eevee-7",
+   "name": "133_Eevee_7",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_7.jpg"
   },
   {
-   "key": "157-typhlosion-4",
-   "name": "157_Typhlosion_4",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640159/157_Typhlosion_4.jpg"
+   "key": "133-eevee-8",
+   "name": "133_Eevee_8",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_8.jpg"
   },
   {
-   "key": "157-typhlosion-hisui-1",
-   "name": "157_Typhlosion_Hisui_1",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640183/157_Typhlosion_Hisui_1.jpg"
+   "key": "133-eevee-9",
+   "name": "133_Eevee_9",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450494/133_Eevee_9.jpg"
   },
   {
-   "key": "157-typhlosion-hisui-2",
-   "name": "157_Typhlosion_Hisui_2",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640208/157_Typhlosion_Hisui_2.jpg"
+   "key": "133-eevee-10",
+   "name": "133_Eevee_10",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_10.jpg"
   },
   {
-   "key": "157-typhlosion-hisui-3",
-   "name": "157_Typhlosion_Hisui_3",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg"
+   "key": "133-eevee-11",
+   "name": "133_Eevee_11",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450366/133_Eevee_11.jpg"
   },
   {
-   "key": "157-typhlosion-hisui-4",
-   "name": "157_Typhlosion_Hisui_4",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640161/157_Typhlosion_Hisui_4.jpg"
+   "key": "133-eevee-shiny-1",
+   "name": "133_Eevee_Shiny_1",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450416/133_Eevee_Shiny_1.jpg"
   },
   {
-   "key": "157-typhlosion-hisui-5",
-   "name": "157_Typhlosion_Hisui_5",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640229/157_Typhlosion_Hisui_5.jpg"
+   "key": "133-eevee-shiny-2",
+   "name": "133_Eevee_Shiny_2",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450420/133_Eevee_Shiny_2.jpg"
   },
   {
-   "key": "157-typhlosion-shiny-1",
-   "name": "157_Typhlosion_Shiny_1",
-   "pokemon": "Typhlosion",
-   "dex": 157,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640182/157_Typhlosion_Shiny_1.jpg"
+   "key": "133-eevee-tera-1",
+   "name": "133_Eevee_Tera_1",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450603/133_Eevee_Tera_1.jpg"
+  },
+  {
+   "key": "133-eevee-tera-2",
+   "name": "133_Eevee_Tera_2",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_Tera_2.jpg"
+  },
+  {
+   "key": "133-eevee-vmax",
+   "name": "133_Eevee_VMAX",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_VMAX.jpg"
   }
  ]
 }
