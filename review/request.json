@@ -62,7 +62,48 @@
    "pokemon": "Rillaboom",
    "dex": 812,
    "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239035/812_Rillaboom_VMAX.jpg"
+  },
+  {
+   "key": "813-scorbunny-1",
+   "name": "813_Scorbunny_1",
+   "pokemon": "Scorbunny",
+   "dex": 813,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241231/813_Scorbunny_1.jpg"
+  },
+  {
+   "key": "813-scorbunny-2",
+   "name": "813_Scorbunny_2",
+   "pokemon": "Scorbunny",
+   "dex": 813,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241233/813_Scorbunny_2.jpg"
+  },
+  {
+   "key": "813-scorbunny-3",
+   "name": "813_Scorbunny_3",
+   "pokemon": "Scorbunny",
+   "dex": 813,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241234/813_Scorbunny_3.jpg"
+  },
+  {
+   "key": "814-raboot-1",
+   "name": "814_Raboot_1",
+   "pokemon": "Raboot",
+   "dex": 814,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241236/814_Raboot_1.jpg"
+  },
+  {
+   "key": "814-raboot-2",
+   "name": "814_Raboot_2",
+   "pokemon": "Raboot",
+   "dex": 814,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241238/814_Raboot_2.jpg"
+  },
+  {
+   "key": "814-raboot-3",
+   "name": "814_Raboot_3",
+   "pokemon": "Raboot",
+   "dex": 814,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241240/814_Raboot_3.jpg"
   }
- ],
- "retry": "2026-12-02T19:40Z"
+ ]
 }
