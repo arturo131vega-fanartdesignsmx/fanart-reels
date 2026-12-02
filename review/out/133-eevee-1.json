@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "133-eevee-1",
+  "name": "133_Eevee_1",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450550/133_Eevee_1.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "A1-248",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 199,
+   "set": "Genetic Apex",
+   "illustrator": "sowsow",
+   "hp": 60,
+   "attacks": [
+    "Tackle"
+   ]
+  },
+  {
+   "id": "neo2-38",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv08.5-075",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "30th-117",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

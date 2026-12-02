@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "133-eevee-10",
+  "name": "133_Eevee_10",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450491/133_Eevee_10.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "me06-114",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 126,
+   "set": "Delta Reign",
+   "illustrator": "Hideki Ishikawa",
+   "hp": 70,
+   "attacks": [
+    "Nap",
+    "Headbutt"
+   ]
+  },
+  {
+   "id": "fut2020-2",
+   "lang": "en",
+   "name": "Eevee on the Ball",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "swsh12.5-108",
+   "lang": "en",
+   "name": "Eevee V",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "SV6a-050",
+   "lang": "ja",
+   "name": "イーブイ",
+   "pocket": false,
+   "inliers": 7
+  }
+ ]
+}

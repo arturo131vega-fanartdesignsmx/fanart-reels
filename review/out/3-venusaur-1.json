@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "3-venusaur-1",
+  "name": "03_Venusaur_1",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450307/03_Venusaur_1.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "P-A-018",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 142,
+   "set": "Promos-A",
+   "illustrator": "Kuroimori",
+   "hp": 160,
+   "attacks": [
+    "Mega Drain"
+   ]
+  },
+  {
+   "id": "sv07-001",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "xy12-100",
+   "lang": "en",
+   "name": "M Venusaur EX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "ex6-112",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

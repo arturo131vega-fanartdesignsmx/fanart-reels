@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "3-venusaur-shiny",
+  "name": "03_Venusaur_Shiny",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450295/03_Venusaur_Shiny.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "SV2a-200",
+   "lang": "ja",
+   "name": "フシギバナex",
+   "pocket": false,
+   "inliers": 25,
+   "set": "ポケモンカード151",
+   "illustrator": "Yoriyuki Ikegami",
+   "hp": 340,
+   "attacks": [
+    "もうどくウィップ"
+   ]
+  },
+  {
+   "id": "sv03.5-198",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": false,
+   "inliers": 20,
+   "set": "151",
+   "illustrator": "Yoriyuki Ikegami",
+   "hp": 340,
+   "attacks": [
+    "Dangerous Toxwhip"
+   ]
+  },
+  {
+   "id": "swshp-SWSH100",
+   "lang": "en",
+   "name": "Venusaur V",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sm12-1",
+   "lang": "en",
+   "name": "Venusaur & Snivy GX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

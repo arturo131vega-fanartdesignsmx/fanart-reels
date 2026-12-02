@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "3-mega-venusaur-8",
+  "name": "03_Mega_Venusaur_8",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_8.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "me01-155",
+   "lang": "en",
+   "name": "Mega Venusaur ex",
+   "pocket": false,
+   "inliers": 75,
+   "set": "Mega Evolution",
+   "illustrator": "5ban Graphics",
+   "hp": 380,
+   "attacks": [
+    "Jungle Dump"
+   ]
+  },
+  {
+   "id": "A3-212",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "P-A-018",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "A1-251",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

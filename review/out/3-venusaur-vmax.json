@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "3-venusaur-vmax",
+  "name": "03_Venusaur_VMAX",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450303/03_Venusaur_VMAX.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "bw5-3",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ru1-1",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "B1a-004",
+   "lang": "en",
+   "name": "Mega Venusaur ex",
+   "pocket": true,
+   "inliers": 3
+  },
+  {
+   "id": "base4-18",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

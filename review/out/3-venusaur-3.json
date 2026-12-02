@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "3-venusaur-3",
+  "name": "03_Venusaur_3",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450300/03_Venusaur_3.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "A1-003",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 12,
+   "set": "Genetic Apex",
+   "illustrator": "Ryota Murayama",
+   "hp": 160,
+   "attacks": [
+    "Mega Drain"
+   ]
+  },
+  {
+   "id": "ex6-112",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SV2a-003",
+   "lang": "ja",
+   "name": "フシギバナex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "B1a-003",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

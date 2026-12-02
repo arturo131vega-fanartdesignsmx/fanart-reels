@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "133-eevee-2",
+  "name": "133_Eevee_2",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_2.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "pop3-13",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "svp-173",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-030",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "neo2-38",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

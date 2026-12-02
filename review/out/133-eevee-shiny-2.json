@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "133-eevee-shiny-2",
+  "name": "133_Eevee_Shiny_2",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450420/133_Eevee_Shiny_2.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "bw5-83",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "S10P-054",
+   "lang": "ja",
+   "name": "イーブイ",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-030",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "ecard3-54",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

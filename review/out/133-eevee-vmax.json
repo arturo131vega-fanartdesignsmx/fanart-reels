@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "133-eevee-vmax",
+  "name": "133_Eevee_VMAX",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_VMAX.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "swshp-SWSH087",
+   "lang": "en",
+   "name": "Eevee VMAX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "A3b-055",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "sm12-166",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "neo2-38",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "3-mega-venusaur-5",
+  "name": "03_Mega_Venusaur_5",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_5.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "B1a-076",
+   "lang": "en",
+   "name": "Mega Venusaur ex",
+   "pocket": true,
+   "inliers": 74,
+   "set": "Crimson Blaze",
+   "illustrator": "PLANETA CG Works",
+   "hp": 240,
+   "attacks": [
+    "Critical Bloom"
+   ]
+  },
+  {
+   "id": "base4-18",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "A1-004",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "xyp-XY28",
+   "lang": "en",
+   "name": "Venusaur EX",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

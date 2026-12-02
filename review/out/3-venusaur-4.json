@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "3-venusaur-4",
+  "name": "03_Venusaur_4",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450288/03_Venusaur_4.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "A1-251",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": true,
+   "inliers": 80,
+   "set": "Genetic Apex",
+   "illustrator": "PLANETA CG Works",
+   "hp": 190,
+   "attacks": [
+    "Razor Leaf",
+    "Giant Bloom"
+   ]
+  },
+  {
+   "id": "A3-230",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": true,
+   "inliers": 7
+  },
+  {
+   "id": "swshp-SWSH100",
+   "lang": "en",
+   "name": "Venusaur V",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "xy12-1",
+   "lang": "en",
+   "name": "Venusaur EX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "133-eevee-11",
+  "name": "133_Eevee_11",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450366/133_Eevee_11.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "A3b-083",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 53,
+   "set": "Eevee Grove",
+   "illustrator": "PLANETA CG Works",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  {
+   "id": "sm12-167",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "hgss3-48",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "ex11-68",
+   "lang": "en",
+   "name": "Eevee δ",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

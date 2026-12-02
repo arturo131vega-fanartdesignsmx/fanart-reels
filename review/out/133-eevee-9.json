@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "133-eevee-9",
+  "name": "133_Eevee_9",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450494/133_Eevee_9.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "A3b-092",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 135,
+   "set": "Eevee Grove",
+   "illustrator": "kurumitsu",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  {
+   "id": "ex11-69",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SVLN-009",
+   "lang": "ja",
+   "name": "イーブイ",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV2a-133",
+   "lang": "ja",
+   "name": "イーブイ",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

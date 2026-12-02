@@ -1,0 +1,68 @@
+{
+ "candidate": {
+  "key": "133-eevee-tera-2",
+  "name": "133_Eevee_Tera_2",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450555/133_Eevee_Tera_2.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "svp-174",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": false,
+   "inliers": 129,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Natsuko Shoji été",
+   "hp": 200,
+   "attacks": [
+    "Coruscating Quartz"
+   ]
+  },
+  {
+   "id": "SV8a-224",
+   "lang": "ja",
+   "name": "イーブイex",
+   "pocket": false,
+   "inliers": 108,
+   "set": "テラスタルフェスex",
+   "illustrator": "Natsuko Shoji été",
+   "hp": 200,
+   "attacks": [
+    "クォーツシャイン"
+   ]
+  },
+  {
+   "id": "P-A-030",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 21,
+   "set": "Promos-A",
+   "illustrator": "En Morikura",
+   "hp": 60,
+   "attacks": [
+    "Growl"
+   ]
+  },
+  {
+   "id": "A1a-061",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 19,
+   "set": "Mythical Island",
+   "illustrator": "Hitoshi Ariga",
+   "hp": 60,
+   "attacks": [
+    "Continuous Steps"
+   ]
+  }
+ ]
+}

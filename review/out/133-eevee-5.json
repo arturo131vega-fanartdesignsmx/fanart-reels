@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "133-eevee-5",
+  "name": "133_Eevee_5",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450496/133_Eevee_5.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "svp-173",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 154,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Makura Tami",
+   "hp": 50,
+   "attacks": [
+    "Reckless Charge"
+   ]
+  },
+  {
+   "id": "col1-56",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "fut2020-2",
+   "lang": "en",
+   "name": "Eevee on the Ball",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "bw5-84",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

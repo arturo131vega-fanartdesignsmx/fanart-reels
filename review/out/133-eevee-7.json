@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "133-eevee-7",
+  "name": "133_Eevee_7",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450490/133_Eevee_7.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "svp-043",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A3b-092",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "gym2-51",
+   "lang": "en",
+   "name": "Lt. Surge's Eevee",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm5-105",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

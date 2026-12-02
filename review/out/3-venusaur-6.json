@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "3-venusaur-6",
+  "name": "03_Venusaur_6",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450302/03_Venusaur_6.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "dp3-20",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "ecard1-68",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xy12-1",
+   "lang": "en",
+   "name": "Venusaur EX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "xy12-2",
+   "lang": "en",
+   "name": "M Venusaur EX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

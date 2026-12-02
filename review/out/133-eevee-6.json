@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "133-eevee-6",
+  "name": "133_Eevee_6",
+  "pokemon": "Eevee",
+  "dex": 133,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450607/133_Eevee_6.jpg"
+ },
+ "official_cards_checked": 108,
+ "lookup": {
+  "en": 112,
+  "ja": 49
+ },
+ "top": [
+  {
+   "id": "sv06-188",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 201,
+   "set": "Twilight Masquerade",
+   "illustrator": "Narumi Sato",
+   "hp": 50,
+   "attacks": [
+    "Ascension",
+    "Quick Attack"
+   ]
+  },
+  {
+   "id": "SV5a-078",
+   "lang": "ja",
+   "name": "イーブイ",
+   "pocket": false,
+   "inliers": 193,
+   "set": "クリムゾンヘイズ",
+   "illustrator": "Narumi Sato",
+   "hp": 50,
+   "attacks": [
+    "かくせい",
+    "でんこうせっか"
+   ]
+  },
+  {
+   "id": "hgss3-47",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "A3b-078",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 5
+  }
+ ]
+}

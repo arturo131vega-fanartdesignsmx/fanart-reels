@@ -1,574 +1,615 @@
 {
- "9-blastoise-1": {
-  "name": "09_Blastoise_1",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "SV2a-202",
-   "lang": "ja",
-   "name": "カメックスex",
-   "pocket": false,
-   "inliers": 19,
-   "set": "ポケモンカード151",
-   "illustrator": "Mitsuhiro Arita",
-   "hp": 330,
-   "attacks": [
-    "ツインカノン"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-2": {
-  "name": "09_Blastoise_2",
+ "3-mega-venusaur-1": {
+  "name": "03_Mega_Venusaur_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "A1-256",
+   "id": "me01-177",
    "lang": "en",
-   "name": "Blastoise ex",
-   "pocket": true,
-   "inliers": 120,
-   "set": "Genetic Apex",
-   "illustrator": "PLANETA CG Works",
-   "hp": 180,
-   "attacks": [
-    "Surf",
-    "Hydro Bazooka"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-3": {
-  "name": "09_Blastoise_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A1-055",
-   "lang": "en",
-   "name": "Blastoise",
-   "pocket": true,
-   "inliers": 42,
-   "set": "Genetic Apex",
-   "illustrator": "Nurikabe",
-   "hp": 150,
-   "attacks": [
-    "Hydro Pump"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-4": {
-  "name": "09_Blastoise_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "base5-3",
-   "lang": "en",
-   "name": "Dark Blastoise",
+   "name": "Mega Venusaur ex",
    "pocket": false,
-   "inliers": 5
+   "inliers": 153,
+   "set": "Mega Evolution",
+   "illustrator": "mashu",
+   "hp": 380,
+   "attacks": [
+    "Jungle Dump"
+   ]
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-blastoise-5": {
-  "name": "09_Blastoise_5",
+ "3-mega-venusaur-2": {
+  "name": "03_Mega_Venusaur_2",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "ex14-14",
+   "id": "xy12-2",
    "lang": "en",
-   "name": "Blastoise",
+   "name": "M Venusaur EX",
    "pocket": false,
    "inliers": 6
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-blastoise-6": {
-  "name": "09_Blastoise_6",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "P-A-029",
-   "lang": "en",
-   "name": "Blastoise",
-   "pocket": true,
-   "inliers": 91,
-   "set": "Promos-A",
-   "illustrator": "danciao",
-   "hp": 150,
-   "attacks": [
-    "Hydro Pump"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-7": {
-  "name": "09_Blastoise_7",
+ "3-mega-venusaur-3": {
+  "name": "03_Mega_Venusaur_3",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "bw8-137",
+   "id": "gym2-4",
    "lang": "en",
-   "name": "Blastoise",
+   "name": "Erika's Venusaur",
    "pocket": false,
-   "inliers": 5
+   "inliers": 7
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-blastoise-8": {
-  "name": "09_Blastoise_8",
+ "3-mega-venusaur-4": {
+  "name": "03_Mega_Venusaur_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh10.5-017",
+   "id": "B1a-083",
    "lang": "en",
-   "name": "Blastoise",
-   "pocket": false,
-   "inliers": 79,
-   "set": "Pokémon GO",
-   "illustrator": "NC Empire",
-   "hp": 170,
-   "attacks": [
-    "Hydro Pump"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-9": {
-  "name": "09_Blastoise_9",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "base5-20",
-   "lang": "en",
-   "name": "Dark Blastoise",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-shiny-1": {
-  "name": "09_Blastoise_Shiny_1",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "SV2a-202",
-   "lang": "ja",
-   "name": "カメックスex",
-   "pocket": false,
-   "inliers": 19,
-   "set": "ポケモンカード151",
-   "illustrator": "Mitsuhiro Arita",
-   "hp": 330,
-   "attacks": [
-    "ツインカノン"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-shiny-2": {
-  "name": "09_Blastoise_Shiny_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A1-055",
-   "lang": "en",
-   "name": "Blastoise",
+   "name": "Mega Venusaur ex",
    "pocket": true,
-   "inliers": 50,
-   "set": "Genetic Apex",
-   "illustrator": "Nurikabe",
-   "hp": 150,
-   "attacks": [
-    "Hydro Pump"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-tera-1": {
-  "name": "09_Blastoise_Tera_1",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "A3-217",
-   "lang": "en",
-   "name": "Blastoise",
-   "pocket": true,
-   "inliers": 13,
-   "set": "Celestial Guardians",
-   "illustrator": "Nisota Niso",
-   "hp": 150,
-   "attacks": [
-    "Hydro Pump"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-blastoise-vmax": {
-  "name": "09_Blastoise_VMAX",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "swshp-SWSH103",
-   "lang": "en",
-   "name": "Blastoise VMAX",
-   "pocket": false,
-   "inliers": 19,
-   "set": "SWSH Black Star Promos",
-   "illustrator": "5ban Graphics",
-   "hp": 330,
-   "attacks": [
-    "Grand Falls",
-    "G-Max Bombard"
-   ]
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "9-mega-blastoise-1": {
-  "name": "09_Mega_Blastoise_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "B1a-084",
-   "lang": "en",
-   "name": "Mega Blastoise ex",
-   "pocket": true,
-   "inliers": 180,
+   "inliers": 153,
    "set": "Crimson Blaze",
-   "illustrator": "Kazumasa Yasukuni",
-   "hp": 230,
+   "illustrator": "Mori Yuu",
+   "hp": 240,
    "attacks": [
-    "Triple Bombardment"
+    "Critical Bloom"
    ]
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-mega-blastoise-2": {
-  "name": "09_Mega_Blastoise_2",
+ "3-mega-venusaur-5": {
+  "name": "03_Mega_Venusaur_5",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "B1a-078",
+   "id": "B1a-076",
    "lang": "en",
-   "name": "Mega Blastoise ex",
+   "name": "Mega Venusaur ex",
    "pocket": true,
-   "inliers": 25,
+   "inliers": 74,
    "set": "Crimson Blaze",
    "illustrator": "PLANETA CG Works",
-   "hp": 230,
+   "hp": 240,
    "attacks": [
-    "Triple Bombardment"
+    "Critical Bloom"
    ]
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-mega-blastoise-3": {
-  "name": "09_Mega_Blastoise_3",
+ "3-mega-venusaur-6": {
+  "name": "03_Mega_Venusaur_6",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh10.5-018",
+   "id": "xy12-2",
    "lang": "en",
-   "name": "Radiant Blastoise",
+   "name": "M Venusaur EX",
    "pocket": false,
-   "inliers": 4
+   "inliers": 6
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-mega-blastoise-4": {
-  "name": "09_Mega_Blastoise_4",
+ "3-mega-venusaur-7": {
+  "name": "03_Mega_Venusaur_7",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "base1-2",
+   "id": "g1-2",
    "lang": "en",
-   "name": "Blastoise",
+   "name": "M Venusaur EX",
    "pocket": false,
-   "inliers": 4
+   "inliers": 9
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-mega-blastoise-5": {
-  "name": "09_Mega_Blastoise_5",
-  "verdict": "NO_ART_MATCH",
+ "3-mega-venusaur-8": {
+  "name": "03_Mega_Venusaur_8",
+  "verdict": "ART_MATCH",
   "best": {
-   "id": "swshp-SWSH101",
+   "id": "me01-155",
    "lang": "en",
-   "name": "Blastoise V",
+   "name": "Mega Venusaur ex",
    "pocket": false,
-   "inliers": 4
+   "inliers": 75,
+   "set": "Mega Evolution",
+   "illustrator": "5ban Graphics",
+   "hp": 380,
+   "attacks": [
+    "Jungle Dump"
+   ]
   },
   "official_cards_checked": 57,
   "lookup": {
-   "en": 56,
-   "ja": 14
+   "en": 60,
+   "ja": 18
   }
  },
- "9-mega-blastoise-6": {
-  "name": "09_Mega_Blastoise_6",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "base1-2",
-   "lang": "en",
-   "name": "Blastoise",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 57,
-  "lookup": {
-   "en": 56,
-   "ja": 14
-  }
- },
- "157-typhlosion-1": {
-  "name": "157_Typhlosion_1",
+ "3-venusaur-1": {
+  "name": "03_Venusaur_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "SV9a-070",
-   "lang": "ja",
-   "name": "ヒビキのバクフーン",
-   "pocket": false,
-   "inliers": 42,
-   "set": "熱風のアリーナ",
-   "illustrator": "GIDORA",
-   "hp": 170,
-   "attacks": [
-    "バディブラスト",
-    "ばくねつほう"
-   ]
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-2": {
-  "name": "157_Typhlosion_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV9a-017",
-   "lang": "ja",
-   "name": "ヒビキのバクフーン",
-   "pocket": false,
-   "inliers": 110,
-   "set": "熱風のアリーナ",
-   "illustrator": "danciao",
-   "hp": 170,
-   "attacks": [
-    "バディブラスト",
-    "ばくねつほう"
-   ]
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-3": {
-  "name": "157_Typhlosion_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "S9a-029",
-   "lang": "ja",
-   "name": "ヒスイ バクフーンVSTAR",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-4": {
-  "name": "157_Typhlosion_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "np-34",
+   "id": "P-A-018",
    "lang": "en",
-   "name": "Typhlosion",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-hisui-1": {
-  "name": "157_Typhlosion_Hisui_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh10-052",
-   "lang": "en",
-   "name": "Hisuian Typhlosion",
-   "pocket": false,
-   "inliers": 50,
-   "set": "Astral Radiance",
-   "illustrator": "Kouki Saitou",
-   "hp": 150,
-   "attacks": [
-    "Shadow Bind"
-   ]
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-hisui-2": {
-  "name": "157_Typhlosion_Hisui_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh10-053",
-   "lang": "en",
-   "name": "Hisuian Typhlosion V",
-   "pocket": false,
-   "inliers": 59,
-   "set": "Astral Radiance",
-   "illustrator": "Shin Nagasawa",
-   "hp": 210,
-   "attacks": [
-    "Singe",
-    "Petrifying Flame"
-   ]
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-hisui-3": {
-  "name": "157_Typhlosion_Hisui_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "hgssp-HGSS09",
-   "lang": "en",
-   "name": "Typhlosion",
-   "pocket": false,
-   "inliers": 8
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-hisui-4": {
-  "name": "157_Typhlosion_Hisui_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "neo1-18",
-   "lang": "en",
-   "name": "Typhlosion",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 33,
-  "lookup": {
-   "en": 28,
-   "ja": 7
-  }
- },
- "157-typhlosion-hisui-5": {
-  "name": "157_Typhlosion_Hisui_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sm8-42",
-   "lang": "en",
-   "name": "Typhlosion",
-   "pocket": false,
-   "inliers": 26,
-   "set": "Lost Thunder",
-   "illustrator": "Kouki Saitou",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 142,
+   "set": "Promos-A",
+   "illustrator": "Kuroimori",
    "hp": 160,
    "attacks": [
-    "Lost Flame"
+    "Mega Drain"
    ]
   },
-  "official_cards_checked": 33,
+  "official_cards_checked": 57,
   "lookup": {
-   "en": 28,
-   "ja": 7
+   "en": 60,
+   "ja": 18
   }
  },
- "157-typhlosion-shiny-1": {
-  "name": "157_Typhlosion_Shiny_1",
-  "verdict": "POSSIBLE",
+ "3-venusaur-2": {
+  "name": "03_Venusaur_2",
+  "verdict": "ART_MATCH",
   "best": {
-   "id": "SV9a-070",
+   "id": "SV2a-200",
    "lang": "ja",
-   "name": "ヒビキのバクフーン",
+   "name": "フシギバナex",
    "pocket": false,
-   "inliers": 20,
-   "set": "熱風のアリーナ",
-   "illustrator": "GIDORA",
-   "hp": 170,
+   "inliers": 45,
+   "set": "ポケモンカード151",
+   "illustrator": "Yoriyuki Ikegami",
+   "hp": 340,
    "attacks": [
-    "バディブラスト",
-    "ばくねつほう"
+    "もうどくウィップ"
    ]
   },
-  "official_cards_checked": 33,
+  "official_cards_checked": 57,
   "lookup": {
-   "en": 28,
-   "ja": 7
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-3": {
+  "name": "03_Venusaur_3",
+  "verdict": "POSSIBLE",
+  "best": {
+   "id": "A1-003",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 12,
+   "set": "Genetic Apex",
+   "illustrator": "Ryota Murayama",
+   "hp": 160,
+   "attacks": [
+    "Mega Drain"
+   ]
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-4": {
+  "name": "03_Venusaur_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1-251",
+   "lang": "en",
+   "name": "Venusaur ex",
+   "pocket": true,
+   "inliers": 80,
+   "set": "Genetic Apex",
+   "illustrator": "PLANETA CG Works",
+   "hp": 190,
+   "attacks": [
+    "Razor Leaf",
+    "Giant Bloom"
+   ]
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-5": {
+  "name": "03_Venusaur_5",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "B1a-003",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": true,
+   "inliers": 5
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-6": {
+  "name": "03_Venusaur_6",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "dp3-20",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-shiny": {
+  "name": "03_Venusaur_Shiny",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "SV2a-200",
+   "lang": "ja",
+   "name": "フシギバナex",
+   "pocket": false,
+   "inliers": 25,
+   "set": "ポケモンカード151",
+   "illustrator": "Yoriyuki Ikegami",
+   "hp": 340,
+   "attacks": [
+    "もうどくウィップ"
+   ]
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "3-venusaur-vmax": {
+  "name": "03_Venusaur_VMAX",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "bw5-3",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 57,
+  "lookup": {
+   "en": 60,
+   "ja": 18
+  }
+ },
+ "133-eevee-1": {
+  "name": "133_Eevee_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A1-248",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 199,
+   "set": "Genetic Apex",
+   "illustrator": "sowsow",
+   "hp": 60,
+   "attacks": [
+    "Tackle"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-2": {
+  "name": "133_Eevee_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "pop3-13",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-4": {
+  "name": "133_Eevee_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-078",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 98,
+   "set": "Eevee Grove",
+   "illustrator": "Narumi Sato",
+   "hp": 60,
+   "attacks": [
+    "Collect"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-5": {
+  "name": "133_Eevee_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "svp-173",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 154,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Makura Tami",
+   "hp": 50,
+   "attacks": [
+    "Reckless Charge"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-6": {
+  "name": "133_Eevee_6",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv06-188",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 201,
+   "set": "Twilight Masquerade",
+   "illustrator": "Narumi Sato",
+   "hp": 50,
+   "attacks": [
+    "Ascension",
+    "Quick Attack"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-7": {
+  "name": "133_Eevee_7",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "svp-043",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-8": {
+  "name": "133_Eevee_8",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "bw11-RC14",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 7
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-9": {
+  "name": "133_Eevee_9",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-092",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 135,
+   "set": "Eevee Grove",
+   "illustrator": "kurumitsu",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-10": {
+  "name": "133_Eevee_10",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me06-114",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 126,
+   "set": "Delta Reign",
+   "illustrator": "Hideki Ishikawa",
+   "hp": 70,
+   "attacks": [
+    "Nap",
+    "Headbutt"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-11": {
+  "name": "133_Eevee_11",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-083",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 53,
+   "set": "Eevee Grove",
+   "illustrator": "PLANETA CG Works",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-shiny-1": {
+  "name": "133_Eevee_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-092",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 105,
+   "set": "Eevee Grove",
+   "illustrator": "kurumitsu",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-shiny-2": {
+  "name": "133_Eevee_Shiny_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "bw5-83",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-tera-1": {
+  "name": "133_Eevee_Tera_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv08.5-167",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": false,
+   "inliers": 77,
+   "set": "Prismatic Evolutions",
+   "illustrator": "tono",
+   "hp": 200,
+   "attacks": [
+    "Coruscating Quartz"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-tera-2": {
+  "name": "133_Eevee_Tera_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "svp-174",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": false,
+   "inliers": 129,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Natsuko Shoji été",
+   "hp": 200,
+   "attacks": [
+    "Coruscating Quartz"
+   ]
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
+  }
+ },
+ "133-eevee-vmax": {
+  "name": "133_Eevee_VMAX",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH087",
+   "lang": "en",
+   "name": "Eevee VMAX",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 108,
+  "lookup": {
+   "en": 112,
+   "ja": 49
   }
  }
 }

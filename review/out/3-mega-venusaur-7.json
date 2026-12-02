@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "3-mega-venusaur-7",
+  "name": "03_Mega_Venusaur_7",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_7.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "g1-2",
+   "lang": "en",
+   "name": "M Venusaur EX",
+   "pocket": false,
+   "inliers": 9
+  },
+  {
+   "id": "sm9-182",
+   "lang": "en",
+   "name": "Celebi & Venusaur GX",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "base4-18",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "bw5-3",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

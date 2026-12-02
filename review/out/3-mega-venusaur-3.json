@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "3-mega-venusaur-3",
+  "name": "03_Mega_Venusaur_3",
+  "pokemon": "Venusaur",
+  "dex": 3,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_3.jpg"
+ },
+ "official_cards_checked": 57,
+ "lookup": {
+  "en": 60,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "gym2-4",
+   "lang": "en",
+   "name": "Erika's Venusaur",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "ex14-28",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "xy12-1",
+   "lang": "en",
+   "name": "Venusaur EX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "lc-18",
+   "lang": "en",
+   "name": "Venusaur",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}
