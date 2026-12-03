@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "817-drizzile-1",
+  "name": "817_Drizzile_1",
+  "pokemon": "Drizzile",
+  "dex": 817,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796270853/817_Drizzile_1.jpg"
+ },
+ "official_cards_checked": 4,
+ "lookup": {
+  "en": 5,
+  "ja": 2
+ },
+ "top": [
+  {
+   "id": "me01-040",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 138,
+   "set": "Mega Evolution",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 100,
+   "attacks": [
+    "Double Stab"
+   ]
+  },
+  {
+   "id": "swsh6-42",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-56",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh1-57",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

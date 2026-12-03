@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "817-drizzile-3",
+  "name": "817_Drizzile_3",
+  "pokemon": "Drizzile",
+  "dex": 817,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796270857/817_Drizzile_3.jpg"
+ },
+ "official_cards_checked": 4,
+ "lookup": {
+  "en": 5,
+  "ja": 2
+ },
+ "top": [
+  {
+   "id": "swsh1-57",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-42",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 2
+  },
+  {
+   "id": "me01-040",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh1-56",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

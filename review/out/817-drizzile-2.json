@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "817-drizzile-2",
+  "name": "817_Drizzile_2",
+  "pokemon": "Drizzile",
+  "dex": 817,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796270854/817_Drizzile_2.jpg"
+ },
+ "official_cards_checked": 4,
+ "lookup": {
+  "en": 5,
+  "ja": 2
+ },
+ "top": [
+  {
+   "id": "swsh1-56",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 132,
+   "set": "Sword & Shield",
+   "illustrator": "Naoki Saito",
+   "hp": 90,
+   "attacks": [
+    "Water Drip"
+   ]
+  },
+  {
+   "id": "me01-040",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-57",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-42",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

@@ -491,5 +491,65 @@
    "en": 26,
    "ja": 13
   }
+ },
+ "817-drizzile-1": {
+  "name": "817_Drizzile_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me01-040",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 138,
+   "set": "Mega Evolution",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 100,
+   "attacks": [
+    "Double Stab"
+   ]
+  },
+  "official_cards_checked": 4,
+  "lookup": {
+   "en": 5,
+   "ja": 2
+  }
+ },
+ "817-drizzile-2": {
+  "name": "817_Drizzile_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh1-56",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 132,
+   "set": "Sword & Shield",
+   "illustrator": "Naoki Saito",
+   "hp": 90,
+   "attacks": [
+    "Water Drip"
+   ]
+  },
+  "official_cards_checked": 4,
+  "lookup": {
+   "en": 5,
+   "ja": 2
+  }
+ },
+ "817-drizzile-3": {
+  "name": "817_Drizzile_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh1-57",
+   "lang": "en",
+   "name": "Drizzile",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 4,
+  "lookup": {
+   "en": 5,
+   "ja": 2
+  }
  }
 }
