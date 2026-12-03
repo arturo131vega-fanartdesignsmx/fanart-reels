@@ -1,0 +1,48 @@
+[
+ {
+  "id": 4631083553,
+  "d": 0,
+  "t": "Cinderace & Cinderace EX Pokemon Proxy Card incl. Shiny – Handmade Fan Art",
+  "keep": [
+   9019210563,
+   9019210741,
+   9019210881,
+   9019211085,
+   8971407430,
+   8971407516
+  ],
+  "del": [],
+  "how": 9019211507,
+  "sfx": {
+   "9019210563": "all 5 designs",
+   "9019210741": "Design 1",
+   "9019210881": "Design 2",
+   "9019211085": "Design 3",
+   "8971407430": "Design 4 Shiny",
+   "8971407516": "Design 5"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ },
+ {
+  "id": 4631083615,
+  "d": 0,
+  "t": "Cinderace VMAX & Tera Cinderace EX Pokemon Proxy Card – Handmade Fan Art",
+  "keep": [
+   9019211701,
+   8971408006,
+   8971408136
+  ],
+  "del": [],
+  "how": 9019212087,
+  "sfx": {
+   "9019211701": "both designs",
+   "8971408006": "Design 1 VMAX",
+   "8971408136": "Design 2 Tera"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ }
+]
