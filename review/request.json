@@ -153,6 +153,27 @@
    "pokemon": "Cinderace",
    "dex": 815,
    "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263970/815_Cinderace_VMAX.jpg"
+  },
+  {
+   "key": "816-sobble-1",
+   "name": "816_Sobble_1",
+   "pokemon": "Sobble",
+   "dex": 816,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265648/816_Sobble_1.jpg"
+  },
+  {
+   "key": "816-sobble-2",
+   "name": "816_Sobble_2",
+   "pokemon": "Sobble",
+   "dex": 816,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265649/816_Sobble_2.jpg"
+  },
+  {
+   "key": "816-sobble-3",
+   "name": "816_Sobble_3",
+   "pokemon": "Sobble",
+   "dex": 816,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265651/816_Sobble_3.jpg"
   }
  ]
 }
