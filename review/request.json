@@ -244,6 +244,48 @@
    "pokemon": "Inteleon",
    "dex": 818,
    "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273567/818_Inteleon_VMAX.jpg"
+  },
+  {
+   "key": "906-sprigatito-1",
+   "name": "906_Sprigatito_1",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280609/906_Sprigatito_1.jpg"
+  },
+  {
+   "key": "906-sprigatito-2",
+   "name": "906_Sprigatito_2",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280611/906_Sprigatito_2.jpg"
+  },
+  {
+   "key": "906-sprigatito-3",
+   "name": "906_Sprigatito_3",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280614/906_Sprigatito_3.jpg"
+  },
+  {
+   "key": "906-sprigatito-4",
+   "name": "906_Sprigatito_4",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280615/906_Sprigatito_4.jpg"
+  },
+  {
+   "key": "906-sprigatito-5",
+   "name": "906_Sprigatito_5",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280617/906_Sprigatito_5.jpg"
+  },
+  {
+   "key": "906-sprigatito-6",
+   "name": "906_Sprigatito_6",
+   "pokemon": "Sprigatito",
+   "dex": 906,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280619/906_Sprigatito_6.jpg"
   }
  ]
 }
