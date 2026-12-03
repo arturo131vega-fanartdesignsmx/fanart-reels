@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "906-sprigatito-3",
+  "name": "906_Sprigatito_3",
+  "pokemon": "Sprigatito",
+  "dex": 906,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280614/906_Sprigatito_3.jpg"
+ },
+ "official_cards_checked": 19,
+ "lookup": {
+  "en": 18,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sv02-196",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 224,
+   "set": "Paldea Evolved",
+   "illustrator": "Kouki Saitou",
+   "hp": 60,
+   "attacks": [
+    "Gather Sunlight",
+    "Seed Bomb"
+   ]
+  },
+  {
+   "id": "SV1a-075",
+   "lang": "ja",
+   "name": "ニャオハ",
+   "pocket": false,
+   "inliers": 201,
+   "set": "トリプレットビート",
+   "illustrator": "Kouki Saitou",
+   "hp": 60,
+   "attacks": [
+    "ひざしをあつめる",
+    "タネばくだん"
+   ]
+  },
+  {
+   "id": "sv01-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv02-012",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

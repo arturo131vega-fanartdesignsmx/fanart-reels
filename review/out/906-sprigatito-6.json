@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "906-sprigatito-6",
+  "name": "906_Sprigatito_6",
+  "pokemon": "Sprigatito",
+  "dex": 906,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280619/906_Sprigatito_6.jpg"
+ },
+ "official_cards_checked": 19,
+ "lookup": {
+  "en": 18,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sv01-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "svp-001",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "A2b-005",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": true,
+   "inliers": 0
+  },
+  {
+   "id": "me06-012",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

@@ -676,5 +676,126 @@
    "en": 18,
    "ja": 3
   }
+ },
+ "906-sprigatito-1": {
+  "name": "906_Sprigatito_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me06-105",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 108,
+   "set": "Delta Reign",
+   "illustrator": "Jiro Sasumo",
+   "hp": 70,
+   "attacks": [
+    "Play Rough"
+   ]
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
+ },
+ "906-sprigatito-2": {
+  "name": "906_Sprigatito_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "svp-001",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 83,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Yuu Nishida",
+   "hp": 70,
+   "attacks": [
+    "Mini Drain"
+   ]
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
+ },
+ "906-sprigatito-3": {
+  "name": "906_Sprigatito_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv02-196",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 224,
+   "set": "Paldea Evolved",
+   "illustrator": "Kouki Saitou",
+   "hp": 60,
+   "attacks": [
+    "Gather Sunlight",
+    "Seed Bomb"
+   ]
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
+ },
+ "906-sprigatito-4": {
+  "name": "906_Sprigatito_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "SV1a-004",
+   "lang": "ja",
+   "name": "ニャオハ",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
+ },
+ "906-sprigatito-5": {
+  "name": "906_Sprigatito_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "P-A-052",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": true,
+   "inliers": 200,
+   "set": "Promos-A",
+   "illustrator": "MINAMINAMI Take",
+   "hp": 60,
+   "attacks": [
+    "Cry for Help"
+   ]
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
+ },
+ "906-sprigatito-6": {
+  "name": "906_Sprigatito_6",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sv01-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 19,
+  "lookup": {
+   "en": 18,
+   "ja": 12
+  }
  }
 }

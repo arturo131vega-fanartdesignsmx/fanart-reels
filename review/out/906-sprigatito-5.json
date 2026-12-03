@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "906-sprigatito-5",
+  "name": "906_Sprigatito_5",
+  "pokemon": "Sprigatito",
+  "dex": 906,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280617/906_Sprigatito_5.jpg"
+ },
+ "official_cards_checked": 19,
+ "lookup": {
+  "en": 18,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "P-A-052",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": true,
+   "inliers": 200,
+   "set": "Promos-A",
+   "illustrator": "MINAMINAMI Take",
+   "hp": 60,
+   "attacks": [
+    "Cry for Help"
+   ]
+  },
+  {
+   "id": "SV4a-201",
+   "lang": "ja",
+   "name": "ニャオハ",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "sv02-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sv01-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

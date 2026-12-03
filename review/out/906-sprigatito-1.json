@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "906-sprigatito-1",
+  "name": "906_Sprigatito_1",
+  "pokemon": "Sprigatito",
+  "dex": 906,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280609/906_Sprigatito_1.jpg"
+ },
+ "official_cards_checked": 19,
+ "lookup": {
+  "en": 18,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "me06-105",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 108,
+   "set": "Delta Reign",
+   "illustrator": "Jiro Sasumo",
+   "hp": 70,
+   "attacks": [
+    "Play Rough"
+   ]
+  },
+  {
+   "id": "me06-012",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv02-013",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV1a-004",
+   "lang": "ja",
+   "name": "ニャオハ",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

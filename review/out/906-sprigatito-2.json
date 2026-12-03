@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "906-sprigatito-2",
+  "name": "906_Sprigatito_2",
+  "pokemon": "Sprigatito",
+  "dex": 906,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796280611/906_Sprigatito_2.jpg"
+ },
+ "official_cards_checked": 19,
+ "lookup": {
+  "en": 18,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "svp-001",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 83,
+   "set": "SVP Black Star Promos",
+   "illustrator": "Yuu Nishida",
+   "hp": 70,
+   "attacks": [
+    "Mini Drain"
+   ]
+  },
+  {
+   "id": "svp-076",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "SV4a-012",
+   "lang": "ja",
+   "name": "ニャオハ",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A2b-005",
+   "lang": "en",
+   "name": "Sprigatito",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}
