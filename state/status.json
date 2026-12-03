@@ -4129,9 +4129,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Incineroar EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18123620207065164",
+   "permalink": "https://www.instagram.com/p/Dgdywh9gObR/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125395639449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125395639449530"
+  },
+  "done": "2026-12-03T00:01:10.834022+00:00"
  },
  "2026-12-02-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-02_2026-12-02-r3.jpg",
+  "render": {
+   "duration": 16.7,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 116,
+    "root": 59,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.07,
+    "text": "Scream Tail looks like a sweet Jigglypuff..."
+   },
+   {
+    "t0": 3.07,
+    "t1": 4.67,
+    "text": "until it opens its mouth."
+   },
+   {
+    "t0": 4.97,
+    "t1": 5.45,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 5.45,
+    "t1": 6.8,
+    "text": "jungle-green holo,"
+   },
+   {
+    "t0": 6.8,
+    "t1": 8.158,
+    "text": "real card size."
+   },
+   {
+    "t0": 8.418,
+    "t1": 9.878,
+    "text": "Scoop up two or more"
+   },
+   {
+    "t0": 9.878,
+    "t1": 11.618,
+    "text": "and you'll keep 25%"
+   },
+   {
+    "t0": 11.618,
+    "t1": 13.079,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.379,
+    "t1": 15.693,
+    "text": "Follow the scream to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-03T00:03:08.838138+00:00",
+  "render_seconds": 118
  }
 }
