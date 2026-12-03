@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-03-r1",
+   "type": "reel",
+   "publish_at": "2026-12-03T08:00:00-06:00",
+   "pokemon": "Quilladin",
+   "listing_id": 4627362862,
+   "design_key": "651-quilladin-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846460/651_Quilladin_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Quilladin wears its spiky armor like a cozy hoodie...",
+      "and it's ready to roll."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Shaped by hand,",
+      "holo that catches the light,",
+      "and true to card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Roll two or more into your cart",
+      [
+       "and knock off twenty-five percent",
+       "and knock off 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Wander over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 363800,
+   "music_seed": 233826,
+   "highlight": [
+    "Quilladin",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Spiky shell, soft heart: a Quilladin Pokémon card 🌰🌿\nQuilladin is the Grass-type Spiny Armor Pokémon from Kalos, Chespin's evolution.\nHandmade holo full art proxy card at real card size, out on a sunny forest trail.\n\nChespin, Quilladin or Chesnaught: which stage is your favorite? 👇\n\n🌿 Buy 2+ cards, save 25% with code 25OFF\n🛒 Wander over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#quilladin #chespin #pokemoncards #customcards #fanartdesignsmx",
+   "caption_fb": "Spiky shell, soft heart: a Quilladin Pokémon card 🌰🌿\nQuilladin is the Grass-type Spiny Armor Pokémon from Kalos, Chespin's evolution.\nHandmade holo full art proxy card at real card size, out on a sunny forest trail.\n\nChespin, Quilladin or Chesnaught: which stage is your favorite? 👇\n\n🌿 Buy 2+ cards, save 25% with code 25OFF\n🛒 Quilladin is ready to roll: https://fanartsdesignsmx.etsy.com/listing/4627362862\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#quilladin #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-03-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-03T12:00:00-06:00",
+   "pokemon": "Blaziken",
+   "listing_id": null,
+   "design_keys": [
+    "257-mega-blaziken-1",
+    "257-mega-blaziken-2",
+    "257-blaziken-2",
+    "257-mega-blaziken-5"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794788209/257_Mega_Blaziken_1.jpg",
+     "alt": "Mega Blaziken EX Pokémon fan art card with Mega Blaziken launching a flaming kick through red and blue fire, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794788098/257_Mega_Blaziken_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794788424/257_Blaziken_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794787931/257_Mega_Blaziken_5.jpg"
+     ],
+     "alt": "Mega Blaziken EX bursting out of swirling yellow flames, Blaziken leaping over a waterfall canyon and Mega Blaziken EX blazing in a fiery aura: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Blaziken EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Kick it into high gear: a Mega Blaziken EX Pokémon card 🔥\n\nHandmade full art holo proxy at true card size.\nSlide 3 fans out three more Blaziken designs ➡️\n\nWhich Blaziken lands the hardest kick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#blaziken #megablaziken #pokemoncards #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "Kick it into high gear: a Mega Blaziken EX Pokémon card 🔥\n\nHandmade full art holo proxy at true card size.\nSlide 3 fans out three more Blaziken designs ➡️\n\nWhich Blaziken lands the hardest kick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=blaziken\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#blaziken #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-03-r2",
+   "type": "reel",
+   "publish_at": "2026-12-03T14:00:00-06:00",
+   "pokemon": "Phione",
+   "listing_id": 4543715723,
+   "design_key": "489-phione-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332904/489_Phione_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Phione drifts wherever the warm currents go...",
+      "and today they carried it into your feed."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-built,",
+      "rippling ocean holo,",
+      "exact card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Net two or more cards",
+      [
+       "and twenty-five percent stays in your pocket",
+       "and 25% stays in your pocket"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Float on over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 931053,
+   "music_seed": 720539,
+   "highlight": [
+    "Phione",
+    "Hand-built",
+    "holo"
+   ],
+   "caption_ig": "Small sea drifter, big shine: a Phione Pokémon card 🌊💙\nPhione is the Water-type Sea Drifter Pokémon, born from Manaphy's egg.\nHandmade holo full art proxy card at real card size, with a coral reef that spills past the frame.\n\nPhione or Manaphy: who rules your Water binder? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Float over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#phione #manaphy #pokemoncards #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Small sea drifter, big shine: a Phione Pokémon card 🌊💙\nPhione is the Water-type Sea Drifter Pokémon, born from Manaphy's egg.\nHandmade holo full art proxy card at real card size, with a coral reef that spills past the frame.\n\nPhione or Manaphy: who rules your Water binder? 👇\n\n💙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Dive in here: https://fanartsdesignsmx.etsy.com/listing/4543715723\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#phione #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-03-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-03T18:00:00-06:00",
+   "pokemon": "Venusaur",
+   "listing_id": null,
+   "design_keys": [
+    "3-mega-venusaur-3",
+    "3-mega-venusaur-2",
+    "3-venusaur-3",
+    "3-venusaur-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_3.jpg",
+     "alt": "Mega Venusaur EX Pokémon fan art card with Mega Venusaur roaring under a giant pink flower in a neon jungle, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450300/03_Venusaur_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1794450307/03_Venusaur_1.jpg"
+     ],
+     "alt": "Mega Venusaur EX glowing under a starry blue sky, Venusaur EX roaring in a sunlit jungle and Venusaur resting in a cozy flower garden: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Venusaur EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Full bloom, full power: a Mega Venusaur EX Pokémon card 🌺\n\nEvery card handmade in rainbow holo, sized like the real thing.\nThree more Venusaur are growing on slide 3 🌿\n\nMega or classic: which Venusaur blooms in your binder? 👇\n\n🌸 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#venusaur #megavenusaur #pokemoncollector #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Full bloom, full power: a Mega Venusaur EX Pokémon card 🌺\n\nEvery card handmade in rainbow holo, sized like the real thing.\nThree more Venusaur are growing on slide 3 🌿\n\nMega or classic: which Venusaur blooms in your binder? 👇\n\n🌸 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=venusaur\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#venusaur #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-03-r3",
+   "type": "reel",
+   "publish_at": "2026-12-03T20:30:00-06:00",
+   "pokemon": "Fuecoco",
+   "listing_id": 4605353917,
+   "design_key": "909-fuecoco-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641768/909_Fuecoco_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Fuecoco EX just tried to bite a shooting star...",
+      "and it's very proud of itself."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade start to finish,",
+      "starry holo,",
+      "the size of a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Bring home a pair or more",
+      [
+       "and twenty-five percent burns right off",
+       "and 25% burns right off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Feed your binder: link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 529013,
+   "music_seed": 370034,
+   "highlight": [
+    "Fuecoco",
+    "handmade",
+    "holo"
+   ],
+   "caption_ig": "Hungry enough to bite a star: a Fuecoco EX Pokémon card 🔥✨\nFuecoco is the Fire Croc Pokémon, the Fire-type starter of Paldea.\nHandmade holo full art proxy card, real card size, set in a sparkling night sky.\n\nFuecoco, Sprigatito or Quaxly: who was your first Paldea pick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Feed your binder at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#fuecoco #skeledirge #holocards #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Hungry enough to bite a star: a Fuecoco EX Pokémon card 🔥✨\nFuecoco is the Fire Croc Pokémon, the Fire-type starter of Paldea.\nHandmade holo full art proxy card, real card size, set in a sparkling night sky.\n\nFuecoco, Sprigatito or Quaxly: who was your first Paldea pick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Fuecoco EX is hungry for you here: https://fanartsdesignsmx.etsy.com/listing/4605353917\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#fuecoco #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

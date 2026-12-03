@@ -7437,7 +7437,9 @@
   "listing_id": 4543715723,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332904/489_Phione_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 217,
@@ -9400,7 +9402,7 @@
  },
  "909-fuecoco-2": {
   "pokemon": "Fuecoco",
-  "card_name": "Fuecoco",
+  "card_name": "Fuecoco EX",
   "listing_id": 4605353917,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641766/909_Fuecoco_2.jpg",
   "used": [],
@@ -9410,24 +9412,26 @@
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + attack Feisty Flames = TCG Pocket Fuecoco ex: never claim authorship",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "909-fuecoco-3": {
   "pokemon": "Fuecoco",
-  "card_name": "Fuecoco",
+  "card_name": "Fuecoco EX",
   "listing_id": 4605353917,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641768/909_Fuecoco_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + attack Feisty Flames = TCG Pocket Fuecoco ex: never claim authorship",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "909-fuecoco-4": {
@@ -12256,18 +12260,20 @@
  },
  "651-quilladin-2": {
   "pokemon": "Quilladin",
-  "card_name": "Quilladin 2",
+  "card_name": "Quilladin",
   "listing_id": 4627362862,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846460/651_Quilladin_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "No official match (max 0 inliers)",
-  "pocket": false,
+  "reason": "No official match (max 0 inliers); name + attacks (Leech Seed / Needle Arm) look like TCG Pocket Quilladin B2-009: never claim authorship",
+  "pocket": true,
   "added": "2026-11-28"
  },
  "652-chesnaught-1": {
@@ -12924,27 +12930,39 @@
  },
  "257-blaziken-2": {
   "pokemon": "Blaziken",
-  "card_name": "Blaziken 2",
+  "card_name": "Blaziken",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788424/257_Blaziken_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); name + attack Blaze Kick look like TCG Pocket Blaziken (Mega Rising B1-035): never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-blaziken-3": {
   "pokemon": "Blaziken",
-  "card_name": "Blaziken 3",
+  "card_name": "Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788389/257_Blaziken_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Extended art of the regular Blaziken sv10-042 / SV10-020 (art box only on the physical card, 122 inliers); extended art allowed (Arturo 20-nov-2026). Never claim authorship",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 122,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-blaziken-vmax": {
   "pokemon": "Blaziken",
@@ -12953,154 +12971,225 @@
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788342/257_Blaziken_VMAX.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use. By eye it looks like the official Blaziken VMAX alternate art (Chilling Reign): likely reject",
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as alt art Blaziken VMAX swsh6-201 (124 inliers); also prints a set symbol + set number",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 124,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-blaziken-1": {
   "pokemon": "Blaziken",
-  "card_name": "Blaziken 1",
+  "card_name": "Blaziken",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788277/257_Blaziken_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and full-art crop as illustration rare Blaziken sv10-192 (46 inliers), checked by eye 2026-12-02",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 46,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-1": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken 1",
+  "card_name": "Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788209/257_Mega_Blaziken_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-2": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken 2",
+  "card_name": "Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788098/257_Mega_Blaziken_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-shiny": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken Shiny",
+  "card_name": "Shiny Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788020/257_Mega_Blaziken_Shiny.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use. Shiny recolor of Mega Blaziken 4 (same artwork)",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers, Pocket B1-284); attack Mega Burning = TCG Pocket; looks like a shiny recolor of 257-mega-blaziken-4 (do not show both in one post)",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 7
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-5": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken 5",
+  "card_name": "Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787931/257_Mega_Blaziken_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers); attack Mega Burning = TCG Pocket Mega Blaziken ex",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-4": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken 4",
+  "card_name": "Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787890/257_Mega_Blaziken_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (B1-284 Mega Blaziken ex, 55 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 55
+  },
+  "reviewed": "2026-12-02"
  },
  "257-mega-blaziken-3": {
   "pokemon": "Blaziken",
-  "card_name": "Mega Blaziken 3",
+  "card_name": "Mega Blaziken EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787844/257_Mega_Blaziken_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (official card images not reachable, 0 cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "TCG Pocket art region (18 inliers on Pocket B1-254), no physical card >=12; attack Mega Burning = TCG Pocket Mega Blaziken ex; not a physical card",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 18
+  },
+  "reviewed": "2026-12-02"
  },
  "722_rowlet_1": {
   "pokemon": "Rowlet",
-  "card_name": "Rowlet 1",
+  "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929623/722_Rowlet_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3a-070 Rowlet, 253 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 253
+  },
+  "reviewed": "2026-12-02"
  },
  "722_rowlet_2": {
   "pokemon": "Rowlet",
-  "card_name": "Rowlet 2",
+  "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929624/722_Rowlet_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and full-art crop as illustration rare Rowlet me03-090 (60 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 60,
+   "pocket_max": 4
+  },
+  "reviewed": "2026-12-02"
  },
  "722_rowlet_3": {
   "pokemon": "Rowlet",
-  "card_name": "Rowlet 3",
+  "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929626/722_Rowlet_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Extended art of promo Rowlet swshp-SWSH220 (art box only on the physical card, 137 inliers); attack Skill Dive = TCG Pocket Rowlet text. Never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 137,
+   "pocket_max": 5
+  },
+  "reviewed": "2026-12-02"
  },
  "722_rowlet_4": {
   "pokemon": "Rowlet",
-  "card_name": "Rowlet 4",
+  "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); attack Skill Dive = TCG Pocket Rowlet text",
+  "pocket": true,
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "reviewed": "2026-12-02"
  },
  "722_rowlet_5": {
   "pokemon": "Rowlet",
-  "card_name": "Rowlet 5",
+  "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929629/722_Rowlet_5.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-28 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Extended art of the regular Rowlet sv06.5-003 / SV6a-003 (art box only on the physical card, 295 inliers); extended art allowed. Never claim authorship",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "art_check": {
+   "printed_max": 295,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "723_dartrix_1": {
   "pokemon": "Dartrix",
@@ -13140,123 +13229,173 @@
  },
  "724_decidueye_1": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye 1",
+  "card_name": "Decidueye EX",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934508/724_Decidueye_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-29"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3-198 Decidueye ex, 94 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 94
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_2": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye 2",
+  "card_name": "Decidueye EX",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934510/724_Decidueye_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-29"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3-180 Decidueye ex, 130 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 8,
+   "pocket_max": 130
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_3": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye 3",
+  "card_name": "Decidueye EX",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934512/724_Decidueye_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official by eye: 24-34 inliers on smp-SM37 / sv03-015 / sm2-146 come from the identical text box layout, the illustrations differ",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 34,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_4": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye 4",
+  "card_name": "Decidueye",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934516/724_Decidueye_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 3
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_shiny_1": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Shiny 1",
+  "card_name": "Shiny Decidueye EX",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934518/724_Decidueye_Shiny_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-29"
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork (A3-198 Decidueye ex, 49 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 49
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_hisui_1": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Hisui 1",
+  "card_name": "Hisuian Decidueye VSTAR",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934520/724_Decidueye_Hisui_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card prints a set symbol + set number (rule 1); 60/49 inliers on swsh10-195 / swsh10-084 (same card text)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 60,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_hisui_2": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Hisui 2",
+  "card_name": "Hisuian Decidueye EX",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934521/724_Decidueye_Hisui_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (0 inliers)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 0,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_hisui_3": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Hisui 3",
+  "card_name": "Hisuian Decidueye EX",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934523/724_Decidueye_Hisui_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_hisui_4": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Hisui 4",
+  "card_name": "Hisuian Decidueye",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934525/724_Decidueye_Hisui_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (0 inliers)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 0,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "724_decidueye_hisui_shiny_1": {
   "pokemon": "Decidueye",
-  "card_name": "Decidueye Hisui Shiny 1",
+  "card_name": "Shiny Hisuian Decidueye EX",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934527/724_Decidueye_Hisui_Shiny_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA on 2026-11-29 (0 official cards checked); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 9 inliers); shiny recolor of 724-decidueye-hisui-2 (do not show both in one post)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "art_check": {
+   "printed_max": 9,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-02"
  },
  "725_litten_1": {
   "pokemon": "Litten",
@@ -14828,7 +14967,9 @@
   "card_name": "Mega Venusaur EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450289/03_Mega_Venusaur_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -14844,7 +14985,9 @@
   "card_name": "Mega Venusaur EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450292/03_Mega_Venusaur_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
@@ -14940,7 +15083,9 @@
   "card_name": "Venusaur",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450307/03_Venusaur_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -14972,7 +15117,9 @@
   "card_name": "Venusaur EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450300/03_Venusaur_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-03"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
