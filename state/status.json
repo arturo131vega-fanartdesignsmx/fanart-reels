@@ -4328,10 +4328,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Mega Blaziken EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18103314089443560",
+   "permalink": "https://www.instagram.com/p/DgfuYbijodb/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125626603449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125626603449530"
+  },
+  "done": "2026-12-03T18:01:28.898567+00:00"
  },
  "2026-12-03-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r2.jpg",
+  "render": {
+   "duration": 17.6,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 55,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.28,
+    "text": "Phione drifts wherever the warm currents go..."
+   },
+   {
+    "t0": 3.28,
+    "t1": 5.26,
+    "text": "and today they carried it into your feed."
+   },
+   {
+    "t0": 5.56,
+    "t1": 6.34,
+    "text": "Hand-built,"
+   },
+   {
+    "t0": 6.34,
+    "t1": 7.44,
+    "text": "rippling ocean holo,"
+   },
+   {
+    "t0": 7.44,
+    "t1": 8.798,
+    "text": "exact card size."
+   },
+   {
+    "t0": 9.058,
+    "t1": 10.638,
+    "text": "Net two or more cards"
+   },
+   {
+    "t0": 10.638,
+    "t1": 12.868,
+    "text": "and 25% stays in your pocket"
+   },
+   {
+    "t0": 12.868,
+    "t1": 14.347,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.647,
+    "t1": 16.596,
+    "text": "Float on over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-03T18:03:11.606732+00:00",
+  "render_seconds": 103
  },
  "2026-12-03-c2": {
   "attempts": 0
