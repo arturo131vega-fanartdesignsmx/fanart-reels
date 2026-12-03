@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "816-sobble-3",
+  "name": "816_Sobble_3",
+  "pokemon": "Sobble",
+  "dex": 816,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265651/816_Sobble_3.jpg"
+ },
+ "official_cards_checked": 7,
+ "lookup": {
+  "en": 10,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "swshp-SWSH003",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 220,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "Mizue",
+   "hp": 60,
+   "attacks": [
+    "Bind"
+   ]
+  },
+  {
+   "id": "fut2020-5",
+   "lang": "en",
+   "name": "Sobble on the Ball",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "me01-039",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh6-41",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

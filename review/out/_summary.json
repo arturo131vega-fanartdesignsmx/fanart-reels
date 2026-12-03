@@ -416,5 +416,66 @@
    "en": 23,
    "ja": 5
   }
+ },
+ "816-sobble-1": {
+  "name": "816_Sobble_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "me01-039",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 7,
+  "lookup": {
+   "en": 10,
+   "ja": 3
+  }
+ },
+ "816-sobble-2": {
+  "name": "816_Sobble_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh6-41",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 141,
+   "set": "Chilling Reign",
+   "illustrator": "Yuu Nishida",
+   "hp": 60,
+   "attacks": [
+    "Keep Calling",
+    "Double Spin"
+   ]
+  },
+  "official_cards_checked": 7,
+  "lookup": {
+   "en": 10,
+   "ja": 3
+  }
+ },
+ "816-sobble-3": {
+  "name": "816_Sobble_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH003",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 220,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "Mizue",
+   "hp": 60,
+   "attacks": [
+    "Bind"
+   ]
+  },
+  "official_cards_checked": 7,
+  "lookup": {
+   "en": 10,
+   "ja": 3
+  }
  }
 }

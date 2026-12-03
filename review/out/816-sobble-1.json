@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "816-sobble-1",
+  "name": "816_Sobble_1",
+  "pokemon": "Sobble",
+  "dex": 816,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265648/816_Sobble_1.jpg"
+ },
+ "official_cards_checked": 7,
+ "lookup": {
+  "en": 10,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "me01-039",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH073",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-41",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh1-55",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

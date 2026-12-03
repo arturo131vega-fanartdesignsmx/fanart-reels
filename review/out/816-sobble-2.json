@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "816-sobble-2",
+  "name": "816_Sobble_2",
+  "pokemon": "Sobble",
+  "dex": 816,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796265649/816_Sobble_2.jpg"
+ },
+ "official_cards_checked": 7,
+ "lookup": {
+  "en": 10,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "swsh6-41",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 141,
+   "set": "Chilling Reign",
+   "illustrator": "Yuu Nishida",
+   "hp": 60,
+   "attacks": [
+    "Keep Calling",
+    "Double Spin"
+   ]
+  },
+  {
+   "id": "fut2020-5",
+   "lang": "en",
+   "name": "Sobble on the Ball",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh1-54",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-55",
+   "lang": "en",
+   "name": "Sobble",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}
