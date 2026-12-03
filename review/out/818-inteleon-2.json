@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "818-inteleon-2",
+  "name": "818_Inteleon_2",
+  "pokemon": "Inteleon",
+  "dex": 818,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273559/818_Inteleon_2.jpg"
+ },
+ "official_cards_checked": 16,
+ "lookup": {
+  "en": 18,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "me01-142",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 62,
+   "set": "Mega Evolution",
+   "illustrator": "Ligton",
+   "hp": 150,
+   "attacks": [
+    "Bring Down",
+    "Water Shot"
+   ]
+  },
+  {
+   "id": "swsh8-266",
+   "lang": "en",
+   "name": "Inteleon VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-180",
+   "lang": "en",
+   "name": "Inteleon V",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh7-227",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

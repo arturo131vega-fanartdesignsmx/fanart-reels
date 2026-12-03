@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "818-inteleon-3",
+  "name": "818_Inteleon_3",
+  "pokemon": "Inteleon",
+  "dex": 818,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273561/818_Inteleon_3.jpg"
+ },
+ "official_cards_checked": 16,
+ "lookup": {
+  "en": 18,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "swshp-SWSH113",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 138,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 150,
+   "attacks": [
+    "Waterfall"
+   ]
+  },
+  {
+   "id": "swshp-SWSH279",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-59",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh2-180",
+   "lang": "en",
+   "name": "Inteleon V",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

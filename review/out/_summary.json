@@ -551,5 +551,130 @@
    "en": 5,
    "ja": 2
   }
+ },
+ "818-inteleon-1": {
+  "name": "818_Inteleon_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh6-43",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-2": {
+  "name": "818_Inteleon_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me01-142",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 62,
+   "set": "Mega Evolution",
+   "illustrator": "Ligton",
+   "hp": 150,
+   "attacks": [
+    "Bring Down",
+    "Water Shot"
+   ]
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-3": {
+  "name": "818_Inteleon_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH113",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 138,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 150,
+   "attacks": [
+    "Waterfall"
+   ]
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-4": {
+  "name": "818_Inteleon_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh1-58",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-5": {
+  "name": "818_Inteleon_5",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh1-59",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-shiny-1": {
+  "name": "818_Inteleon_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH016",
+   "lang": "en",
+   "name": "Inteleon V",
+   "pocket": false,
+   "inliers": 7
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
+ },
+ "818-inteleon-vmax": {
+  "name": "818_Inteleon_VMAX",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh8-266",
+   "lang": "en",
+   "name": "Inteleon VMAX",
+   "pocket": false,
+   "inliers": 7
+  },
+  "official_cards_checked": 16,
+  "lookup": {
+   "en": 18,
+   "ja": 3
+  }
  }
 }

@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "818-inteleon-shiny-1",
+  "name": "818_Inteleon_Shiny_1",
+  "pokemon": "Inteleon",
+  "dex": 818,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273566/818_Inteleon_Shiny_1.jpg"
+ },
+ "official_cards_checked": 16,
+ "lookup": {
+  "en": 18,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "swshp-SWSH016",
+   "lang": "en",
+   "name": "Inteleon V",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "me01-142",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh1-58",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh7-227",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "818-inteleon-4",
+  "name": "818_Inteleon_4",
+  "pokemon": "Inteleon",
+  "dex": 818,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273563/818_Inteleon_4.jpg"
+ },
+ "official_cards_checked": 16,
+ "lookup": {
+  "en": 18,
+  "ja": 3
+ },
+ "top": [
+  {
+   "id": "swsh1-58",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-180",
+   "lang": "en",
+   "name": "Inteleon V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-195",
+   "lang": "en",
+   "name": "Inteleon VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH279",
+   "lang": "en",
+   "name": "Inteleon",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}
