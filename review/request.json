@@ -195,6 +195,55 @@
    "pokemon": "Drizzile",
    "dex": 817,
    "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796270857/817_Drizzile_3.jpg"
+  },
+  {
+   "key": "818-inteleon-1",
+   "name": "818_Inteleon_1",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273558/818_Inteleon_1.jpg"
+  },
+  {
+   "key": "818-inteleon-2",
+   "name": "818_Inteleon_2",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273559/818_Inteleon_2.jpg"
+  },
+  {
+   "key": "818-inteleon-3",
+   "name": "818_Inteleon_3",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273561/818_Inteleon_3.jpg"
+  },
+  {
+   "key": "818-inteleon-4",
+   "name": "818_Inteleon_4",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273563/818_Inteleon_4.jpg"
+  },
+  {
+   "key": "818-inteleon-5",
+   "name": "818_Inteleon_5",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273564/818_Inteleon_5.jpg"
+  },
+  {
+   "key": "818-inteleon-shiny-1",
+   "name": "818_Inteleon_Shiny_1",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273566/818_Inteleon_Shiny_1.jpg"
+  },
+  {
+   "key": "818-inteleon-vmax",
+   "name": "818_Inteleon_VMAX",
+   "pokemon": "Inteleon",
+   "dex": 818,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796273567/818_Inteleon_VMAX.jpg"
   }
  ]
 }
