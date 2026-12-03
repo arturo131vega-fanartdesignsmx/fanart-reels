@@ -4224,5 +4224,93 @@
    "permalink": "https://www.facebook.com/reel/1128321516737422/"
   },
   "done": "2026-12-03T02:31:20.954882+00:00"
+ },
+ "2026-12-03-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r1.jpg",
+  "render": {
+   "duration": 16.666666666666668,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 121,
+    "root": 56,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.14,
+    "text": "Quilladin wears its spiky armor like a cozy hoodie..."
+   },
+   {
+    "t0": 3.14,
+    "t1": 4.37,
+    "text": "and it's ready to roll."
+   },
+   {
+    "t0": 4.67,
+    "t1": 5.8,
+    "text": "Shaped by hand,"
+   },
+   {
+    "t0": 5.8,
+    "t1": 6.979,
+    "text": "holo that catches the light,"
+   },
+   {
+    "t0": 6.979,
+    "t1": 8.394,
+    "text": "and true to card size."
+   },
+   {
+    "t0": 8.654,
+    "t1": 10.424,
+    "text": "Roll two or more into your cart"
+   },
+   {
+    "t0": 10.424,
+    "t1": 12.074,
+    "text": "and knock off 25%"
+   },
+   {
+    "t0": 12.074,
+    "t1": 13.375,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.675,
+    "t1": 15.657,
+    "text": "Wander over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-03T11:10:36.262164+00:00",
+  "render_seconds": 95
+ },
+ "2026-12-03-c1": {
+  "attempts": 0
+ },
+ "2026-12-03-r2": {
+  "attempts": 0
+ },
+ "2026-12-03-c2": {
+  "attempts": 0
+ },
+ "2026-12-03-r3": {
+  "attempts": 0
  }
 }
