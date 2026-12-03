@@ -6,10 +6,53 @@
   "dex": 814,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241238/814_Raboot_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 10,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 9,
+  "ja": 5
  },
- "top": []
+ "top": [
+  {
+   "id": "SV7-106",
+   "lang": "ja",
+   "name": "ラビフット",
+   "pocket": false,
+   "inliers": 108,
+   "set": "ステラミラクル",
+   "illustrator": "rika",
+   "hp": 90,
+   "attacks": [
+    "ローキック",
+    "かえん"
+   ]
+  },
+  {
+   "id": "sv07-147",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 107,
+   "set": "Stellar Crown",
+   "illustrator": "rika",
+   "hp": 90,
+   "attacks": [
+    "Low Sweep",
+    "Combustion"
+   ]
+  },
+  {
+   "id": "me02.5-037",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B2-025",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": true,
+   "inliers": 0
+  }
+ ]
 }

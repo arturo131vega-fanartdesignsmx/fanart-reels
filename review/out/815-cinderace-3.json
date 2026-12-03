@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "815-cinderace-3",
+  "name": "815_Cinderace_3",
+  "pokemon": "Cinderace",
+  "dex": 815,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263961/815_Cinderace_3.jpg"
+ },
+ "official_cards_checked": 24,
+ "lookup": {
+  "en": 23,
+  "ja": 5
+ },
+ "top": [
+  {
+   "id": "swsh2-178",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SV7-116",
+   "lang": "ja",
+   "name": "エースバーンex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh4.5-18",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh4.5-19",
+   "lang": "en",
+   "name": "Cinderace VMAX",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

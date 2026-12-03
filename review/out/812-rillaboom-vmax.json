@@ -6,10 +6,45 @@
   "dex": 812,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239035/812_Rillaboom_VMAX.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 18,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 20,
+  "ja": 2
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh8-23",
+   "lang": "en",
+   "name": "Rillaboom VMAX",
+   "pocket": false,
+   "inliers": 23,
+   "set": "Fusion Strike",
+   "illustrator": "5ban Graphics",
+   "hp": 330,
+   "attacks": [
+    "G-Max Drum Solo"
+   ]
+  },
+  {
+   "id": "swshp-SWSH014",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-14",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh2-193",
+   "lang": "en",
+   "name": "Rillaboom VMAX",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

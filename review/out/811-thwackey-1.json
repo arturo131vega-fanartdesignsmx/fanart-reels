@@ -6,10 +6,52 @@
   "dex": 811,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239018/811_Thwackey_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 9,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 8,
+  "ja": 3
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh1-13",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 209,
+   "set": "Sword & Shield",
+   "illustrator": "Akira Komayama",
+   "hp": 100,
+   "attacks": [
+    "Beat",
+    "Ambush"
+   ]
+  },
+  {
+   "id": "B1-026",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": true,
+   "inliers": 150,
+   "set": "Mega Rising",
+   "illustrator": "Akira Komayama",
+   "hp": 90,
+   "attacks": [
+    "Hammer In"
+   ]
+  },
+  {
+   "id": "sv06-015",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "SV6-009",
+   "lang": "ja",
+   "name": "バチンキー",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
 }

@@ -6,10 +6,39 @@
   "dex": 814,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241236/814_Raboot_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 10,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 9,
+  "ja": 5
  },
- "top": []
+ "top": [
+  {
+   "id": "B2-025",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": true,
+   "inliers": 0
+  },
+  {
+   "id": "swsh6-27",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "me01-027",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sv07-027",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

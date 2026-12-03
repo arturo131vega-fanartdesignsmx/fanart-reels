@@ -6,10 +6,45 @@
   "dex": 813,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241233/813_Scorbunny_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 14,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 16,
+  "ja": 6
  },
- "top": []
+ "top": [
+  {
+   "id": "B2-162",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": true,
+   "inliers": 134,
+   "set": "Fantastical Parade",
+   "illustrator": "You Iribi",
+   "hp": 60,
+   "attacks": [
+    "Flop"
+   ]
+  },
+  {
+   "id": "me02.5-225",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV7-016",
+   "lang": "ja",
+   "name": "ヒバニー",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "fut2020-4",
+   "lang": "en",
+   "name": "Scorbunny on the Ball",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

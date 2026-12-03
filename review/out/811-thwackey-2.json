@@ -6,10 +6,39 @@
   "dex": 811,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239020/811_Thwackey_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 9,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 8,
+  "ja": 3
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh1-12",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh4.5-12",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh1-13",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sv06-015",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

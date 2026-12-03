@@ -6,10 +6,39 @@
   "dex": 812,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239033/812_Rillaboom_Shiny_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 18,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 20,
+  "ja": 2
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh2-175",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-193",
+   "lang": "en",
+   "name": "Rillaboom VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B1-229",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "swsh4.5-13",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

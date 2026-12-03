@@ -1,182 +1,420 @@
 {
  "811-thwackey-1": {
   "name": "811_Thwackey_1",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh1-13",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 209,
+   "set": "Sword & Shield",
+   "illustrator": "Akira Komayama",
+   "hp": 100,
+   "attacks": [
+    "Beat",
+    "Ambush"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 9,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 8,
+   "ja": 3
   }
  },
  "811-thwackey-2": {
   "name": "811_Thwackey_2",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
+   "id": "swsh1-12",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
    "inliers": 0
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 9,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 8,
+   "ja": 3
   }
  },
  "811-thwackey-3": {
   "name": "811_Thwackey_3",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh1-12",
+   "lang": "en",
+   "name": "Thwackey",
+   "pocket": false,
+   "inliers": 205,
+   "set": "Sword & Shield",
+   "illustrator": "Megumi Mizutani",
+   "hp": 100,
+   "attacks": [
+    "Taunt",
+    "Double Hit"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 9,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 8,
+   "ja": 3
   }
  },
  "812-rillaboom-1": {
   "name": "812_Rillaboom_1",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "SV6-010",
+   "lang": "ja",
+   "name": "ゴリランダー",
+   "pocket": false,
+   "inliers": 6
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "812-rillaboom-2": {
   "name": "812_Rillaboom_2",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh1-14",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 5
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "812-rillaboom-3": {
   "name": "812_Rillaboom_3",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh8-22",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 11
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "812-rillaboom-4": {
   "name": "812_Rillaboom_4",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh2-175",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 41,
+   "set": "Rebel Clash",
+   "illustrator": "5ban Graphics",
+   "hp": 220,
+   "attacks": [
+    "Forest Feast",
+    "Wood Hammer"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "812-rillaboom-shiny-1": {
   "name": "812_Rillaboom_Shiny_1",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh2-175",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 4
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "812-rillaboom-vmax": {
   "name": "812_Rillaboom_VMAX",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "POSSIBLE",
   "best": {
-   "inliers": 0
+   "id": "swsh8-23",
+   "lang": "en",
+   "name": "Rillaboom VMAX",
+   "pocket": false,
+   "inliers": 23,
+   "set": "Fusion Strike",
+   "illustrator": "5ban Graphics",
+   "hp": 330,
+   "attacks": [
+    "G-Max Drum Solo"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 18,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 20,
+   "ja": 2
   }
  },
  "813-scorbunny-1": {
   "name": "813_Scorbunny_1",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "me02.5-225",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 202,
+   "set": "Ascended Heroes",
+   "illustrator": "Yuu Nishida",
+   "hp": 70,
+   "attacks": [
+    "Quick Attack"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 14,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 16,
+   "ja": 6
   }
  },
  "813-scorbunny-2": {
   "name": "813_Scorbunny_2",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "B2-162",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": true,
+   "inliers": 134,
+   "set": "Fantastical Parade",
+   "illustrator": "You Iribi",
+   "hp": 60,
+   "attacks": [
+    "Flop"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 14,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 16,
+   "ja": 6
   }
  },
  "813-scorbunny-3": {
   "name": "813_Scorbunny_3",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "swsh1-31",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 67,
+   "set": "Sword & Shield",
+   "illustrator": "Kagemaru Himeno",
+   "hp": 70,
+   "attacks": [
+    "Tackle",
+    "Flare"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 14,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 16,
+   "ja": 6
   }
  },
  "814-raboot-1": {
   "name": "814_Raboot_1",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "NO_ART_MATCH",
   "best": {
+   "id": "B2-025",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": true,
    "inliers": 0
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 10,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 9,
+   "ja": 5
   }
  },
  "814-raboot-2": {
   "name": "814_Raboot_2",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "ART_MATCH",
   "best": {
-   "inliers": 0
+   "id": "SV7-106",
+   "lang": "ja",
+   "name": "ラビフット",
+   "pocket": false,
+   "inliers": 108,
+   "set": "ステラミラクル",
+   "illustrator": "rika",
+   "hp": 90,
+   "attacks": [
+    "ローキック",
+    "かえん"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 10,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 9,
+   "ja": 5
   }
  },
  "814-raboot-3": {
   "name": "814_Raboot_3",
-  "verdict": "NO_OFFICIAL_DATA",
+  "verdict": "POSSIBLE",
   "best": {
-   "inliers": 0
+   "id": "swsh6-27",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 12,
+   "set": "Chilling Reign",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 90,
+   "attacks": [
+    "Volley Kick"
+   ]
   },
-  "official_cards_checked": 0,
+  "official_cards_checked": 10,
   "lookup": {
-   "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-   "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+   "en": 9,
+   "ja": 5
+  }
+ },
+ "815-cinderace-1": {
+  "name": "815_Cinderace_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh1-34",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-2": {
+  "name": "815_Cinderace_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh1-36",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-3": {
+  "name": "815_Cinderace_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh2-178",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-4": {
+  "name": "815_Cinderace_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sv07-157",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-shiny-1": {
+  "name": "815_Cinderace_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh4.5-18",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-tera-1": {
+  "name": "815_Cinderace_Tera_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv07-157",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 130,
+   "set": "Stellar Crown",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "Flare Strike",
+    "Garnet Volley"
+   ]
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
+  }
+ },
+ "815-cinderace-vmax": {
+  "name": "815_Cinderace_VMAX",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh8-45",
+   "lang": "en",
+   "name": "Cinderace VMAX",
+   "pocket": false,
+   "inliers": 11
+  },
+  "official_cards_checked": 24,
+  "lookup": {
+   "en": 23,
+   "ja": 5
   }
  }
 }

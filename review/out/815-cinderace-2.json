@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "815-cinderace-2",
+  "name": "815_Cinderace_2",
+  "pokemon": "Cinderace",
+  "dex": 815,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263960/815_Cinderace_2.jpg"
+ },
+ "official_cards_checked": 24,
+ "lookup": {
+  "en": 23,
+  "ja": 5
+ },
+ "top": [
+  {
+   "id": "swsh1-36",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "svp-163",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv07-157",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh4.5-18",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

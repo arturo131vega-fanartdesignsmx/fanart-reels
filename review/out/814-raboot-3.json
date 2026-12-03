@@ -6,10 +6,45 @@
   "dex": 814,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241240/814_Raboot_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 10,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 9,
+  "ja": 5
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh6-27",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 12,
+   "set": "Chilling Reign",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 90,
+   "attacks": [
+    "Volley Kick"
+   ]
+  },
+  {
+   "id": "me02.5-037",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv07-147",
+   "lang": "en",
+   "name": "Raboot",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV7-017",
+   "lang": "ja",
+   "name": "ラビフット",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

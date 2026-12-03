@@ -6,10 +6,46 @@
   "dex": 812,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239031/812_Rillaboom_4.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 18,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 20,
+  "ja": 2
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh2-175",
+   "lang": "en",
+   "name": "Rillaboom V",
+   "pocket": false,
+   "inliers": 41,
+   "set": "Rebel Clash",
+   "illustrator": "5ban Graphics",
+   "hp": 220,
+   "attacks": [
+    "Forest Feast",
+    "Wood Hammer"
+   ]
+  },
+  {
+   "id": "swsh3-197",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh4.5-13",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh1-14",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

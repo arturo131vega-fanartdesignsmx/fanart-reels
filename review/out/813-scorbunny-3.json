@@ -6,10 +6,46 @@
   "dex": 813,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241234/813_Scorbunny_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 14,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 16,
+  "ja": 6
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh1-31",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 67,
+   "set": "Sword & Shield",
+   "illustrator": "Kagemaru Himeno",
+   "hp": 70,
+   "attacks": [
+    "Tackle",
+    "Flare"
+   ]
+  },
+  {
+   "id": "sv07-026",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "me02.5-036",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "me02.5-225",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

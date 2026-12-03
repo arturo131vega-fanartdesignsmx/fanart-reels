@@ -6,10 +6,45 @@
   "dex": 813,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241231/813_Scorbunny_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 14,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 16,
+  "ja": 6
  },
- "top": []
+ "top": [
+  {
+   "id": "me02.5-225",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 202,
+   "set": "Ascended Heroes",
+   "illustrator": "Yuu Nishida",
+   "hp": 70,
+   "attacks": [
+    "Quick Attack"
+   ]
+  },
+  {
+   "id": "swsh6-26",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B2-162",
+   "lang": "en",
+   "name": "Scorbunny",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "SV7-016",
+   "lang": "ja",
+   "name": "ヒバニー",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

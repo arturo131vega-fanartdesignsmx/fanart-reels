@@ -6,10 +6,39 @@
   "dex": 812,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796239027/812_Rillaboom_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 18,
  "lookup": {
-  "en": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate ",
-  "ja": "error <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate "
+  "en": 20,
+  "ja": 2
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh1-14",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh4.5-13",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh1-15",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sv06-016",
+   "lang": "en",
+   "name": "Rillaboom",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

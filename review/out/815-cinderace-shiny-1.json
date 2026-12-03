@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "815-cinderace-shiny-1",
+  "name": "815_Cinderace_Shiny_1",
+  "pokemon": "Cinderace",
+  "dex": 815,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263965/815_Cinderace_Shiny_1.jpg"
+ },
+ "official_cards_checked": 24,
+ "lookup": {
+  "en": 23,
+  "ja": 5
+ },
+ "top": [
+  {
+   "id": "swsh4.5-18",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv07-028",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh1-34",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-35",
+   "lang": "en",
+   "name": "Cinderace V",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

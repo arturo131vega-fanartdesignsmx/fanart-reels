@@ -1,0 +1,71 @@
+{
+ "candidate": {
+  "key": "815-cinderace-tera-1",
+  "name": "815_Cinderace_Tera_1",
+  "pokemon": "Cinderace",
+  "dex": 815,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263968/815_Cinderace_Tera_1.jpg"
+ },
+ "official_cards_checked": 24,
+ "lookup": {
+  "en": 23,
+  "ja": 5
+ },
+ "top": [
+  {
+   "id": "sv07-157",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 130,
+   "set": "Stellar Crown",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "Flare Strike",
+    "Garnet Volley"
+   ]
+  },
+  {
+   "id": "svp-163",
+   "lang": "en",
+   "name": "Cinderace ex",
+   "pocket": false,
+   "inliers": 109,
+   "set": "SVP Black Star Promos",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "Flare Strike",
+    "Garnet Volley"
+   ]
+  },
+  {
+   "id": "SV7-116",
+   "lang": "ja",
+   "name": "エースバーンex",
+   "pocket": false,
+   "inliers": 109,
+   "set": "ステラミラクル",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "フレアストライク",
+    "ガーネットボレー"
+   ]
+  },
+  {
+   "id": "B2-026",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": true,
+   "inliers": 20,
+   "set": "Fantastical Parade",
+   "illustrator": "Kouki Saitou",
+   "hp": 130,
+   "attacks": [
+    "Fireball Shot"
+   ]
+  }
+ ]
+}

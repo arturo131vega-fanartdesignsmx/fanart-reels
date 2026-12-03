@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "815-cinderace-vmax",
+  "name": "815_Cinderace_VMAX",
+  "pokemon": "Cinderace",
+  "dex": 815,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263970/815_Cinderace_VMAX.jpg"
+ },
+ "official_cards_checked": 24,
+ "lookup": {
+  "en": 23,
+  "ja": 5
+ },
+ "top": [
+  {
+   "id": "swsh8-45",
+   "lang": "en",
+   "name": "Cinderace VMAX",
+   "pocket": false,
+   "inliers": 11
+  },
+  {
+   "id": "swsh2-36",
+   "lang": "en",
+   "name": "Cinderace VMAX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "B2-026",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "me01-028",
+   "lang": "en",
+   "name": "Cinderace",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}
