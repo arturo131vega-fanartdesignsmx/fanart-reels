@@ -6,10 +6,39 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787931/257_Mega_Blaziken_5.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "ex9-1",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sv09-024",
+   "lang": "en",
+   "name": "Blaziken ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh6-200",
+   "lang": "en",
+   "name": "Blaziken VMAX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "pl1-3",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

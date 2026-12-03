@@ -1,481 +1,495 @@
 {
- "811-thwackey-1": {
-  "name": "811_Thwackey_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh1-13",
-   "lang": "en",
-   "name": "Thwackey",
-   "pocket": false,
-   "inliers": 209,
-   "set": "Sword & Shield",
-   "illustrator": "Akira Komayama",
-   "hp": 100,
-   "attacks": [
-    "Beat",
-    "Ambush"
-   ]
-  },
-  "official_cards_checked": 9,
-  "lookup": {
-   "en": 8,
-   "ja": 3
-  }
- },
- "811-thwackey-2": {
-  "name": "811_Thwackey_2",
+ "257-blaziken-2": {
+  "name": "257_Blaziken_2",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh1-12",
+   "id": "ex14-90",
    "lang": "en",
-   "name": "Thwackey",
+   "name": "Blaziken ex",
    "pocket": false,
-   "inliers": 0
+   "inliers": 5
   },
-  "official_cards_checked": 9,
+  "official_cards_checked": 34,
   "lookup": {
-   "en": 8,
-   "ja": 3
+   "en": 36,
+   "ja": 12
   }
  },
- "811-thwackey-3": {
-  "name": "811_Thwackey_3",
+ "257-blaziken-3": {
+  "name": "257_Blaziken_3",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh1-12",
-   "lang": "en",
-   "name": "Thwackey",
-   "pocket": false,
-   "inliers": 205,
-   "set": "Sword & Shield",
-   "illustrator": "Megumi Mizutani",
-   "hp": 100,
-   "attacks": [
-    "Taunt",
-    "Double Hit"
-   ]
-  },
-  "official_cards_checked": 9,
-  "lookup": {
-   "en": 8,
-   "ja": 3
-  }
- },
- "812-rillaboom-1": {
-  "name": "812_Rillaboom_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "SV6-010",
+   "id": "SV10-020",
    "lang": "ja",
-   "name": "ゴリランダー",
+   "name": "バシャーモ",
+   "pocket": false,
+   "inliers": 122,
+   "set": "ロケット団の栄光",
+   "illustrator": "Kazumasa Yasukuni",
+   "hp": 170,
+   "attacks": [
+    "ヒートブラスト",
+    "ごうかれんきゃく"
+   ]
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-blaziken-vmax": {
+  "name": "257_Blaziken_VMAX",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh6-201",
+   "lang": "en",
+   "name": "Blaziken VMAX",
+   "pocket": false,
+   "inliers": 124,
+   "set": "Chilling Reign",
+   "illustrator": "Shigenori Negishi",
+   "hp": 320,
+   "attacks": [
+    "Clutch",
+    "Max Blaze"
+   ]
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-blaziken-1": {
+  "name": "257_Blaziken_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv10-192",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 46,
+   "set": "Destined Rivals",
+   "illustrator": "kodama",
+   "hp": 170,
+   "attacks": [
+    "Heat Blast",
+    "Inferno Kick Flurry"
+   ]
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-mega-blaziken-1": {
+  "name": "257_Mega_Blaziken_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "bw5-17",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-mega-blaziken-2": {
+  "name": "257_Mega_Blaziken_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ex1-3",
+   "lang": "en",
+   "name": "Blaziken",
    "pocket": false,
    "inliers": 6
   },
-  "official_cards_checked": 18,
+  "official_cards_checked": 34,
   "lookup": {
-   "en": 20,
-   "ja": 2
+   "en": 36,
+   "ja": 12
   }
  },
- "812-rillaboom-2": {
-  "name": "812_Rillaboom_2",
+ "257-mega-blaziken-shiny": {
+  "name": "257_Mega_Blaziken_Shiny",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh1-14",
+   "id": "B1-284",
    "lang": "en",
-   "name": "Rillaboom",
+   "name": "Mega Blaziken ex",
+   "pocket": true,
+   "inliers": 7
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-mega-blaziken-5": {
+  "name": "257_Mega_Blaziken_5",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "ex9-1",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-mega-blaziken-4": {
+  "name": "257_Mega_Blaziken_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "B1-284",
+   "lang": "en",
+   "name": "Mega Blaziken ex",
+   "pocket": true,
+   "inliers": 55,
+   "set": "Mega Rising",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 210,
+   "attacks": [
+    "Mega Burning"
+   ]
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "257-mega-blaziken-3": {
+  "name": "257_Mega_Blaziken_3",
+  "verdict": "POSSIBLE",
+  "best": {
+   "id": "B1-254",
+   "lang": "en",
+   "name": "Mega Blaziken ex",
+   "pocket": true,
+   "inliers": 18,
+   "set": "Mega Rising",
+   "illustrator": "PLANETA Igarashi",
+   "hp": 210,
+   "attacks": [
+    "Mega Burning"
+   ]
+  },
+  "official_cards_checked": 34,
+  "lookup": {
+   "en": 36,
+   "ja": 12
+  }
+ },
+ "722-rowlet-1": {
+  "name": "722_Rowlet_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3a-070",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 253,
+   "set": "Extradimensional Crisis",
+   "illustrator": "OKACHEKE",
+   "hp": 60,
+   "attacks": [
+    "Fury Attack"
+   ]
+  },
+  "official_cards_checked": 26,
+  "lookup": {
+   "en": 29,
+   "ja": 14
+  }
+ },
+ "722-rowlet-2": {
+  "name": "722_Rowlet_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me03-090",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 60,
+   "set": "Perfect Order",
+   "illustrator": "ryoma uratsuka",
+   "hp": 80,
+   "attacks": [
+    "Find a Friend",
+    "Tackle"
+   ]
+  },
+  "official_cards_checked": 26,
+  "lookup": {
+   "en": 29,
+   "ja": 14
+  }
+ },
+ "722-rowlet-3": {
+  "name": "722_Rowlet_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH220",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 137,
+   "set": "SWSH Black Star Promos",
+   "illustrator": null,
+   "hp": 60,
+   "attacks": [
+    "Jump On"
+   ]
+  },
+  "official_cards_checked": 26,
+  "lookup": {
+   "en": 29,
+   "ja": 14
+  }
+ },
+ "722-rowlet-4": {
+  "name": "722_Rowlet_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh4.5-6",
+   "lang": "en",
+   "name": "Rowlet",
    "pocket": false,
    "inliers": 5
   },
-  "official_cards_checked": 18,
+  "official_cards_checked": 26,
   "lookup": {
-   "en": 20,
-   "ja": 2
+   "en": 29,
+   "ja": 14
   }
  },
- "812-rillaboom-3": {
-  "name": "812_Rillaboom_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh8-22",
-   "lang": "en",
-   "name": "Rillaboom V",
-   "pocket": false,
-   "inliers": 11
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 20,
-   "ja": 2
-  }
- },
- "812-rillaboom-4": {
-  "name": "812_Rillaboom_4",
+ "722-rowlet-5": {
+  "name": "722_Rowlet_5",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh2-175",
+   "id": "sv06.5-003",
    "lang": "en",
-   "name": "Rillaboom V",
+   "name": "Rowlet",
    "pocket": false,
-   "inliers": 41,
-   "set": "Rebel Clash",
-   "illustrator": "5ban Graphics",
-   "hp": 220,
-   "attacks": [
-    "Forest Feast",
-    "Wood Hammer"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 20,
-   "ja": 2
-  }
- },
- "812-rillaboom-shiny-1": {
-  "name": "812_Rillaboom_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh2-175",
-   "lang": "en",
-   "name": "Rillaboom V",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 20,
-   "ja": 2
-  }
- },
- "812-rillaboom-vmax": {
-  "name": "812_Rillaboom_VMAX",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "swsh8-23",
-   "lang": "en",
-   "name": "Rillaboom VMAX",
-   "pocket": false,
-   "inliers": 23,
-   "set": "Fusion Strike",
-   "illustrator": "5ban Graphics",
-   "hp": 330,
-   "attacks": [
-    "G-Max Drum Solo"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 20,
-   "ja": 2
-  }
- },
- "813-scorbunny-1": {
-  "name": "813_Scorbunny_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me02.5-225",
-   "lang": "en",
-   "name": "Scorbunny",
-   "pocket": false,
-   "inliers": 202,
-   "set": "Ascended Heroes",
-   "illustrator": "Yuu Nishida",
+   "inliers": 295,
+   "set": "Shrouded Fable",
+   "illustrator": "Yoshimi Miyoshi",
    "hp": 70,
    "attacks": [
-    "Quick Attack"
+    "Add On",
+    "Leafage"
    ]
   },
-  "official_cards_checked": 14,
+  "official_cards_checked": 26,
   "lookup": {
-   "en": 16,
-   "ja": 6
+   "en": 29,
+   "ja": 14
   }
  },
- "813-scorbunny-2": {
-  "name": "813_Scorbunny_2",
+ "724-decidueye-1": {
+  "name": "724_Decidueye_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "B2-162",
+   "id": "A3-198",
    "lang": "en",
-   "name": "Scorbunny",
+   "name": "Decidueye ex",
    "pocket": true,
-   "inliers": 134,
-   "set": "Fantastical Parade",
-   "illustrator": "You Iribi",
-   "hp": 60,
+   "inliers": 94,
+   "set": "Celestial Guardians",
+   "illustrator": "Takumi Wada",
+   "hp": 170,
    "attacks": [
-    "Flop"
+    "Pierce the Pain",
+    "Razor Leaf"
    ]
   },
-  "official_cards_checked": 14,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 16,
-   "ja": 6
+   "en": 26,
+   "ja": 13
   }
  },
- "813-scorbunny-3": {
-  "name": "813_Scorbunny_3",
+ "724-decidueye-2": {
+  "name": "724_Decidueye_2",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh1-31",
+   "id": "A3-180",
    "lang": "en",
-   "name": "Scorbunny",
-   "pocket": false,
-   "inliers": 67,
-   "set": "Sword & Shield",
-   "illustrator": "Kagemaru Himeno",
-   "hp": 70,
+   "name": "Decidueye ex",
+   "pocket": true,
+   "inliers": 130,
+   "set": "Celestial Guardians",
+   "illustrator": "PLANETA CG Works",
+   "hp": 170,
    "attacks": [
-    "Tackle",
-    "Flare"
+    "Pierce the Pain",
+    "Razor Leaf"
    ]
   },
-  "official_cards_checked": 14,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 16,
-   "ja": 6
+   "en": 26,
+   "ja": 13
   }
  },
- "814-raboot-1": {
-  "name": "814_Raboot_1",
+ "724-decidueye-3": {
+  "name": "724_Decidueye_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "smp-SM37",
+   "lang": "en",
+   "name": "Decidueye GX",
+   "pocket": false,
+   "inliers": 34,
+   "set": "SM Black Star Promos",
+   "illustrator": "5ban Graphics",
+   "hp": 240,
+   "attacks": [
+    "Razor Leaf",
+    "Hollow Hunt GX"
+   ]
+  },
+  "official_cards_checked": 31,
+  "lookup": {
+   "en": 26,
+   "ja": 13
+  }
+ },
+ "724-decidueye-4": {
+  "name": "724_Decidueye_4",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "B2-025",
+   "id": "S9a-086",
+   "lang": "ja",
+   "name": "ヒスイ ジュナイパーVSTAR",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 31,
+  "lookup": {
+   "en": 26,
+   "ja": 13
+  }
+ },
+ "724-decidueye-shiny-1": {
+  "name": "724_Decidueye_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3-198",
    "lang": "en",
-   "name": "Raboot",
+   "name": "Decidueye ex",
+   "pocket": true,
+   "inliers": 49,
+   "set": "Celestial Guardians",
+   "illustrator": "Takumi Wada",
+   "hp": 170,
+   "attacks": [
+    "Pierce the Pain",
+    "Razor Leaf"
+   ]
+  },
+  "official_cards_checked": 31,
+  "lookup": {
+   "en": 26,
+   "ja": 13
+  }
+ },
+ "724-decidueye-hisui-1": {
+  "name": "724_Decidueye_Hisui_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh10-195",
+   "lang": "en",
+   "name": "Hisuian Decidueye VSTAR",
+   "pocket": false,
+   "inliers": 60,
+   "set": "Astral Radiance",
+   "illustrator": "5ban Graphics",
+   "hp": 270,
+   "attacks": [
+    "Somersault Feathers"
+   ]
+  },
+  "official_cards_checked": 31,
+  "lookup": {
+   "en": 26,
+   "ja": 13
+  }
+ },
+ "724-decidueye-hisui-2": {
+  "name": "724_Decidueye_Hisui_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A3a-005",
+   "lang": "en",
+   "name": "Decidueye",
    "pocket": true,
    "inliers": 0
   },
-  "official_cards_checked": 10,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 9,
-   "ja": 5
+   "en": 26,
+   "ja": 13
   }
  },
- "814-raboot-2": {
-  "name": "814_Raboot_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV7-106",
-   "lang": "ja",
-   "name": "ラビフット",
-   "pocket": false,
-   "inliers": 108,
-   "set": "ステラミラクル",
-   "illustrator": "rika",
-   "hp": 90,
-   "attacks": [
-    "ローキック",
-    "かえん"
-   ]
-  },
-  "official_cards_checked": 10,
-  "lookup": {
-   "en": 9,
-   "ja": 5
-  }
- },
- "814-raboot-3": {
-  "name": "814_Raboot_3",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "swsh6-27",
-   "lang": "en",
-   "name": "Raboot",
-   "pocket": false,
-   "inliers": 12,
-   "set": "Chilling Reign",
-   "illustrator": "Souichirou Gunjima",
-   "hp": 90,
-   "attacks": [
-    "Volley Kick"
-   ]
-  },
-  "official_cards_checked": 10,
-  "lookup": {
-   "en": 9,
-   "ja": 5
-  }
- },
- "815-cinderace-1": {
-  "name": "815_Cinderace_1",
+ "724-decidueye-hisui-3": {
+  "name": "724_Decidueye_Hisui_3",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh1-34",
+   "id": "swsh10-173",
    "lang": "en",
-   "name": "Cinderace",
+   "name": "Hisuian Decidueye V",
    "pocket": false,
-   "inliers": 4
+   "inliers": 7
   },
-  "official_cards_checked": 24,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 23,
-   "ja": 5
+   "en": 26,
+   "ja": 13
   }
  },
- "815-cinderace-2": {
-  "name": "815_Cinderace_2",
+ "724-decidueye-hisui-4": {
+  "name": "724_Decidueye_Hisui_4",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh1-36",
+   "id": "A3a-005",
    "lang": "en",
-   "name": "Cinderace",
-   "pocket": false,
-   "inliers": 5
+   "name": "Decidueye",
+   "pocket": true,
+   "inliers": 0
   },
-  "official_cards_checked": 24,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 23,
-   "ja": 5
+   "en": 26,
+   "ja": 13
   }
  },
- "815-cinderace-3": {
-  "name": "815_Cinderace_3",
+ "724-decidueye-hisui-shiny-1": {
+  "name": "724_Decidueye_Hisui_Shiny_1",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh2-178",
+   "id": "swsh10-173",
    "lang": "en",
-   "name": "Cinderace V",
+   "name": "Hisuian Decidueye V",
    "pocket": false,
-   "inliers": 5
+   "inliers": 9
   },
-  "official_cards_checked": 24,
+  "official_cards_checked": 31,
   "lookup": {
-   "en": 23,
-   "ja": 5
-  }
- },
- "815-cinderace-4": {
-  "name": "815_Cinderace_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sv07-157",
-   "lang": "en",
-   "name": "Cinderace ex",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 24,
-  "lookup": {
-   "en": 23,
-   "ja": 5
-  }
- },
- "815-cinderace-shiny-1": {
-  "name": "815_Cinderace_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh4.5-18",
-   "lang": "en",
-   "name": "Cinderace V",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 24,
-  "lookup": {
-   "en": 23,
-   "ja": 5
-  }
- },
- "815-cinderace-tera-1": {
-  "name": "815_Cinderace_Tera_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv07-157",
-   "lang": "en",
-   "name": "Cinderace ex",
-   "pocket": false,
-   "inliers": 130,
-   "set": "Stellar Crown",
-   "illustrator": "5ban Graphics",
-   "hp": 320,
-   "attacks": [
-    "Flare Strike",
-    "Garnet Volley"
-   ]
-  },
-  "official_cards_checked": 24,
-  "lookup": {
-   "en": 23,
-   "ja": 5
-  }
- },
- "815-cinderace-vmax": {
-  "name": "815_Cinderace_VMAX",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh8-45",
-   "lang": "en",
-   "name": "Cinderace VMAX",
-   "pocket": false,
-   "inliers": 11
-  },
-  "official_cards_checked": 24,
-  "lookup": {
-   "en": 23,
-   "ja": 5
-  }
- },
- "816-sobble-1": {
-  "name": "816_Sobble_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "me01-039",
-   "lang": "en",
-   "name": "Sobble",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 7,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "816-sobble-2": {
-  "name": "816_Sobble_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh6-41",
-   "lang": "en",
-   "name": "Sobble",
-   "pocket": false,
-   "inliers": 141,
-   "set": "Chilling Reign",
-   "illustrator": "Yuu Nishida",
-   "hp": 60,
-   "attacks": [
-    "Keep Calling",
-    "Double Spin"
-   ]
-  },
-  "official_cards_checked": 7,
-  "lookup": {
-   "en": 10,
-   "ja": 3
-  }
- },
- "816-sobble-3": {
-  "name": "816_Sobble_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swshp-SWSH003",
-   "lang": "en",
-   "name": "Sobble",
-   "pocket": false,
-   "inliers": 220,
-   "set": "SWSH Black Star Promos",
-   "illustrator": "Mizue",
-   "hp": 60,
-   "attacks": [
-    "Bind"
-   ]
-  },
-  "official_cards_checked": 7,
-  "lookup": {
-   "en": 10,
-   "ja": 3
+   "en": 26,
+   "ja": 13
   }
  }
 }

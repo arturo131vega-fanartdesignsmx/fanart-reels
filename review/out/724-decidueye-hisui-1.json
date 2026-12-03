@@ -6,10 +6,65 @@
   "dex": 724,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934520/724_Decidueye_Hisui_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 31,
  "lookup": {
   "en": 26,
   "ja": 13
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh10-195",
+   "lang": "en",
+   "name": "Hisuian Decidueye VSTAR",
+   "pocket": false,
+   "inliers": 60,
+   "set": "Astral Radiance",
+   "illustrator": "5ban Graphics",
+   "hp": 270,
+   "attacks": [
+    "Somersault Feathers"
+   ]
+  },
+  {
+   "id": "swsh10-084",
+   "lang": "en",
+   "name": "Hisuian Decidueye VSTAR",
+   "pocket": false,
+   "inliers": 49,
+   "set": "Astral Radiance",
+   "illustrator": "5ban Graphics",
+   "hp": 270,
+   "attacks": [
+    "Somersault Feathers"
+   ]
+  },
+  {
+   "id": "sma-SV47",
+   "lang": "en",
+   "name": "Decidueye-GX",
+   "pocket": false,
+   "inliers": 42,
+   "set": "Hidden Fates Shiny Vault",
+   "illustrator": "5ban Graphics",
+   "hp": 240,
+   "attacks": [
+    "Razor Leaf",
+    "Hollow Hunt-GX"
+   ]
+  },
+  {
+   "id": "smp-SM37",
+   "lang": "en",
+   "name": "Decidueye GX",
+   "pocket": false,
+   "inliers": 34,
+   "set": "SM Black Star Promos",
+   "illustrator": "5ban Graphics",
+   "hp": 240,
+   "attacks": [
+    "Razor Leaf",
+    "Hollow Hunt GX"
+   ]
+  }
+ ]
 }

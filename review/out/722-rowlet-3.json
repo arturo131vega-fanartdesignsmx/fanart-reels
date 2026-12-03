@@ -6,10 +6,45 @@
   "dex": 722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929626/722_Rowlet_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 26,
  "lookup": {
   "en": 29,
   "ja": 14
  },
- "top": []
+ "top": [
+  {
+   "id": "swshp-SWSH220",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 137,
+   "set": "SWSH Black Star Promos",
+   "illustrator": null,
+   "hp": 60,
+   "attacks": [
+    "Jump On"
+   ]
+  },
+  {
+   "id": "A3-010",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "me03-010",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B1-290",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
 }

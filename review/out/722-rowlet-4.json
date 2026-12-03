@@ -6,10 +6,39 @@
   "dex": 722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 26,
  "lookup": {
   "en": 29,
   "ja": 14
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh4.5-6",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A3-010",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sm12-18",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "S10P-006",
+   "lang": "ja",
+   "name": "モクロー",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

@@ -6,10 +6,45 @@
   "dex": 722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929623/722_Rowlet_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 26,
  "lookup": {
   "en": 29,
   "ja": 14
  },
- "top": []
+ "top": [
+  {
+   "id": "A3a-070",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 253,
+   "set": "Extradimensional Crisis",
+   "illustrator": "OKACHEKE",
+   "hp": 60,
+   "attacks": [
+    "Fury Attack"
+   ]
+  },
+  {
+   "id": "sv06.5-003",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sm12-18",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swshp-SWSH220",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

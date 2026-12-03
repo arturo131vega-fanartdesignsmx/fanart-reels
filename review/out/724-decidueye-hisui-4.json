@@ -6,10 +6,39 @@
   "dex": 724,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934525/724_Decidueye_Hisui_4.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 31,
  "lookup": {
   "en": 26,
   "ja": 13
  },
- "top": []
+ "top": [
+  {
+   "id": "A3a-005",
+   "lang": "en",
+   "name": "Decidueye",
+   "pocket": true,
+   "inliers": 0
+  },
+  {
+   "id": "sv06.5-005",
+   "lang": "en",
+   "name": "Decidueye",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "swsh4.5-8",
+   "lang": "en",
+   "name": "Decidueye",
+   "pocket": false,
+   "inliers": 0
+  },
+  {
+   "id": "sm1-11",
+   "lang": "en",
+   "name": "Decidueye",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
 }

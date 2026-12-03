@@ -6,10 +6,46 @@
   "dex": 722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929624/722_Rowlet_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 26,
  "lookup": {
   "en": 29,
   "ja": 14
  },
- "top": []
+ "top": [
+  {
+   "id": "me03-090",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 60,
+   "set": "Perfect Order",
+   "illustrator": "ryoma uratsuka",
+   "hp": 80,
+   "attacks": [
+    "Find a Friend",
+    "Tackle"
+   ]
+  },
+  {
+   "id": "sm11-237",
+   "lang": "en",
+   "name": "Rowlet & Alolan Exeggutor GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B1-290",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sma-SV2",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

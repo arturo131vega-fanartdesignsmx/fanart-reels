@@ -6,10 +6,46 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788277/257_Blaziken_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "sv10-192",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 46,
+   "set": "Destined Rivals",
+   "illustrator": "kodama",
+   "hp": 170,
+   "attacks": [
+    "Heat Blast",
+    "Inferno Kick Flurry"
+   ]
+  },
+  {
+   "id": "xy3-14",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "ex4-89",
+   "lang": "en",
+   "name": "Blaziken ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh6-161",
+   "lang": "en",
+   "name": "Blaziken V",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
 }

@@ -6,10 +6,45 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794787844/257_Mega_Blaziken_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "B1-254",
+   "lang": "en",
+   "name": "Mega Blaziken ex",
+   "pocket": true,
+   "inliers": 18,
+   "set": "Mega Rising",
+   "illustrator": "PLANETA Igarashi",
+   "hp": 210,
+   "attacks": [
+    "Mega Burning"
+   ]
+  },
+  {
+   "id": "sm7-153",
+   "lang": "en",
+   "name": "Blaziken GX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "B1-035",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "pl1-3",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

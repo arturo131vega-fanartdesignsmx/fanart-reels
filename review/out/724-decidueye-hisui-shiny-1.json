@@ -6,10 +6,39 @@
   "dex": 724,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934527/724_Decidueye_Hisui_Shiny_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 31,
  "lookup": {
   "en": 26,
   "ja": 13
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh10-173",
+   "lang": "en",
+   "name": "Hisuian Decidueye V",
+   "pocket": false,
+   "inliers": 9
+  },
+  {
+   "id": "swsh4.5-8",
+   "lang": "en",
+   "name": "Decidueye",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "me03-100",
+   "lang": "en",
+   "name": "Decidueye ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sm2-146",
+   "lang": "en",
+   "name": "Decidueye GX",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
 }

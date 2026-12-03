@@ -6,10 +6,53 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788389/257_Blaziken_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "SV10-020",
+   "lang": "ja",
+   "name": "バシャーモ",
+   "pocket": false,
+   "inliers": 122,
+   "set": "ロケット団の栄光",
+   "illustrator": "Kazumasa Yasukuni",
+   "hp": 170,
+   "attacks": [
+    "ヒートブラスト",
+    "ごうかれんきゃく"
+   ]
+  },
+  {
+   "id": "sv10-042",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 114,
+   "set": "Destined Rivals",
+   "illustrator": "Kazumasa Yasukuni",
+   "hp": 170,
+   "attacks": [
+    "Heat Blast",
+    "Inferno Kick Flurry"
+   ]
+  },
+  {
+   "id": "sm7-28",
+   "lang": "en",
+   "name": "Blaziken GX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh6-20",
+   "lang": "en",
+   "name": "Blaziken V",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

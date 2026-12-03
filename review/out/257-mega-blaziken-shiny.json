@@ -6,10 +6,39 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788020/257_Mega_Blaziken_Shiny.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "B1-284",
+   "lang": "en",
+   "name": "Mega Blaziken ex",
+   "pocket": true,
+   "inliers": 7
+  },
+  {
+   "id": "ex16-5",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-201",
+   "lang": "en",
+   "name": "Blaziken VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ex1-3",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

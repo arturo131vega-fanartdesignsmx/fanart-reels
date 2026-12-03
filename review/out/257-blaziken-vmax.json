@@ -6,10 +6,46 @@
   "dex": 257,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794788342/257_Blaziken_VMAX.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 34,
  "lookup": {
   "en": 36,
-  "ja": 11
+  "ja": 12
  },
- "top": []
+ "top": [
+  {
+   "id": "swsh6-201",
+   "lang": "en",
+   "name": "Blaziken VMAX",
+   "pocket": false,
+   "inliers": 124,
+   "set": "Chilling Reign",
+   "illustrator": "Shigenori Negishi",
+   "hp": 320,
+   "attacks": [
+    "Clutch",
+    "Max Blaze"
+   ]
+  },
+  {
+   "id": "sv10-192",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "dp4-1",
+   "lang": "en",
+   "name": "Blaziken",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "pl3-142",
+   "lang": "en",
+   "name": "Blaziken FB LV.X",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

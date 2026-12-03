@@ -6,10 +6,53 @@
   "dex": 722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929629/722_Rowlet_5.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 26,
  "lookup": {
   "en": 29,
   "ja": 14
  },
- "top": []
+ "top": [
+  {
+   "id": "sv06.5-003",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 295,
+   "set": "Shrouded Fable",
+   "illustrator": "Yoshimi Miyoshi",
+   "hp": 70,
+   "attacks": [
+    "Add On",
+    "Leafage"
+   ]
+  },
+  {
+   "id": "SV6a-003",
+   "lang": "ja",
+   "name": "モクロー",
+   "pocket": false,
+   "inliers": 292,
+   "set": "ナイトワンダラー",
+   "illustrator": "Yoshimi Miyoshi",
+   "hp": 70,
+   "attacks": [
+    "くわえる",
+    "このは"
+   ]
+  },
+  {
+   "id": "sm1-9",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "me03-010",
+   "lang": "en",
+   "name": "Rowlet",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }
