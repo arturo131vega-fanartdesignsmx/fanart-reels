@@ -4311,7 +4311,24 @@
   "done": "2026-12-03T14:01:30.545496+00:00"
  },
  "2026-12-03-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-c1_slide1.jpg",
+    "alt": "Mega Blaziken EX Pokémon fan art card with Mega Blaziken launching a flaming kick through red and blue fire, holographic full art handmade proxy card by Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-c1_slide3.jpg",
+    "alt": "Mega Blaziken EX bursting out of swirling yellow flames, Blaziken leaping over a waterfall canyon and Mega Blaziken EX blazing in a fiery aura: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Mega Blaziken EX from Fanart Designs MX"
+   }
+  ]
  },
  "2026-12-03-r2": {
   "attempts": 0
