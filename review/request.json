@@ -104,7 +104,55 @@
    "pokemon": "Raboot",
    "dex": 814,
    "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796241240/814_Raboot_3.jpg"
+  },
+  {
+   "key": "815-cinderace-1",
+   "name": "815_Cinderace_1",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263958/815_Cinderace_1.jpg"
+  },
+  {
+   "key": "815-cinderace-2",
+   "name": "815_Cinderace_2",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263960/815_Cinderace_2.jpg"
+  },
+  {
+   "key": "815-cinderace-3",
+   "name": "815_Cinderace_3",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263961/815_Cinderace_3.jpg"
+  },
+  {
+   "key": "815-cinderace-4",
+   "name": "815_Cinderace_4",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263963/815_Cinderace_4.jpg"
+  },
+  {
+   "key": "815-cinderace-shiny-1",
+   "name": "815_Cinderace_Shiny_1",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263965/815_Cinderace_Shiny_1.jpg"
+  },
+  {
+   "key": "815-cinderace-tera-1",
+   "name": "815_Cinderace_Tera_1",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263968/815_Cinderace_Tera_1.jpg"
+  },
+  {
+   "key": "815-cinderace-vmax",
+   "name": "815_Cinderace_VMAX",
+   "pokemon": "Cinderace",
+   "dex": 815,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796263970/815_Cinderace_VMAX.jpg"
   }
- ],
- "retry": "2026-12-02T22:45Z"
+ ]
 }
