@@ -4612,7 +4612,16 @@
    }
   ],
   "rendered_at": "2026-12-04T11:28:33.878723+00:00",
-  "render_seconds": 99
+  "render_seconds": 99,
+  "ig": {
+   "media_id": "18102963878452937",
+   "permalink": "https://www.instagram.com/reel/Dgh3oVyh554/"
+  },
+  "fb": {
+   "video_id": "1194352936303243",
+   "permalink": "https://www.facebook.com/reel/1194352936303243/"
+  },
+  "done": "2026-12-04T14:01:20.475807+00:00"
  },
  "2026-12-04-c1": {
   "attempts": 0
