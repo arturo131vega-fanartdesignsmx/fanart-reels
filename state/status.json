@@ -4641,10 +4641,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Decidueye EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18124257757758115",
+   "permalink": "https://www.instagram.com/p/DgiTJ5snJOc/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125927641449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125927641449530"
+  },
+  "done": "2026-12-04T18:01:21.601434+00:00"
  },
  "2026-12-04-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r2.jpg",
+  "render": {
+   "duration": 16.933333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 127,
+    "root": 56,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.04,
+    "text": "Samurott EX draws its shell blades..."
+   },
+   {
+    "t0": 3.04,
+    "t1": 4.819,
+    "text": "and the whole ocean goes quiet."
+   },
+   {
+    "t0": 5.119,
+    "t1": 6.119,
+    "text": "Handcrafted,"
+   },
+   {
+    "t0": 6.119,
+    "t1": 7.469,
+    "text": "deep-sea starlight holo,"
+   },
+   {
+    "t0": 7.469,
+    "t1": 8.81,
+    "text": "real card size."
+   },
+   {
+    "t0": 9.07,
+    "t1": 10.56,
+    "text": "Line up two or more"
+   },
+   {
+    "t0": 10.56,
+    "t1": 12.22,
+    "text": "and cut 25% off"
+   },
+   {
+    "t0": 12.22,
+    "t1": 13.778,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.078,
+    "t1": 15.902,
+    "text": "Unsheathe the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-04T18:02:40.246299+00:00",
+  "render_seconds": 79
  },
  "2026-12-04-c2": {
   "attempts": 0
