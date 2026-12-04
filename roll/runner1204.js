@@ -111,7 +111,38 @@
     await sleep(400);
     return true;
   }
+  async function moveDirect(h, id, target) {
+    await endDrag(h);
+    const ids0 = h.ids(); const j0 = ids0.indexOf(String(id));
+    if (j0 === target) return true;
+    const goal = ids0[target];
+    const e = h.doc.getElementById(String(id)); e.focus({ preventScroll: true }); await sleep(300);
+    h.kd(e, ' ', 'Space');
+    if (!await until(() => dragging(h), 2000, 100)) return false;
+    await sleep(300);
+    const overIdx = () => { const m = liveTxt(h).match(/(?:moved over|over) droppable area (\d+)/); return m ? ids0.indexOf(m[1]) : j0; };
+    let cur = j0; const seen = new Set([cur]);
+    for (let n = 0; n < 40 && cur !== target; n++) {
+      const pref = target < cur ? ['ArrowLeft', 'ArrowUp', 'ArrowRight', 'ArrowDown'] : ['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp'];
+      let moved = false;
+      for (const k of pref) {
+        h.kd(h.doc.activeElement || e, k, k); await sleep(350);
+        const nx = overIdx();
+        if (nx === cur) continue;
+        if (Math.abs(nx - target) < Math.abs(cur - target) || !seen.has(nx)) { cur = nx; seen.add(nx); moved = true; break; }
+        cur = nx;  // moved somewhere already seen; keep going from there
+        moved = true; break;
+      }
+      if (!moved) break;
+    }
+    if (cur === target) { h.kd(h.doc.activeElement || e, ' ', 'Space'); }
+    else { h.kd(h.doc.activeElement || e, 'Escape', 'Escape'); }
+    await until(() => !dragging(h), 2500, 100);
+    await endDrag(h); await sleep(500);
+    return h.ids().indexOf(String(id)) === target;
+  }
   async function moveTo(h, id, target) {
+    for (let a = 0; a < 3; a++) { if (h.ids().indexOf(String(id)) === target) return; if (await moveDirect(h, id, target)) return; }
     try { return await moveTo0(h, id, target); }
     catch (e) {
       if (!/move stuck/.test(String(e && e.message))) throw e;
