@@ -241,9 +241,11 @@
     bar(`${R.pos}/${R.q.length} · ${T}\npublicando…`);
     const pb = [...D.querySelectorAll('button')].find(b => /^Publish changes$/.test(b.innerText.trim()));
     if (!pb) throw new Error('no publish button');
+    await until(() => ![...D.querySelectorAll('[role=alert],[role=status]')].some(e => /Loading|Uploading|Processing/i.test(e.innerText || '')), 120000, 1000);
+    await sleep(1500);
     pb.click();
-    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 60000, 500);
-    if (!left) { const errs = [...D.querySelectorAll('[role=alert],.wt-alert,.wt-validation__message')].map(e => e.innerText.trim()).filter(Boolean).slice(0, 3).join(' | '); throw new Error('no se publicó: ' + (errs || 'sin mensaje')); }
+    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 120000, 500);
+    if (!left) { const vis = [...D.querySelectorAll('[role=dialog],[aria-modal=true]')].filter(e => e.offsetParent !== null || e.getClientRects().length).map(e => e.innerText.trim().slice(0, 200)).filter(Boolean).join(' || '); const errs = [...D.querySelectorAll('[role=alert],.wt-alert,.wt-validation__message,[aria-invalid=true]')].map(e => (e.innerText || e.id || '').trim()).filter(Boolean).slice(0, 6).join(' | ') + (vis ? ' DIALOG: ' + vis : ''); throw new Error('no se publicó: ' + (errs || 'sin mensaje')); }
     document.getElementById('__rr_frame').innerHTML = '';
     // 7. verify public page
     bar(`${R.pos}/${R.q.length} · ${T}\nverificando…`);
@@ -271,8 +273,10 @@
     await sleep(500);
     const D = h.doc; const pb = [...D.querySelectorAll('button')].find(b => /^Publish changes$/.test(b.innerText.trim()));
     if (!pb) throw new Error('no publish button');
+    await until(() => ![...D.querySelectorAll('[role=alert],[role=status]')].some(e => /Loading|Uploading|Processing/i.test(e.innerText || '')), 120000, 1000);
+    await sleep(1500);
     pb.click();
-    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 60000, 500);
+    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 120000, 500);
     if (!left) throw new Error('no se publicó (fin)');
     document.getElementById('__rr_frame').innerHTML = '';
     const exp = ids.map(x => (g.find(y => y.id === x) || {}).v ? 'V' : x);
