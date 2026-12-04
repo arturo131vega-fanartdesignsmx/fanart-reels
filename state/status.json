@@ -4442,9 +4442,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Mega Venusaur EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17987191809125308",
+   "permalink": "https://www.instagram.com/p/DggXjsWCrvm/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125671387449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125671387449530"
+  },
+  "done": "2026-12-04T00:01:12.112855+00:00"
  },
  "2026-12-03-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-03_2026-12-03-r3.jpg",
+  "render": {
+   "duration": 18.0,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 109,
+    "root": 59,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.51,
+    "text": "Fuecoco EX just tried to bite a shooting star..."
+   },
+   {
+    "t0": 3.51,
+    "t1": 5.063,
+    "text": "and it's very proud of itself."
+   },
+   {
+    "t0": 5.363,
+    "t1": 6.743,
+    "text": "Handmade start to finish,"
+   },
+   {
+    "t0": 6.743,
+    "t1": 7.813,
+    "text": "starry holo,"
+   },
+   {
+    "t0": 7.813,
+    "t1": 9.173,
+    "text": "the size of a real card."
+   },
+   {
+    "t0": 9.433,
+    "t1": 10.863,
+    "text": "Bring home a pair or more"
+   },
+   {
+    "t0": 10.863,
+    "t1": 13.173,
+    "text": "and 25% burns right off"
+   },
+   {
+    "t0": 13.173,
+    "t1": 14.59,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.89,
+    "t1": 16.998,
+    "text": "Feed your binder: link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-04T00:02:53.799014+00:00",
+  "render_seconds": 102
  }
 }
