@@ -105,7 +105,9 @@
   "listing_id": 4543718514,
   "image": "https://i.etsystatic.com/66814655/r/il/72e1fd/8924702791/il_fullxfull.8924702791_g3d7.jpg",
   "verdict": "approved",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "reason": "Artwork not official; text = TCG Pocket Mega Gengar ex (Mega Shine)",
   "pocket": true,
   "own": false,
@@ -149,7 +151,9 @@
   "listing_id": 4543648954,
   "image": "https://i.etsystatic.com/66814655/r/il/69bcf6/8906067429/il_fullxfull.8906067429_pifu.jpg",
   "verdict": "approved",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "reason": "Artwork not official (text copies printed Mega Charizard Y ex)",
   "pocket": false,
   "own": false,
@@ -10889,7 +10893,9 @@
   "card_name": "Samurott EX",
   "listing_id": 4605373986,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795670995/503_Samurott_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -12666,267 +12672,407 @@
  },
  "658_greninja_7": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 7",
+  "card_name": "Greninja EX",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921661/658_Greninja_7.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (B1-275 Greninja ex, 179 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Greninja 7",
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 179
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_1": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 1",
+  "card_name": "Greninja",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921649/658_Greninja_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); text = TCG Pocket Greninja A1-089 (Water Shuriken / Mist Slash): pocket wording, never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Greninja 1",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_2": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 2",
+  "card_name": "Greninja",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921650/658_Greninja_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Extended art of the official xyp-XY162 Greninja promo (210 inliers): illustration expanded beyond the art window, not a physical card (rule 1 extended-art exception); never claim authorship",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja 2",
+  "art_check": {
+   "printed_max": 210,
+   "pocket_max": 206
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_shiny_1": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Shiny 1",
+  "card_name": "Shiny Greninja EX",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921664/658_Greninja_Shiny_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork B1-275 (112 inliers), no physical card >=12; same art as 658_greninja_7 (do not show both in one post)",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Greninja Shiny 1",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 112
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_6": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 6",
+  "card_name": "Greninja EX",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921660/658_Greninja_6.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (B1-256 Greninja ex, 86 inliers), no physical card >=12; not a physical card",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Greninja 6",
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 86
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_5": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 5",
+  "card_name": "Greninja",
   "listing_id": 4627989169,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921658/658_Greninja_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja 5",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 4
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_3": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 3",
+  "card_name": "Greninja EX",
   "listing_id": 4628000610,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921655/658_Greninja_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: 30th-148 Greninja ex full art, same crop (154 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja 3",
+  "art_check": {
+   "printed_max": 154,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_4": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 4",
+  "card_name": "Greninja EX",
   "listing_id": 4628000610,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921656/658_Greninja_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: svp-132 Greninja ex full art, same crop (66 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja 4",
+  "art_check": {
+   "printed_max": 66,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_8": {
   "pokemon": "Greninja",
-  "card_name": "Greninja 8",
+  "card_name": "Greninja EX",
   "listing_id": 4628000610,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921663/658_Greninja_8.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja 8",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_shiny_2": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Shiny 2",
+  "card_name": "Shiny Greninja EX",
   "listing_id": 4628000610,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921665/658_Greninja_Shiny_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Extended art + shiny recolor of the official svp-054 Greninja ex (68 inliers): illustration expanded to full art, not a physical card (extended-art exception); never claim authorship",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja Shiny 2",
+  "art_check": {
+   "printed_max": 68,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_shiny_3": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Shiny 3",
+  "card_name": "Shiny Greninja EX",
   "listing_id": 4628000610,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921667/658_Greninja_Shiny_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); shiny recolor of 658_greninja_8 (do not show both in one post)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja Shiny 3",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_tera_2": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Tera 2",
+  "card_name": "Greninja EX",
   "listing_id": 4628000668,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921672/658_Greninja_Tera_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: sv06-214 Greninja ex (Twilight Masquerade special art), same crop (128 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja Tera 2",
+  "art_check": {
+   "printed_max": 128,
+   "pocket_max": 15
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_tera_3": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Tera 3",
+  "card_name": "Greninja EX",
   "listing_id": 4628000668,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921674/658_Greninja_Tera_3.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: sv06-198 Greninja ex full art, same crop (55 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja Tera 3",
+  "art_check": {
+   "printed_max": 55,
+   "pocket_max": 11
+  },
+  "reviewed": "2026-12-03"
  },
  "658_greninja_tera_1": {
   "pokemon": "Greninja",
-  "card_name": "Greninja Tera 1",
+  "card_name": "Greninja EX",
   "listing_id": 4628000668,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921668/658_Greninja_Tera_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card prints a regulation mark + set symbol + set number 13/95 (rule 1); art itself max 10 inliers",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Greninja Tera 1",
+  "art_check": {
+   "printed_max": 9,
+   "pocket_max": 10
+  },
+  "reviewed": "2026-12-03"
  },
  "658_ash_greninja_2": {
   "pokemon": "Greninja",
-  "card_name": "Ash Greninja 2",
+  "card_name": "Ash's Greninja EX",
   "listing_id": 4628000726,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 4 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Ash Greninja 2",
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_ash_greninja_1": {
   "pokemon": "Greninja",
-  "card_name": "Ash Greninja 1",
+  "card_name": "Ash's Greninja EX",
   "listing_id": 4628000726,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921645/658_Ash_Greninja_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Ash Greninja 1",
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 3
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_4": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja 4",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4627989479,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921680/658_Mega_Greninja_4.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: me04-116 Mega Greninja ex (Chaos Rising), same crop (101 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja 4",
+  "art_check": {
+   "printed_max": 101,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_5": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja 5",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4627989479,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921681/658_Mega_Greninja_5.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Official artwork: me04-100 Mega Greninja ex (Chaos Rising), same crop (94 inliers)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja 5",
+  "art_check": {
+   "printed_max": 94,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_gold": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja Gold",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4627989479,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921683/658_Mega_Greninja_Gold.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
+  "verdict": "rejected",
+  "reason": "Rejected by eye: copies an official gold card (Illus. takuyao, CRI 122/086, (c)2026 Pokemon line printed)",
   "pocket": false,
-  "added": "2026-11-28"
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja Gold",
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_1": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja 1",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4628000884,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921675/658_Mega_Greninja_1.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "duplicate",
+  "reason": "Same design as 4605371798-1 (assets/cards/658_Mega_Greninja_1_wm620.jpg), already posted 2026-11-19; TCG Pocket design, never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja 1",
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 7
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_3": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja 3",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4628000884,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921678/658_Mega_Greninja_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 7 inliers); Pocket-style text (Splash of Darkness, like 4605371798-1): pocket wording, never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja 3",
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "658_mega_greninja_2": {
   "pokemon": "Greninja",
-  "card_name": "Mega Greninja 2",
+  "card_name": "Mega Greninja EX",
   "listing_id": 4628000884,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921677/658_Mega_Greninja_2.jpg",
   "used": [],
   "own": false,
-  "verdict": "needs_check",
-  "reason": "Review tool returned NO_OFFICIAL_DATA twice on 2026-11-28 (official images not reachable); resubmit before use",
-  "pocket": false,
-  "added": "2026-11-28"
+  "verdict": "approved",
+  "reason": "Artwork not official (max 8 inliers); Pocket-style text (Splash of Darkness, like 4605371798-1): pocket wording, never claim authorship",
+  "pocket": true,
+  "added": "2026-11-28",
+  "design_label": "Mega Greninja 2",
+  "art_check": {
+   "printed_max": 8,
+   "pocket_max": 0
+  },
+  "reviewed": "2026-12-03"
  },
  "257-blaziken-2": {
   "pokemon": "Blaziken",
@@ -13266,7 +13412,9 @@
   "card_name": "Decidueye EX",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934512/724_Decidueye_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official by eye: 24-34 inliers on smp-SM37 / sv03-015 / sm2-146 come from the identical text box layout, the illustrations differ",
@@ -13283,7 +13431,9 @@
   "card_name": "Decidueye",
   "listing_id": 4628068632,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934516/724_Decidueye_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (max 5 inliers)",
@@ -13351,7 +13501,9 @@
   "card_name": "Hisuian Decidueye EX",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934523/724_Decidueye_Hisui_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (max 7 inliers)",
@@ -13368,7 +13520,9 @@
   "card_name": "Hisuian Decidueye",
   "listing_id": 4628057511,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795934525/724_Decidueye_Hisui_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-04"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (0 inliers)",
@@ -15457,5 +15611,23 @@
   "reason": "Rejected by eye: card prints a set symbol + set number 13/95 (rule 1); artwork itself no official match (max 6 inliers)",
   "pocket": false,
   "added": "2026-12-01"
+ },
+ "658_mega_greninja_shiny_1": {
+  "pokemon": "Greninja",
+  "card_name": "Shiny Mega Greninja EX",
+  "design_label": "Mega Greninja Shiny 1",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921685/658_Mega_Greninja_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "verdict": "rejected",
+  "reason": "Official artwork: me04-116 Mega Greninja ex, same crop (81 inliers)",
+  "pocket": false,
+  "added": "2026-12-03",
+  "art_check": {
+   "printed_max": 81,
+   "pocket_max": 24
+  },
+  "reviewed": "2026-12-03"
  }
 }
