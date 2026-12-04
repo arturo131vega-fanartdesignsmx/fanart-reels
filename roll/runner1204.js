@@ -73,7 +73,8 @@
     const b = e.querySelector('[data-testid=image-delete-button],[data-testid=video-delete-button]');
     if (!b) throw new Error('no delete button ' + id);
     b.click();
-    const gone = await until(() => !h.doc.getElementById(String(id)), 8000);
+    let gone = await until(() => !h.doc.getElementById(String(id)), 8000);
+    if (!gone) { await sleep(2000); const b2 = h.doc.getElementById(String(id))?.querySelector('[data-testid=image-delete-button],[data-testid=video-delete-button]'); if (b2) b2.click(); gone = await until(() => !h.doc.getElementById(String(id)), 10000); }
     if (!gone) throw new Error('delete failed ' + id);
     await sleep(250);
     return 'ok';
@@ -115,28 +116,26 @@
     await endDrag(h);
     const ids0 = h.ids(); const j0 = ids0.indexOf(String(id));
     if (j0 === target) return true;
-    const goal = ids0[target];
     const e = h.doc.getElementById(String(id)); e.focus({ preventScroll: true }); await sleep(300);
     h.kd(e, ' ', 'Space');
     if (!await until(() => dragging(h), 2000, 100)) return false;
-    await sleep(300);
-    const overIdx = () => { const m = liveTxt(h).match(/(?:moved over|over) droppable area (\d+)/); return m ? ids0.indexOf(m[1]) : j0; };
-    let cur = j0; const seen = new Set([cur]);
+    await until(() => /Picked up/i.test(liveTxt(h)) || /moved over droppable area/.test(liveTxt(h)), 1500, 100);
+    await sleep(250);
+    let last = liveTxt(h);
+    const parse = t => { const m = t.match(/moved over droppable area (\d+)/); return m ? ids0.indexOf(m[1]) : null; };
+    let cur = j0; const tried = new Map();
     for (let n = 0; n < 40 && cur !== target; n++) {
-      const pref = target < cur ? ['ArrowLeft', 'ArrowUp', 'ArrowRight', 'ArrowDown'] : ['ArrowRight', 'ArrowDown', 'ArrowLeft', 'ArrowUp'];
-      let moved = false;
-      for (const k of pref) {
-        h.kd(h.doc.activeElement || e, k, k); await sleep(350);
-        const nx = overIdx();
-        if (nx === cur) continue;
-        if (Math.abs(nx - target) < Math.abs(cur - target) || !seen.has(nx)) { cur = nx; seen.add(nx); moved = true; break; }
-        cur = nx;  // moved somewhere already seen; keep going from there
-        moved = true; break;
-      }
-      if (!moved) break;
+      const pref = target < cur ? ['ArrowLeft', 'ArrowUp', 'ArrowDown', 'ArrowRight'] : ['ArrowRight', 'ArrowDown', 'ArrowUp', 'ArrowLeft'];
+      const used = tried.get(cur) || new Set(); tried.set(cur, used);
+      const k = pref.find(x => !used.has(x)); if (!k) break; used.add(k);
+      h.kd(h.doc.activeElement || e, k, k);
+      await until(() => liveTxt(h) !== last, 900, 60); await sleep(120);
+      const t = liveTxt(h); if (t === last) continue; last = t;
+      const nx = parse(t); if (nx === null || nx < 0) continue;
+      cur = nx;
     }
-    if (cur === target) { h.kd(h.doc.activeElement || e, ' ', 'Space'); }
-    else { h.kd(h.doc.activeElement || e, 'Escape', 'Escape'); }
+    const ok = cur === target && parse(liveTxt(h)) === target;
+    h.kd(h.doc.activeElement || e, ok ? ' ' : 'Escape', ok ? 'Space' : 'Escape');
     await until(() => !dragging(h), 2500, 100);
     await endDrag(h); await sleep(500);
     return h.ids().indexOf(String(id)) === target;
