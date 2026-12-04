@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921668/658_Greninja_Tera_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 10
+  },
+  {
+   "id": "xyp-XY133",
+   "lang": "en",
+   "name": "Ash Greninja EX",
+   "pocket": false,
+   "inliers": 9
+  },
+  {
+   "id": "swsh10-046",
+   "lang": "en",
+   "name": "Radiant Greninja",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "A3a-093",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 8
+  }
+ ]
 }

@@ -6,10 +6,65 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921672/658_Greninja_Tera_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "sv06-214",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 128,
+   "set": "Twilight Masquerade",
+   "illustrator": "akagi",
+   "hp": 310,
+   "attacks": [
+    "Shinobi Blade",
+    "Mirage Barrage"
+   ]
+  },
+  {
+   "id": "SV5a-090",
+   "lang": "ja",
+   "name": "ゲッコウガex",
+   "pocket": false,
+   "inliers": 108,
+   "set": "クリムゾンヘイズ",
+   "illustrator": "akagi",
+   "hp": 310,
+   "attacks": [
+    "しのびのやいば",
+    "ぶんしんれんだ"
+   ]
+  },
+  {
+   "id": "P-A-019",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 15,
+   "set": "Promos-A",
+   "illustrator": "Sanosuke Sakuma",
+   "hp": 120,
+   "attacks": [
+    "Mist Slash"
+   ]
+  },
+  {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 14,
+   "set": "Genetic Apex",
+   "illustrator": "5ban Graphics",
+   "hp": 120,
+   "attacks": [
+    "Mist Slash"
+   ]
+  }
+ ]
 }

@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921678/658_Mega_Greninja_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "swshp-SWSH157",
+   "lang": "en",
+   "name": "Greninja V-UNION",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "svp-054",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swshp-SWSH155",
+   "lang": "en",
+   "name": "Greninja V-UNION",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "30th-021",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

@@ -6,10 +6,53 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921674/658_Greninja_Tera_3.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "sv06-198",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 55,
+   "set": "Twilight Masquerade",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "Shinobi Blade",
+    "Mirage Barrage"
+   ]
+  },
+  {
+   "id": "SV5a-083",
+   "lang": "ja",
+   "name": "ゲッコウガex",
+   "pocket": false,
+   "inliers": 54,
+   "set": "クリムゾンヘイズ",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "しのびのやいば",
+    "ぶんしんれんだ"
+   ]
+  },
+  {
+   "id": "P-A-019",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 11
+  },
+  {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 11
+  }
+ ]
 }

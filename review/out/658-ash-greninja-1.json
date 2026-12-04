@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921645/658_Ash_Greninja_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "xy1-41",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 3
+  },
+  {
+   "id": "sv06-214",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "sma-SV56",
+   "lang": "en",
+   "name": "Greninja-GX",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

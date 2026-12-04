@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921649/658_Greninja_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "S9a-026",
+   "lang": "ja",
+   "name": "かがやくゲッコウガ",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "S12a-033",
+   "lang": "ja",
+   "name": "かがやくゲッコウガ",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "det1-9",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "xy0-14",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
 }

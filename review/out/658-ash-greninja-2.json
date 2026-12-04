@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "xy1-41",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH144",
+   "lang": "en",
+   "name": "Greninja ☆",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH156",
+   "lang": "en",
+   "name": "Greninja V-UNION",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SVK-004",
+   "lang": "ja",
+   "name": "かがやくゲッコウガ",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

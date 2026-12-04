@@ -6,10 +6,39 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921658/658_Greninja_5.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swshp-SWSH144",
+   "lang": "en",
+   "name": "Greninja ☆",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "S9a-026",
+   "lang": "ja",
+   "name": "かがやくゲッコウガ",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "B1-073",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
 }

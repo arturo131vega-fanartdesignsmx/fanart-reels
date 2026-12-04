@@ -1,801 +1,448 @@
 {
- "257-blaziken-2": {
-  "name": "257_Blaziken_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "ex14-90",
-   "lang": "en",
-   "name": "Blaziken ex",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-blaziken-3": {
-  "name": "257_Blaziken_3",
+ "658-greninja-7": {
+  "name": "658_Greninja_7",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "SV10-020",
-   "lang": "ja",
-   "name": "バシャーモ",
-   "pocket": false,
-   "inliers": 122,
-   "set": "ロケット団の栄光",
-   "illustrator": "Kazumasa Yasukuni",
-   "hp": 170,
-   "attacks": [
-    "ヒートブラスト",
-    "ごうかれんきゃく"
-   ]
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-blaziken-vmax": {
-  "name": "257_Blaziken_VMAX",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh6-201",
+   "id": "B1-275",
    "lang": "en",
-   "name": "Blaziken VMAX",
-   "pocket": false,
-   "inliers": 124,
-   "set": "Chilling Reign",
-   "illustrator": "Shigenori Negishi",
-   "hp": 320,
-   "attacks": [
-    "Clutch",
-    "Max Blaze"
-   ]
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-blaziken-1": {
-  "name": "257_Blaziken_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv10-192",
-   "lang": "en",
-   "name": "Blaziken",
-   "pocket": false,
-   "inliers": 46,
-   "set": "Destined Rivals",
-   "illustrator": "kodama",
-   "hp": 170,
-   "attacks": [
-    "Heat Blast",
-    "Inferno Kick Flurry"
-   ]
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-1": {
-  "name": "257_Mega_Blaziken_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "bw5-17",
-   "lang": "en",
-   "name": "Blaziken",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-2": {
-  "name": "257_Mega_Blaziken_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "ex1-3",
-   "lang": "en",
-   "name": "Blaziken",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-shiny": {
-  "name": "257_Mega_Blaziken_Shiny",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "B1-284",
-   "lang": "en",
-   "name": "Mega Blaziken ex",
+   "name": "Greninja ex",
    "pocket": true,
-   "inliers": 7
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-5": {
-  "name": "257_Mega_Blaziken_5",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "ex9-1",
-   "lang": "en",
-   "name": "Blaziken",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-4": {
-  "name": "257_Mega_Blaziken_4",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "B1-284",
-   "lang": "en",
-   "name": "Mega Blaziken ex",
-   "pocket": true,
-   "inliers": 55,
+   "inliers": 179,
    "set": "Mega Rising",
-   "illustrator": "AKIRA EGAWA",
-   "hp": 210,
-   "attacks": [
-    "Mega Burning"
-   ]
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "257-mega-blaziken-3": {
-  "name": "257_Mega_Blaziken_3",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "B1-254",
-   "lang": "en",
-   "name": "Mega Blaziken ex",
-   "pocket": true,
-   "inliers": 18,
-   "set": "Mega Rising",
-   "illustrator": "PLANETA Igarashi",
-   "hp": 210,
-   "attacks": [
-    "Mega Burning"
-   ]
-  },
-  "official_cards_checked": 34,
-  "lookup": {
-   "en": 36,
-   "ja": 12
-  }
- },
- "722-rowlet-1": {
-  "name": "722_Rowlet_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3a-070",
-   "lang": "en",
-   "name": "Rowlet",
-   "pocket": true,
-   "inliers": 253,
-   "set": "Extradimensional Crisis",
-   "illustrator": "OKACHEKE",
-   "hp": 60,
-   "attacks": [
-    "Fury Attack"
-   ]
-  },
-  "official_cards_checked": 26,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-2": {
-  "name": "722_Rowlet_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me03-090",
-   "lang": "en",
-   "name": "Rowlet",
-   "pocket": false,
-   "inliers": 60,
-   "set": "Perfect Order",
-   "illustrator": "ryoma uratsuka",
-   "hp": 80,
-   "attacks": [
-    "Find a Friend",
-    "Tackle"
-   ]
-  },
-  "official_cards_checked": 26,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-3": {
-  "name": "722_Rowlet_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swshp-SWSH220",
-   "lang": "en",
-   "name": "Rowlet",
-   "pocket": false,
-   "inliers": 137,
-   "set": "SWSH Black Star Promos",
-   "illustrator": null,
-   "hp": 60,
-   "attacks": [
-    "Jump On"
-   ]
-  },
-  "official_cards_checked": 26,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-4": {
-  "name": "722_Rowlet_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh4.5-6",
-   "lang": "en",
-   "name": "Rowlet",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 26,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "722-rowlet-5": {
-  "name": "722_Rowlet_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv06.5-003",
-   "lang": "en",
-   "name": "Rowlet",
-   "pocket": false,
-   "inliers": 295,
-   "set": "Shrouded Fable",
-   "illustrator": "Yoshimi Miyoshi",
-   "hp": 70,
-   "attacks": [
-    "Add On",
-    "Leafage"
-   ]
-  },
-  "official_cards_checked": 26,
-  "lookup": {
-   "en": 29,
-   "ja": 14
-  }
- },
- "724-decidueye-1": {
-  "name": "724_Decidueye_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3-198",
-   "lang": "en",
-   "name": "Decidueye ex",
-   "pocket": true,
-   "inliers": 94,
-   "set": "Celestial Guardians",
-   "illustrator": "Takumi Wada",
+   "illustrator": "Raita Kazama",
    "hp": 170,
    "attacks": [
-    "Pierce the Pain",
-    "Razor Leaf"
+    "Aqua Edge"
    ]
   },
-  "official_cards_checked": 31,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 48,
+   "ja": 26
   }
  },
- "724-decidueye-2": {
-  "name": "724_Decidueye_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3-180",
-   "lang": "en",
-   "name": "Decidueye ex",
-   "pocket": true,
-   "inliers": 130,
-   "set": "Celestial Guardians",
-   "illustrator": "PLANETA CG Works",
-   "hp": 170,
-   "attacks": [
-    "Pierce the Pain",
-    "Razor Leaf"
-   ]
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-3": {
-  "name": "724_Decidueye_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "smp-SM37",
-   "lang": "en",
-   "name": "Decidueye GX",
-   "pocket": false,
-   "inliers": 34,
-   "set": "SM Black Star Promos",
-   "illustrator": "5ban Graphics",
-   "hp": 240,
-   "attacks": [
-    "Razor Leaf",
-    "Hollow Hunt GX"
-   ]
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-4": {
-  "name": "724_Decidueye_4",
+ "658-greninja-1": {
+  "name": "658_Greninja_1",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "S9a-086",
+   "id": "S9a-026",
    "lang": "ja",
-   "name": "ヒスイ ジュナイパーVSTAR",
+   "name": "かがやくゲッコウガ",
    "pocket": false,
    "inliers": 5
   },
-  "official_cards_checked": 31,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 48,
+   "ja": 26
   }
  },
- "724-decidueye-shiny-1": {
-  "name": "724_Decidueye_Shiny_1",
+ "658-greninja-2": {
+  "name": "658_Greninja_2",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "A3-198",
+   "id": "xyp-XY162",
    "lang": "en",
-   "name": "Decidueye ex",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 210,
+   "set": "XY Black Star Promos",
+   "illustrator": "Sanosuke Sakuma",
+   "hp": 130,
+   "attacks": [
+    "Aqua Shower",
+    "Dual Cut"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-shiny-1": {
+  "name": "658_Greninja_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "B1-275",
+   "lang": "en",
+   "name": "Greninja ex",
    "pocket": true,
-   "inliers": 49,
-   "set": "Celestial Guardians",
-   "illustrator": "Takumi Wada",
+   "inliers": 112,
+   "set": "Mega Rising",
+   "illustrator": "Raita Kazama",
    "hp": 170,
    "attacks": [
-    "Pierce the Pain",
-    "Razor Leaf"
+    "Aqua Edge"
    ]
   },
-  "official_cards_checked": 31,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 26,
-   "ja": 13
+   "en": 48,
+   "ja": 26
   }
  },
- "724-decidueye-hisui-1": {
-  "name": "724_Decidueye_Hisui_1",
+ "658-greninja-6": {
+  "name": "658_Greninja_6",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh10-195",
+   "id": "B1-256",
    "lang": "en",
-   "name": "Hisuian Decidueye VSTAR",
-   "pocket": false,
-   "inliers": 60,
-   "set": "Astral Radiance",
-   "illustrator": "5ban Graphics",
-   "hp": 270,
-   "attacks": [
-    "Somersault Feathers"
-   ]
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-2": {
-  "name": "724_Decidueye_Hisui_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "A3a-005",
-   "lang": "en",
-   "name": "Decidueye",
+   "name": "Greninja ex",
    "pocket": true,
-   "inliers": 0
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-3": {
-  "name": "724_Decidueye_Hisui_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh10-173",
-   "lang": "en",
-   "name": "Hisuian Decidueye V",
-   "pocket": false,
-   "inliers": 7
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-4": {
-  "name": "724_Decidueye_Hisui_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "A3a-005",
-   "lang": "en",
-   "name": "Decidueye",
-   "pocket": true,
-   "inliers": 0
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "724-decidueye-hisui-shiny-1": {
-  "name": "724_Decidueye_Hisui_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh10-173",
-   "lang": "en",
-   "name": "Hisuian Decidueye V",
-   "pocket": false,
-   "inliers": 9
-  },
-  "official_cards_checked": 31,
-  "lookup": {
-   "en": 26,
-   "ja": 13
-  }
- },
- "817-drizzile-1": {
-  "name": "817_Drizzile_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me01-040",
-   "lang": "en",
-   "name": "Drizzile",
-   "pocket": false,
-   "inliers": 138,
-   "set": "Mega Evolution",
-   "illustrator": "Souichirou Gunjima",
-   "hp": 100,
+   "inliers": 86,
+   "set": "Mega Rising",
+   "illustrator": "PLANETA Saito",
+   "hp": 170,
    "attacks": [
-    "Double Stab"
+    "Aqua Edge"
    ]
   },
-  "official_cards_checked": 4,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 5,
-   "ja": 2
+   "en": 48,
+   "ja": 26
   }
  },
- "817-drizzile-2": {
-  "name": "817_Drizzile_2",
+ "658-greninja-5": {
+  "name": "658_Greninja_5",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-3": {
+  "name": "658_Greninja_3",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh1-56",
+   "id": "30th-148",
    "lang": "en",
-   "name": "Drizzile",
+   "name": "Greninja ex",
    "pocket": false,
-   "inliers": 132,
-   "set": "Sword & Shield",
-   "illustrator": "Naoki Saito",
-   "hp": 90,
+   "inliers": 154,
+   "set": "30th Celebration",
+   "illustrator": "GIDORA",
+   "hp": 300,
    "attacks": [
-    "Water Drip"
+    "Stealthy Slash",
+    "Aqua Edge"
    ]
   },
-  "official_cards_checked": 4,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 5,
-   "ja": 2
+   "en": 48,
+   "ja": 26
   }
  },
- "817-drizzile-3": {
-  "name": "817_Drizzile_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh1-57",
-   "lang": "en",
-   "name": "Drizzile",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 4,
-  "lookup": {
-   "en": 5,
-   "ja": 2
-  }
- },
- "818-inteleon-1": {
-  "name": "818_Inteleon_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh6-43",
-   "lang": "en",
-   "name": "Inteleon",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-2": {
-  "name": "818_Inteleon_2",
+ "658-greninja-4": {
+  "name": "658_Greninja_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "me01-142",
+   "id": "svp-132",
    "lang": "en",
-   "name": "Inteleon",
+   "name": "Greninja ex",
    "pocket": false,
-   "inliers": 62,
-   "set": "Mega Evolution",
-   "illustrator": "Ligton",
-   "hp": 150,
-   "attacks": [
-    "Bring Down",
-    "Water Shot"
-   ]
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-3": {
-  "name": "818_Inteleon_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swshp-SWSH113",
-   "lang": "en",
-   "name": "Inteleon",
-   "pocket": false,
-   "inliers": 138,
-   "set": "SWSH Black Star Promos",
-   "illustrator": "AKIRA EGAWA",
-   "hp": 150,
-   "attacks": [
-    "Waterfall"
-   ]
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-4": {
-  "name": "818_Inteleon_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh1-58",
-   "lang": "en",
-   "name": "Inteleon",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-5": {
-  "name": "818_Inteleon_5",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh1-59",
-   "lang": "en",
-   "name": "Inteleon",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-shiny-1": {
-  "name": "818_Inteleon_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swshp-SWSH016",
-   "lang": "en",
-   "name": "Inteleon V",
-   "pocket": false,
-   "inliers": 7
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "818-inteleon-vmax": {
-  "name": "818_Inteleon_VMAX",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh8-266",
-   "lang": "en",
-   "name": "Inteleon VMAX",
-   "pocket": false,
-   "inliers": 7
-  },
-  "official_cards_checked": 16,
-  "lookup": {
-   "en": 18,
-   "ja": 3
-  }
- },
- "906-sprigatito-1": {
-  "name": "906_Sprigatito_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "me06-105",
-   "lang": "en",
-   "name": "Sprigatito",
-   "pocket": false,
-   "inliers": 108,
-   "set": "Delta Reign",
-   "illustrator": "Jiro Sasumo",
-   "hp": 70,
-   "attacks": [
-    "Play Rough"
-   ]
-  },
-  "official_cards_checked": 19,
-  "lookup": {
-   "en": 18,
-   "ja": 12
-  }
- },
- "906-sprigatito-2": {
-  "name": "906_Sprigatito_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "svp-001",
-   "lang": "en",
-   "name": "Sprigatito",
-   "pocket": false,
-   "inliers": 83,
+   "inliers": 66,
    "set": "SVP Black Star Promos",
-   "illustrator": "Yuu Nishida",
-   "hp": 70,
+   "illustrator": "SIE NANAHARA",
+   "hp": 300,
    "attacks": [
-    "Mini Drain"
+    "Stealthy Shuriken",
+    "Torrential Slash"
    ]
   },
-  "official_cards_checked": 19,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 18,
-   "ja": 12
+   "en": 48,
+   "ja": 26
   }
  },
- "906-sprigatito-3": {
-  "name": "906_Sprigatito_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv02-196",
-   "lang": "en",
-   "name": "Sprigatito",
-   "pocket": false,
-   "inliers": 224,
-   "set": "Paldea Evolved",
-   "illustrator": "Kouki Saitou",
-   "hp": 60,
-   "attacks": [
-    "Gather Sunlight",
-    "Seed Bomb"
-   ]
-  },
-  "official_cards_checked": 19,
-  "lookup": {
-   "en": 18,
-   "ja": 12
-  }
- },
- "906-sprigatito-4": {
-  "name": "906_Sprigatito_4",
+ "658-greninja-8": {
+  "name": "658_Greninja_8",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "SV1a-004",
-   "lang": "ja",
-   "name": "ニャオハ",
+   "id": "xy9-40",
+   "lang": "en",
+   "name": "Greninja",
    "pocket": false,
    "inliers": 5
   },
-  "official_cards_checked": 19,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 18,
-   "ja": 12
+   "en": 48,
+   "ja": 26
   }
  },
- "906-sprigatito-5": {
-  "name": "906_Sprigatito_5",
+ "658-greninja-shiny-2": {
+  "name": "658_Greninja_Shiny_2",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "P-A-052",
+   "id": "svp-054",
    "lang": "en",
-   "name": "Sprigatito",
-   "pocket": true,
-   "inliers": 200,
-   "set": "Promos-A",
-   "illustrator": "MINAMINAMI Take",
-   "hp": 60,
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 68,
+   "set": "SVP Black Star Promos",
+   "illustrator": "takuyoa",
+   "hp": 300,
    "attacks": [
-    "Cry for Help"
+    "Stealthy Shuriken",
+    "Torrential Slash"
    ]
   },
-  "official_cards_checked": 19,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 18,
-   "ja": 12
+   "en": 48,
+   "ja": 26
   }
  },
- "906-sprigatito-6": {
-  "name": "906_Sprigatito_6",
+ "658-greninja-shiny-3": {
+  "name": "658_Greninja_Shiny_3",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sv01-013",
+   "id": "swsh8-73",
    "lang": "en",
-   "name": "Sprigatito",
+   "name": "Greninja V",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-2": {
+  "name": "658_Greninja_Tera_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv06-214",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 128,
+   "set": "Twilight Masquerade",
+   "illustrator": "akagi",
+   "hp": 310,
+   "attacks": [
+    "Shinobi Blade",
+    "Mirage Barrage"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-3": {
+  "name": "658_Greninja_Tera_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv06-198",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 55,
+   "set": "Twilight Masquerade",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "Shinobi Blade",
+    "Mirage Barrage"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-greninja-tera-1": {
+  "name": "658_Greninja_Tera_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 10
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-ash-greninja-2": {
+  "name": "658_Ash_Greninja_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "xy1-41",
+   "lang": "en",
+   "name": "Greninja",
    "pocket": false,
    "inliers": 4
   },
-  "official_cards_checked": 19,
+  "official_cards_checked": 49,
   "lookup": {
-   "en": 18,
-   "ja": 12
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-ash-greninja-1": {
+  "name": "658_Ash_Greninja_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "xy1-41",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-4": {
+  "name": "658_Mega_Greninja_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 101,
+   "set": "Chaos Rising",
+   "illustrator": "Susumu Maeya",
+   "hp": 350,
+   "attacks": [
+    "Ninja Spinner"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-5": {
+  "name": "658_Mega_Greninja_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me04-100",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 94,
+   "set": "Chaos Rising",
+   "illustrator": "takuyoa",
+   "hp": 350,
+   "attacks": [
+    "Ninja Spinner"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-gold": {
+  "name": "658_Mega_Greninja_Gold",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "30th-148",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-1": {
+  "name": "658_Mega_Greninja_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "P-A-019",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 7
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-3": {
+  "name": "658_Mega_Greninja_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swshp-SWSH157",
+   "lang": "en",
+   "name": "Greninja V-UNION",
+   "pocket": false,
+   "inliers": 7
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-2": {
+  "name": "658_Mega_Greninja_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "svp-132",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 8
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
+  }
+ },
+ "658-mega-greninja-shiny-1": {
+  "name": "658_Mega_Greninja_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 81,
+   "set": "Chaos Rising",
+   "illustrator": "Susumu Maeya",
+   "hp": 350,
+   "attacks": [
+    "Ninja Spinner"
+   ]
+  },
+  "official_cards_checked": 49,
+  "lookup": {
+   "en": 48,
+   "ja": 26
   }
  }
 }

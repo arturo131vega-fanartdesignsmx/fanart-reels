@@ -6,10 +6,45 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921661/658_Greninja_7.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "B1-275",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": true,
+   "inliers": 179,
+   "set": "Mega Rising",
+   "illustrator": "Raita Kazama",
+   "hp": 170,
+   "attacks": [
+    "Aqua Edge"
+   ]
+  },
+  {
+   "id": "xy9-40",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "30th-148",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swshp-SWSH155",
+   "lang": "en",
+   "name": "Greninja V-UNION",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
 }

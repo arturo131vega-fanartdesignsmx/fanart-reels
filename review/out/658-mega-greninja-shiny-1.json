@@ -6,10 +6,64 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921685/658_Mega_Greninja_Shiny_1.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 81,
+   "set": "Chaos Rising",
+   "illustrator": "Susumu Maeya",
+   "hp": 350,
+   "attacks": [
+    "Ninja Spinner"
+   ]
+  },
+  {
+   "id": "det1-9",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 25,
+   "set": "Detective Pikachu",
+   "illustrator": "MPC Film",
+   "hp": 140,
+   "attacks": [
+    "Furious Shurikens"
+   ]
+  },
+  {
+   "id": "A1-089",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": true,
+   "inliers": 24,
+   "set": "Genetic Apex",
+   "illustrator": "5ban Graphics",
+   "hp": 120,
+   "attacks": [
+    "Mist Slash"
+   ]
+  },
+  {
+   "id": "sm6-133",
+   "lang": "en",
+   "name": "Greninja GX",
+   "pocket": false,
+   "inliers": 24,
+   "set": "Forbidden Light",
+   "illustrator": "5ban Graphics",
+   "hp": 230,
+   "attacks": [
+    "Haze Slash",
+    "Shadowy Hunter GX"
+   ]
+  }
+ ]
 }

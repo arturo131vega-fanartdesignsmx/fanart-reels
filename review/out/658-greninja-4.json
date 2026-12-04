@@ -6,10 +6,46 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921656/658_Greninja_4.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "svp-132",
+   "lang": "en",
+   "name": "Greninja ex",
+   "pocket": false,
+   "inliers": 66,
+   "set": "SVP Black Star Promos",
+   "illustrator": "SIE NANAHARA",
+   "hp": 300,
+   "attacks": [
+    "Stealthy Shuriken",
+    "Torrential Slash"
+   ]
+  },
+  {
+   "id": "sm10-117",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xy0-14",
+   "lang": "en",
+   "name": "Greninja",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "me04-116",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
 }

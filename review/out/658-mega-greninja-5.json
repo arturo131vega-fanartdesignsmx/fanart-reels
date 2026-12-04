@@ -6,10 +6,66 @@
   "dex": 658,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921681/658_Mega_Greninja_5.jpg"
  },
- "official_cards_checked": 0,
+ "official_cards_checked": 49,
  "lookup": {
   "en": 48,
   "ja": 26
  },
- "top": []
+ "top": [
+  {
+   "id": "me04-100",
+   "lang": "en",
+   "name": "Mega Greninja ex",
+   "pocket": false,
+   "inliers": 94,
+   "set": "Chaos Rising",
+   "illustrator": "takuyoa",
+   "hp": 350,
+   "attacks": [
+    "Ninja Spinner"
+   ]
+  },
+  {
+   "id": "sm6-120",
+   "lang": "en",
+   "name": "Greninja GX",
+   "pocket": false,
+   "inliers": 27,
+   "set": "Forbidden Light",
+   "illustrator": "5ban Graphics",
+   "hp": 230,
+   "attacks": [
+    "Haze Slash",
+    "Shadowy Hunter GX"
+   ]
+  },
+  {
+   "id": "sm6-24",
+   "lang": "en",
+   "name": "Greninja GX",
+   "pocket": false,
+   "inliers": 25,
+   "set": "Forbidden Light",
+   "illustrator": "5ban Graphics",
+   "hp": 230,
+   "attacks": [
+    "Haze Slash",
+    "Shadowy Hunter GX"
+   ]
+  },
+  {
+   "id": "sm6-133",
+   "lang": "en",
+   "name": "Greninja GX",
+   "pocket": false,
+   "inliers": 25,
+   "set": "Forbidden Light",
+   "illustrator": "5ban Graphics",
+   "hp": 230,
+   "attacks": [
+    "Haze Slash",
+    "Shadowy Hunter GX"
+   ]
+  }
+ ]
 }
