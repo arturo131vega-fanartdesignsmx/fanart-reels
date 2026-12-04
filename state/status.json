@@ -4537,5 +4537,93 @@
    "permalink": "https://www.facebook.com/reel/2062470394434815/"
   },
   "done": "2026-12-04T02:31:47.564538+00:00"
+ },
+ "2026-12-04-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r1.jpg",
+  "render": {
+   "duration": 17.033333333333335,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 126,
+    "root": 56,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.22,
+    "text": "Mega Charizard Y EX cranked the sun way up..."
+   },
+   {
+    "t0": 3.22,
+    "t1": 4.38,
+    "text": "rise and shine!"
+   },
+   {
+    "t0": 4.68,
+    "t1": 5.72,
+    "text": "Made by hand,"
+   },
+   {
+    "t0": 5.72,
+    "t1": 7.1,
+    "text": "blazing rainbow holo,"
+   },
+   {
+    "t0": 7.1,
+    "t1": 8.528,
+    "text": "true trading card size."
+   },
+   {
+    "t0": 8.788,
+    "t1": 10.198,
+    "text": "Fire up two or more"
+   },
+   {
+    "t0": 10.198,
+    "t1": 12.528,
+    "text": "and 25% goes up in smoke"
+   },
+   {
+    "t0": 12.528,
+    "t1": 13.953,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.253,
+    "t1": 16.011,
+    "text": "Fly straight to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-04T11:28:33.878723+00:00",
+  "render_seconds": 99
+ },
+ "2026-12-04-c1": {
+  "attempts": 0
+ },
+ "2026-12-04-r2": {
+  "attempts": 0
+ },
+ "2026-12-04-c2": {
+  "attempts": 0
+ },
+ "2026-12-04-r3": {
+  "attempts": 0
  }
 }
