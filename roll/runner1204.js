@@ -122,7 +122,7 @@
         if (j < target) { await moveTo0(h, ids[j + 1], j); continue; }
         await moveTo0(h, ids[target], j);
       }
-      throw e;
+      throw new Error(String(e.message) + ' [outer ' + id + '->' + target + ']');
     }
   }
   async function moveTo0(h, id, target) {
@@ -131,7 +131,7 @@
       const ids = h.ids(); const j = ids.indexOf(String(id));
       if (j < 0) throw new Error('move: missing ' + id);
       if (j === target) return;
-      if (++tries > (Math.abs(j - target) + 4) * 4) throw new Error('move stuck ' + id + ' at ' + j + ' want ' + target);
+      if (++tries > (Math.abs(j - target) + 4) * 4) throw new Error('move stuck ' + id + ' at ' + j + ' want ' + target + ' ids=' + ids.join(',') + ' live=' + liveTxt(h));
       still = (j === lastJ) ? still + 1 : 0; lastJ = j;
       let dir = j > target ? 'ArrowLeft' : 'ArrowRight';
       if (still >= 2) { dir = j > target ? 'ArrowUp' : 'ArrowDown'; still = 0; }
