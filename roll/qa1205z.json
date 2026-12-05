@@ -1,0 +1,75 @@
+[
+ {
+  "id": 4579405860,
+  "d": 0,
+  "t": "Zekrom & Zekrom EX Pokemon Proxy Card incl. N's Zekrom and Shiny – Handmade Fan Art",
+  "keep": [
+   9036441983,
+   9036442233,
+   9036442505,
+   8988635990,
+   8988636166,
+   8988636430
+  ],
+  "del": [
+   8953405039,
+   8953404913
+  ],
+  "how": 8905627654,
+  "sfx": {
+   "9036441983": "all 5 designs",
+   "9036442233": "Design 1",
+   "9036442505": "Design 2",
+   "8988635990": "Design 3",
+   "8988636166": "Design 4 Shiny",
+   "8988636430": "Design 5"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589800
+ },
+ {
+  "id": 4633275578,
+  "d": 0,
+  "t": "Zekrom GX & Zekrom Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9036443751,
+   8988637342,
+   9036444191,
+   9036444393,
+   9036444633
+  ],
+  "del": [],
+  "how": 8988638326,
+  "sfx": {
+   "9036443751": "all 4 designs",
+   "8988637342": "Design 1",
+   "9036444191": "Design 2",
+   "9036444393": "Design 3",
+   "9036444633": "Design 4"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589800
+ },
+ {
+  "id": 4633270163,
+  "d": 0,
+  "t": "Pikachu & Zekrom GX Tag Team Pokemon Proxy Card – Handmade Fan Art Card",
+  "keep": [
+   8988638686,
+   9036445607,
+   9036445817
+  ],
+  "del": [],
+  "how": 9036445989,
+  "sfx": {
+   "8988638686": "both designs",
+   "9036445607": "Design 1",
+   "9036445817": "Design 2"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589800
+ }
+]
