@@ -5051,7 +5051,24 @@
   "done": "2026-12-05T20:01:10.482647+00:00"
  },
  "2026-12-05-c2": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-c2_slide1.jpg",
+    "alt": "Infernape EX Pokémon card with Infernape throwing a flaming punch under a starry sky, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-c2_slide3.jpg",
+    "alt": "Infernape kicking through a whirlwind of clouds, Infernape crouching on a sunny jungle branch and Infernape EX leaping in front of a red sun: Pokémon cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Infernape EX from Fanart Designs MX"
+   }
+  ]
  },
  "2026-12-05-r3": {
   "attempts": 0
