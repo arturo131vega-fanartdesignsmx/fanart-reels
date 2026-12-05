@@ -4954,10 +4954,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Heatran EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17994233934097207",
+   "permalink": "https://www.instagram.com/p/Dgk4EXmHKud/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126231397449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126231397449530"
+  },
+  "done": "2026-12-05T18:02:17.928307+00:00"
  },
  "2026-12-05-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-r2.jpg",
+  "render": {
+   "duration": 17.133333333333333,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 108,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.82,
+    "text": "Pikachu EX just overloaded the storm..."
+   },
+   {
+    "t0": 2.82,
+    "t1": 4.345,
+    "text": "and the lights are still flickering."
+   },
+   {
+    "t0": 4.645,
+    "t1": 5.815,
+    "text": "Every card handmade,"
+   },
+   {
+    "t0": 5.815,
+    "t1": 7.135,
+    "text": "thunder-gold holo,"
+   },
+   {
+    "t0": 7.135,
+    "t1": 9.06,
+    "text": "the exact size of a real card."
+   },
+   {
+    "t0": 9.32,
+    "t1": 10.63,
+    "text": "Charge up two or more"
+   },
+   {
+    "t0": 10.63,
+    "t1": 12.48,
+    "text": "and 25% zaps away"
+   },
+   {
+    "t0": 12.48,
+    "t1": 13.859,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.159,
+    "t1": 16.11,
+    "text": "Bolt over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-05T18:04:18.463826+00:00",
+  "render_seconds": 121
  },
  "2026-12-05-c2": {
   "attempts": 0
