@@ -480,7 +480,9 @@
   "pokemon": "Pikachu",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/25_Pikachu_8.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -1030,9 +1032,10 @@
    "printed_max": 5,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: card prints a set symbol + regulation mark + set number 13/95 (rule 1); artwork itself not official",
+  "pocket": false,
+  "reviewed": "2026-12-04"
  },
  "pikachu-vmax_2": {
   "pokemon": "Pikachu",
@@ -1058,9 +1061,10 @@
    "printed_max": 7,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: card prints a set symbol + regulation mark + set number 13/95 (rule 1); artwork itself not official",
+  "pocket": false,
+  "reviewed": "2026-12-04"
  },
  "pikachu-ho-oh": {
   "pokemon": "Pikachu",
@@ -1212,9 +1216,10 @@
    "printed_max": 6,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: official illustrator \"PLANETA CG Works\", set number P2R EN 107/128 and (c)2026 Pokemon line; likely official 2026 artwork missing from TCGdex",
+  "pocket": false,
+  "reviewed": "2026-12-04"
  },
  "pikachu-futuro_2": {
   "pokemon": "Pikachu",
@@ -1226,9 +1231,10 @@
    "printed_max": 7,
    "pocket_max": 6
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: official illustrator \"YOSHIROTTEN\", promo number MEP EN 109 and (c)2026 Pokemon line; likely official 2026 artwork missing from TCGdex",
+  "pocket": false,
+  "reviewed": "2026-12-04"
  },
  "pikachu-altaria": {
   "pokemon": "Pikachu",
@@ -2772,7 +2778,9 @@
   "card_name": "Infernape",
   "listing_id": 4543734298,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -2788,7 +2796,9 @@
   "card_name": "Infernape EX",
   "listing_id": 4543734298,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -2820,7 +2830,9 @@
   "card_name": "Infernape",
   "listing_id": 4543734298,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -2836,7 +2848,9 @@
   "card_name": "Infernape EX",
   "listing_id": 4543734298,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4068,7 +4082,9 @@
   "listing_id": 4547142697,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 155,
@@ -4085,7 +4101,9 @@
   "listing_id": 4547142697,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -4102,7 +4120,9 @@
   "listing_id": 4547142697,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 3,
@@ -4135,7 +4155,9 @@
   "card_name": "Mega Heatran EX",
   "listing_id": 4543721899,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/485_Mega_Heatran_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -5532,10 +5554,11 @@
    "printed_max": 4,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: card prints a set symbol + set number 13/95 and (c)2017 Pokemon line (rule 1); artwork itself not official",
   "pocket": false,
-  "added": "2026-11-20"
+  "added": "2026-11-20",
+  "reviewed": "2026-12-04"
  },
  "487-giratina-4": {
   "pokemon": "Giratina",
@@ -7154,10 +7177,11 @@
    "printed_max": 40,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Matches are VSTAR frame noise only (33-40 inliers on unrelated arts); artwork not on a physical card",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04 (after being posted 2026-11-25): card prints a set symbol + regulation mark + set number 13/95 (rule 1)",
   "pocket": false,
-  "added": "2026-11-22"
+  "added": "2026-11-22",
+  "reviewed": "2026-12-04"
  },
  "493-arceus-dialga-palkia-tag-team": {
   "pokemon": "Arceus",
@@ -7190,10 +7214,11 @@
    "printed_max": 37,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Only VSTAR frame noise (27-37 inliers spread over unrelated cards); extended art allowed",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04 (after being posted 2026-11-25): card prints a set symbol + regulation mark + set number 13/95 (rule 1)",
   "pocket": false,
-  "added": "2026-11-22"
+  "added": "2026-11-22",
+  "reviewed": "2026-12-04"
  },
  "493-arceus-10": {
   "pokemon": "Arceus",
@@ -7209,10 +7234,11 @@
    "printed_max": 38,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Only VSTAR frame noise (32-38 inliers spread over unrelated cards); extended art allowed",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04 (after being posted 2026-11-25): card prints a set symbol + regulation mark + set number 13/95 (rule 1)",
   "pocket": false,
-  "added": "2026-11-22"
+  "added": "2026-11-22",
+  "reviewed": "2026-12-04"
  },
  "488-cresselia-1": {
   "pokemon": "Cresselia",
@@ -7638,10 +7664,11 @@
    "printed_max": 103,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Wider, recolored crop of the full art Shaymin EX xy6-77a (more of the scene shown than on the physical card); extended art allowed",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: card prints a set symbol + regulation mark + set number 13/95 (rule 1); artwork itself not official",
   "pocket": false,
-  "added": "2026-11-22"
+  "added": "2026-11-22",
+  "reviewed": "2026-12-04"
  },
  "492-shaymin-sky-shiny-1": {
   "pokemon": "Shaymin",
@@ -9699,10 +9726,11 @@
    "printed_max": 41,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official (top matches are VSTAR frame/text noise, checked by eye)",
+  "verdict": "rejected",
+  "reason": "Rejected by eye 2026-12-04: card prints a set symbol + regulation mark + set number 13/95 (rule 1); artwork itself not official",
   "pocket": false,
-  "added": "2026-11-25"
+  "added": "2026-11-25",
+  "reviewed": "2026-12-04"
  },
  "497-serperior-shiny-1": {
   "pokemon": "Serperior",
@@ -9722,10 +9750,12 @@
  },
  "497-serperior-3": {
   "pokemon": "Serperior",
-  "card_name": "Serperior",
+  "card_name": "Serperior EX",
   "listing_id": 4625725686,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641738/497_Serperior_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -13308,7 +13338,9 @@
   "card_name": "Rowlet",
   "listing_id": 4628034063,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-05"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (max 5 inliers); attack Skill Dive = TCG Pocket Rowlet text",

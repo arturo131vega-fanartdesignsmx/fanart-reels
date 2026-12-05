@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-05-r1",
+   "type": "reel",
+   "publish_at": "2026-12-05T08:00:00-06:00",
+   "pokemon": "Rowlet",
+   "listing_id": 4628034063,
+   "design_key": "722_rowlet_4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795929627/722_Rowlet_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Rowlet just swiveled its head around...",
+      "to make sure you saw this card."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-assembled,",
+      "forest-green holo,",
+      "genuine card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Nest two or more in your cart",
+      [
+       "and twenty-five percent flies off",
+       "and 25% flies off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Glide over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 220337,
+   "music_seed": 807855,
+   "highlight": [
+    "Rowlet",
+    "Hand-assembled",
+    "holo"
+   ],
+   "caption_ig": "Silent wings, big round eyes: a Rowlet Pokémon card 🦉🍃\nRowlet, the Grass/Flying starter of Alola, can turn its head 180 degrees.\nHandmade holo proxy card at real card size, wings open in a sunlit forest.\n\nRowlet, Litten or Popplio: who was your Alola starter? 👇\n\n🍃 Buy 2+ cards, save 25% with code 25OFF\n🛒 Perch on the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rowlet #decidueye #pokemonbinder #customcards #fanartdesignsmx",
+   "caption_fb": "Silent wings, big round eyes: a Rowlet Pokémon card 🦉🍃\nRowlet, the Grass/Flying starter of Alola, can turn its head 180 degrees.\nHandmade holo proxy card at real card size, wings open in a sunlit forest.\n\nRowlet, Litten or Popplio: who was your Alola starter? 👇\n\n🍃 Buy 2+ cards, save 25% with code 25OFF\n🛒 This Rowlet is ready to fly home with you: https://fanartsdesignsmx.etsy.com/listing/4628034063\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rowlet #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-05-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-05T12:00:00-06:00",
+   "pokemon": "Heatran",
+   "listing_id": null,
+   "design_keys": [
+    "485-heatran-5",
+    "485-mega-heatran-1",
+    "485-heatran-4",
+    "485-heatran-2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_5.jpg",
+     "alt": "Heatran EX Pokémon fan art card with Heatran roaring in front of an erupting volcano, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/485_Mega_Heatran_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/485_Heatran_2.jpg"
+     ],
+     "alt": "Mega Heatran EX with a giant molten core, Heatran standing among glowing lava rocks and Heatran EX bursting out of a wall of flames: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Heatran EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Straight out of the volcano: a Heatran EX Pokémon card 🌋\n\nHandmade holo full art proxy, real card size.\nSlide 3 hides a Mega Heatran EX and two more 🔥\n\nWhich Heatran would you dig out of the lava? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#heatran #megaheatran #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Straight out of the volcano: a Heatran EX Pokémon card 🌋\n\nHandmade holo full art proxy, real card size.\nSlide 3 hides a Mega Heatran EX and two more 🔥\n\nWhich Heatran would you dig out of the lava? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=heatran\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#heatran #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-05-r2",
+   "type": "reel",
+   "publish_at": "2026-12-05T14:00:00-06:00",
+   "pokemon": "Pikachu",
+   "listing_id": null,
+   "design_key": "pikachu-8",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/25_Pikachu_8.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Pikachu EX just overloaded the storm...",
+      "and the lights are still flickering."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Every card handmade,",
+      "thunder-gold holo,",
+      "the exact size of a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Charge up two or more",
+      [
+       "and twenty-five percent zaps away",
+       "and 25% zaps away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Bolt over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 422624,
+   "music_seed": 424291,
+   "highlight": [
+    "Pikachu",
+    "handmade",
+    "holo"
+   ],
+   "caption_ig": "Pikachu EX unleashed a full thunderstorm on this Pokémon card ⚡🌩️\nPikachu, the Electric-type Mouse Pokémon, stores electricity in its red cheeks.\nHandmade holo full art proxy card, real card size, crackling with red and blue lightning.\n\nHow many Pikachu cards are in your binder right now? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Bolt over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#pikachu #pikachuex #pokemoncards #holocards #fanartdesignsmx",
+   "caption_fb": "Pikachu EX unleashed a full thunderstorm on this Pokémon card ⚡🌩️\nPikachu, the Electric-type Mouse Pokémon, stores electricity in its red cheeks.\nHandmade holo full art proxy card, real card size, crackling with red and blue lightning.\n\nHow many Pikachu cards are in your binder right now? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Every Pikachu design, one click away: https://fanartsdesignsmx.etsy.com/?search_query=pikachu\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#pikachu #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-05-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-05T18:00:00-06:00",
+   "pokemon": "Infernape",
+   "listing_id": null,
+   "design_keys": [
+    "392-infernape-5",
+    "392-infernape-4",
+    "392-infernape-1",
+    "392-infernape-2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_5.jpg",
+     "alt": "Infernape EX Pokémon card with Infernape throwing a flaming punch under a starry sky, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/392_Infernape_2.jpg"
+     ],
+     "alt": "Infernape kicking through a whirlwind of clouds, Infernape crouching on a sunny jungle branch and Infernape EX leaping in front of a red sun: Pokémon cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Infernape EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Fists on fire: an Infernape EX Pokémon card from TCG Pocket 🔥\n\nPocket-only art, now a handmade holo proxy, real card size.\nSwipe to slide 3 for three more Infernape 👊\n\nWas Chimchar your Sinnoh starter too? 👇\n\n👊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#infernape #chimchar #tcgpocket #pokemoncards #fanartdesignsmx",
+   "caption_fb": "Fists on fire: an Infernape EX Pokémon card from TCG Pocket 🔥\n\nPocket-only art, now a handmade holo proxy, real card size.\nSwipe to slide 3 for three more Infernape 👊\n\nWas Chimchar your Sinnoh starter too? 👇\n\n👊 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=infernape\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#infernape #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-05-r3",
+   "type": "reel",
+   "publish_at": "2026-12-05T20:30:00-06:00",
+   "pokemon": "Serperior",
+   "listing_id": 4625725686,
+   "design_key": "497-serperior-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641738/497_Serperior_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Serperior EX doesn't even need to attack...",
+      "one royal glare is enough."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade with care,",
+      "emerald holo shine,",
+      "actual card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Crown two or more cards",
+      [
+       "and twenty-five percent bows out",
+       "and 25% bows out"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Claim the throne: link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 811735,
+   "music_seed": 606529,
+   "highlight": [
+    "Serperior",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "One noble glare is all it takes: a Serperior EX Pokémon card 👑🌿\nSnivy all grown up: Serperior is the Grass-type Regal Pokémon of Unova.\nHandmade holo full art proxy card at real card size, glowing in emerald sunlight.\n\nIs Serperior the classiest Grass starter ever? 👇\n\n🌿 Buy 2+ cards, save 25% with code 25OFF\n🛒 Your royal invitation: the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#serperior #snivy #pokemoncollector #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "One noble glare is all it takes: a Serperior EX Pokémon card 👑🌿\nSnivy all grown up: Serperior is the Grass-type Regal Pokémon of Unova.\nHandmade holo full art proxy card at real card size, glowing in emerald sunlight.\n\nIs Serperior the classiest Grass starter ever? 👇\n\n🌿 Buy 2+ cards, save 25% with code 25OFF\n🛒 Serperior EX awaits its new court: https://fanartsdesignsmx.etsy.com/listing/4625725686\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#serperior #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
