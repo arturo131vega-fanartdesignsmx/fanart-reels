@@ -4755,9 +4755,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Greninja EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18123116203990948",
+   "permalink": "https://www.instagram.com/p/Dgi8XL2mWVo/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122125953489449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122125953489449530"
+  },
+  "done": "2026-12-05T00:01:23.364887+00:00"
  },
  "2026-12-04-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-04_2026-12-04-r3.jpg",
+  "render": {
+   "duration": 16.733333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 105,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.45,
+    "text": "Mega Gengar EX is grinning at you from the dark..."
+   },
+   {
+    "t0": 3.45,
+    "t1": 5.077,
+    "text": "so maybe leave a light on."
+   },
+   {
+    "t0": 5.377,
+    "t1": 6.187,
+    "text": "Handmade,"
+   },
+   {
+    "t0": 6.187,
+    "t1": 6.927,
+    "text": "shadow-purple holo,"
+   },
+   {
+    "t0": 6.927,
+    "t1": 8.437,
+    "text": "full real card size."
+   },
+   {
+    "t0": 8.697,
+    "t1": 10.077,
+    "text": "Summon two or more"
+   },
+   {
+    "t0": 10.077,
+    "t1": 12.367,
+    "text": "and 25% turns invisible"
+   },
+   {
+    "t0": 12.367,
+    "t1": 13.721,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.021,
+    "t1": 15.712,
+    "text": "Creep over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-05T00:03:09.462880+00:00",
+  "render_seconds": 106
  }
 }
