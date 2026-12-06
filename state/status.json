@@ -5163,5 +5163,93 @@
    "permalink": "https://www.facebook.com/reel/2555537301600734/"
   },
   "done": "2026-12-06T02:31:10.483086+00:00"
+ },
+ "2026-12-06-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-06_2026-12-06-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-06_2026-12-06-r1.jpg",
+  "render": {
+   "duration": 17.9,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 117,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.84,
+    "text": "Regirock EX just woke up after ten thousand years..."
+   },
+   {
+    "t0": 3.84,
+    "t1": 5.087,
+    "text": "and it's ready to rumble."
+   },
+   {
+    "t0": 5.387,
+    "t1": 6.587,
+    "text": "Hand-cut and handmade,"
+   },
+   {
+    "t0": 6.587,
+    "t1": 7.857,
+    "text": "golden holo glow,"
+   },
+   {
+    "t0": 7.857,
+    "t1": 9.764,
+    "text": "exactly real card size."
+   },
+   {
+    "t0": 10.024,
+    "t1": 11.554,
+    "text": "Carry home two or more"
+   },
+   {
+    "t0": 11.554,
+    "t1": 13.574,
+    "text": "and 25% crumbles away"
+   },
+   {
+    "t0": 13.574,
+    "t1": 14.987,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.287,
+    "t1": 16.894,
+    "text": "Dig it out at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-06T11:31:18.250907+00:00",
+  "render_seconds": 102
+ },
+ "2026-12-06-c1": {
+  "attempts": 0
+ },
+ "2026-12-06-r2": {
+  "attempts": 0
+ },
+ "2026-12-06-c2": {
+  "attempts": 0
+ },
+ "2026-12-06-r3": {
+  "attempts": 0
  }
 }
