@@ -5068,9 +5068,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Infernape EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17919278019555608",
+   "permalink": "https://www.instagram.com/p/DglhJX9CANm/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126254389449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126254389449530"
+  },
+  "done": "2026-12-06T00:01:12.237115+00:00"
  },
  "2026-12-05-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-05_2026-12-05-r3.jpg",
+  "render": {
+   "duration": 16.8,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 62,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.83,
+    "text": "Serperior EX doesn't even need to attack..."
+   },
+   {
+    "t0": 2.83,
+    "t1": 4.566,
+    "text": "one royal glare is enough."
+   },
+   {
+    "t0": 4.866,
+    "t1": 5.956,
+    "text": "Handmade with care,"
+   },
+   {
+    "t0": 5.956,
+    "t1": 7.256,
+    "text": "emerald holo shine,"
+   },
+   {
+    "t0": 7.256,
+    "t1": 8.496,
+    "text": "actual card size."
+   },
+   {
+    "t0": 8.756,
+    "t1": 10.356,
+    "text": "Crown two or more cards"
+   },
+   {
+    "t0": 10.356,
+    "t1": 12.106,
+    "text": "and 25% bows out"
+   },
+   {
+    "t0": 12.106,
+    "t1": 13.503,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.803,
+    "t1": 15.798,
+    "text": "Claim the throne: link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-06T00:03:10.856650+00:00",
+  "render_seconds": 119
  }
 }
