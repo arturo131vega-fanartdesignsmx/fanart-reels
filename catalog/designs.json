@@ -2950,7 +2950,9 @@
   "card_name": "Luxray EX",
   "listing_id": 4543731202,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/405_Luxray_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -2966,14 +2968,16 @@
   "card_name": "Luxray EX",
   "listing_id": 4543731202,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/405_Luxray_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official (card text not yet checked against TCG Pocket)",
+  "reason": "Artwork not official; text (Piercing Gaze, Volt Strike) = physical Luxray ex from Twilight Masquerade, not a TCG Pocket card (checked 2026-12-06)",
   "pocket": false,
   "added": "2026-11-20"
  },
@@ -2998,7 +3002,9 @@
   "card_name": "Luxray",
   "listing_id": 4543731694,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/405_Luxray_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -3046,7 +3052,9 @@
   "card_name": "Mega Luxray EX",
   "listing_id": 4543717159,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/405_Mega_Luxray_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -3142,7 +3150,9 @@
   "card_name": "Garchomp EX",
   "listing_id": 4543723160,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/445_Garchomp_6.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
@@ -3310,8 +3320,8 @@
    "printed_max": 5,
    "pocket_max": 5
   },
-  "verdict": "approved",
-  "reason": "Artwork not official (card text not yet checked against TCG Pocket)",
+  "verdict": "needs_check",
+  "reason": "Planner 2026-12-06: card text (Draconic Avenger, Sonic Edge) = official Mega Garchomp Z ex from the Japanese set M7 Aura Seeker; the review database shows no M-series Japanese sets, so the low inlier count does not prove the artwork is unofficial. Compare by eye with the M7 Mega Garchomp Z ex cards (regular + SR/SAR) before approving again.",
   "pocket": false,
   "added": "2026-11-20"
  },
@@ -3326,8 +3336,8 @@
    "printed_max": 7,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "Artwork not official (card text not yet checked against TCG Pocket)",
+  "verdict": "needs_check",
+  "reason": "Planner 2026-12-06: card text (Draconic Avenger, Sonic Edge) = official Mega Garchomp Z ex from the Japanese set M7 Aura Seeker; the review database shows no M-series Japanese sets, so the low inlier count does not prove the artwork is unofficial. Compare by eye with the M7 Mega Garchomp Z ex cards (regular + SR/SAR) before approving again.",
   "pocket": false,
   "added": "2026-11-20"
  },
@@ -5393,7 +5403,9 @@
   "listing_id": 4543731400,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/377_Regirock_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -9145,17 +9157,19 @@
  },
  "865-sirfetchd-3": {
   "pokemon": "Sirfetch'd",
-  "card_name": "Sirfetch'd",
+  "card_name": "Sirfetch'd EX",
   "listing_id": 4543702836,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641753/865_Sirfetch_d_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
+  "reason": "Artwork not official; Knight's Shield / Royal Leek Sword text is not a TCG Pocket card (checked 2026-12-06)",
   "pocket": false,
   "added": "2026-11-25"
  },
@@ -9164,7 +9178,9 @@
   "card_name": "Sirfetch'd",
   "listing_id": 4543702836,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641750/865_Sirfetch_d_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -9180,7 +9196,9 @@
   "card_name": "Sirfetch'd",
   "listing_id": 4543702836,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641751/865_Sirfetch_d_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -9193,17 +9211,19 @@
  },
  "865-sirfetchd-4": {
   "pokemon": "Sirfetch'd",
-  "card_name": "Sirfetch'd",
+  "card_name": "Sirfetch'd EX",
   "listing_id": 4543702836,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641755/865_Sirfetch_d_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
+  "reason": "Artwork not official; Knight's Shield / Royal Leek Sword text is not a TCG Pocket card (checked 2026-12-06)",
   "pocket": false,
   "added": "2026-11-25"
  },
@@ -9337,7 +9357,7 @@
  },
  "937-ceruledge-1": {
   "pokemon": "Ceruledge",
-  "card_name": "Ceruledge",
+  "card_name": "Ceruledge EX",
   "listing_id": 4605373478,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641780/937_Ceruledge_1.jpg",
   "used": [],
@@ -9385,17 +9405,19 @@
  },
  "937-ceruledge-5": {
   "pokemon": "Ceruledge",
-  "card_name": "Ceruledge",
+  "card_name": "Ceruledge EX",
   "listing_id": 4605373478,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641788/937_Ceruledge_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-06"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
+  "reason": "Artwork not official; text (Malicious Armor, Bitter Blade) is not the TCG Pocket Ceruledge ex (P-B 066 has Shimmering Slash) (checked 2026-12-06)",
   "pocket": false,
   "added": "2026-11-25"
  },
@@ -11471,8 +11493,8 @@
    "printed_max": 4,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "No official match (max 4 inliers)",
+  "verdict": "needs_check",
+  "reason": "Planner 2026-12-06: card text (Draconic Avenger, Sonic Edge) = official Mega Garchomp Z ex from the Japanese set M7 Aura Seeker; the review database shows no M-series Japanese sets, so the low inlier count does not prove the artwork is unofficial. Compare by eye with the M7 Mega Garchomp Z ex cards (regular + SR/SAR) before approving again.",
   "pocket": false,
   "added": "2026-11-27"
  },
