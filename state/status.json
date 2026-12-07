@@ -5476,5 +5476,93 @@
    "permalink": "https://www.facebook.com/reel/1516597640394471/"
   },
   "done": "2026-12-07T02:31:30.441555+00:00"
+ },
+ "2026-12-07-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r1.jpg",
+  "render": {
+   "duration": 16.366666666666667,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 57,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.9,
+    "text": "Mega Gardevoir EX just hit the high note..."
+   },
+   {
+    "t0": 2.9,
+    "t1": 4.332,
+    "text": "and the whole stage lit up."
+   },
+   {
+    "t0": 4.632,
+    "t1": 5.552,
+    "text": "Crafted by hand,"
+   },
+   {
+    "t0": 5.552,
+    "t1": 6.972,
+    "text": "rainbow holo shine,"
+   },
+   {
+    "t0": 6.972,
+    "t1": 8.442,
+    "text": "true to real card size."
+   },
+   {
+    "t0": 8.702,
+    "t1": 9.732,
+    "text": "Choose two or more"
+   },
+   {
+    "t0": 9.732,
+    "t1": 11.802,
+    "text": "and 25% exits stage left"
+   },
+   {
+    "t0": 11.802,
+    "t1": 13.215,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.515,
+    "t1": 15.335,
+    "text": "Take a bow at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-07T11:20:06.134277+00:00",
+  "render_seconds": 117
+ },
+ "2026-12-07-c1": {
+  "attempts": 0
+ },
+ "2026-12-07-r2": {
+  "attempts": 0
+ },
+ "2026-12-07-c2": {
+  "attempts": 0
+ },
+ "2026-12-07-r3": {
+  "attempts": 0
  }
 }
