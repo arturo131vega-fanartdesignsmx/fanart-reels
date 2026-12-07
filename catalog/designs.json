@@ -5883,7 +5883,9 @@
   "card_name": "Mimikyu",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/778_Mimikyu_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 103,
@@ -5899,7 +5901,9 @@
   "card_name": "Mimikyu EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/778_Mimikyu_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -5915,7 +5919,9 @@
   "card_name": "Mimikyu",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/778_Mimikyu_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 9,
@@ -6015,7 +6021,9 @@
   "card_name": "Mimikyu EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/778_Mimikyu_10.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
@@ -6925,7 +6933,9 @@
   "card_name": "Mega Gardevoir EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/282_Mega_Gardevoir_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -7428,7 +7438,9 @@
   "listing_id": 4543715769,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/491_Darkrai_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -7602,7 +7614,9 @@
   "listing_id": 4605351229,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795394815/492_Shaymin_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -7619,7 +7633,9 @@
   "listing_id": 4605351229,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795394817/492_Shaymin_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 92,
@@ -7636,7 +7652,9 @@
   "listing_id": 4543715503,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795394828/492_Shaymin_Sky_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 76,
@@ -7722,7 +7740,9 @@
   "listing_id": 4543715503,
   "design_label": "Design 6",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795394829/492_Shaymin_Sky_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -10376,18 +10396,20 @@
  },
  "991-iron-bundle-2": {
   "pokemon": "Iron Bundle",
-  "card_name": "Iron Bundle",
+  "card_name": "Iron Bundle EX",
   "listing_id": 4625726289,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641856/991_Iron_Bundle_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-07"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official; name + Cold Start = TCG Pocket Iron Bundle ex (Paradox Drive): pocket design (neutral wording)",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "991-iron-bundle-1": {
