@@ -5551,7 +5551,16 @@
    }
   ],
   "rendered_at": "2026-12-07T11:20:06.134277+00:00",
-  "render_seconds": 117
+  "render_seconds": 117,
+  "ig": {
+   "media_id": "18133111916475823",
+   "permalink": "https://www.instagram.com/reel/Dgpl_BuoDTy/"
+  },
+  "fb": {
+   "video_id": "28640752105600149",
+   "permalink": "https://www.facebook.com/reel/28640752105600149/"
+  },
+  "done": "2026-12-07T14:01:26.760369+00:00"
  },
  "2026-12-07-c1": {
   "attempts": 0
