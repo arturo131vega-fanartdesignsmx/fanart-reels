@@ -5580,10 +5580,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Shaymin EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18130026574935765",
+   "permalink": "https://www.instagram.com/p/DgqBjkVmjI-/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126662833449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126662833449530"
+  },
+  "done": "2026-12-07T18:01:24.561561+00:00"
  },
  "2026-12-07-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r2.jpg",
+  "render": {
+   "duration": 16.733333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 117,
+    "root": 56,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.99,
+    "text": "Iron Bundle EX just hit the ski slopes..."
+   },
+   {
+    "t0": 2.99,
+    "t1": 4.834,
+    "text": "all the way from TCG Pocket."
+   },
+   {
+    "t0": 5.134,
+    "t1": 6.474,
+    "text": "Each one made by hand,"
+   },
+   {
+    "t0": 6.474,
+    "t1": 7.754,
+    "text": "icy holo sparkle,"
+   },
+   {
+    "t0": 7.754,
+    "t1": 8.932,
+    "text": "real card size."
+   },
+   {
+    "t0": 9.192,
+    "t1": 10.262,
+    "text": "Bundle two or more"
+   },
+   {
+    "t0": 10.262,
+    "t1": 12.332,
+    "text": "and 25% slides off"
+   },
+   {
+    "t0": 12.332,
+    "t1": 13.721,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.021,
+    "t1": 15.705,
+    "text": "Carve a path to my bio link!"
+   }
+  ],
+  "rendered_at": "2026-12-07T18:03:32.185247+00:00",
+  "render_seconds": 128
  },
  "2026-12-07-c2": {
   "attempts": 0
