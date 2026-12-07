@@ -5381,9 +5381,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Luxray EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18035725448681876",
+   "permalink": "https://www.instagram.com/p/DgoF-zQDAIM/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126355741449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126355741449530"
+  },
+  "done": "2026-12-07T00:01:33.223757+00:00"
  },
  "2026-12-06-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-06_2026-12-06-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-06_2026-12-06-r3.jpg",
+  "render": {
+   "duration": 16.566666666666666,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 121,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.92,
+    "text": "Garchomp EX just broke the sound barrier..."
+   },
+   {
+    "t0": 2.92,
+    "t1": 4.89,
+    "text": "straight out of TCG Pocket."
+   },
+   {
+    "t0": 5.19,
+    "t1": 6.29,
+    "text": "Every one handmade,"
+   },
+   {
+    "t0": 6.29,
+    "t1": 7.38,
+    "text": "sky-blue holo,"
+   },
+   {
+    "t0": 7.38,
+    "t1": 8.912,
+    "text": "made to real card size."
+   },
+   {
+    "t0": 9.172,
+    "t1": 10.412,
+    "text": "Grab a pair or more"
+   },
+   {
+    "t0": 10.412,
+    "t1": 12.072,
+    "text": "and 25% zooms off"
+   },
+   {
+    "t0": 12.072,
+    "t1": 13.49,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 13.79,
+    "t1": 15.561,
+    "text": "Swoop down to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-07T00:02:57.377358+00:00",
+  "render_seconds": 84
  }
 }
