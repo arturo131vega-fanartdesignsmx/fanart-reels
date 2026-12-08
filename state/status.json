@@ -5893,10 +5893,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Regigigas EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18134830900693202",
+   "permalink": "https://www.instagram.com/p/DgsmbJrjIpV/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126927907449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126927907449530"
+  },
+  "done": "2026-12-08T18:02:00.084144+00:00"
  },
  "2026-12-08-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r2.jpg",
+  "render": {
+   "duration": 18.7,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 119,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.17,
+    "text": "Meowscarada EX just pulled its best trick..."
+   },
+   {
+    "t0": 3.17,
+    "t1": 5.083,
+    "text": "a Pocket card you can actually hold."
+   },
+   {
+    "t0": 5.383,
+    "t1": 7.603,
+    "text": "Crafted by hand, card by card,"
+   },
+   {
+    "t0": 7.603,
+    "t1": 8.713,
+    "text": "moonlit holo shine,"
+   },
+   {
+    "t0": 8.713,
+    "t1": 10.204,
+    "text": "true real-card size."
+   },
+   {
+    "t0": 10.464,
+    "t1": 11.934,
+    "text": "Conjure up two or more"
+   },
+   {
+    "t0": 11.934,
+    "t1": 13.874,
+    "text": "and 25% goes poof"
+   },
+   {
+    "t0": 13.874,
+    "t1": 15.304,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.604,
+    "t1": 17.697,
+    "text": "Make yours appear from the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-08T18:03:45.702708+00:00",
+  "render_seconds": 106
  },
  "2026-12-08-c2": {
   "attempts": 0
