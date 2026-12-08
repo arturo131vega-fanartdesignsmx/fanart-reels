@@ -4184,7 +4184,9 @@
   "listing_id": 4543721863,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -4235,7 +4237,9 @@
   "listing_id": 4543721863,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 126,
@@ -4286,7 +4290,9 @@
   "listing_id": 4543735594,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_8.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4303,7 +4309,9 @@
   "listing_id": 4543735594,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_6.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -6187,7 +6195,9 @@
   "card_name": "Bulbasaur",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/01_Bulbasaur_6.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 58,
@@ -6210,8 +6220,8 @@
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Extended art of the regular promo svp-046, not a physical card as is",
-  "pocket": false,
+  "reason": "Extended art of the regular promo svp-046, not a physical card as is; name + HP 70 + Leech Seed 30 (heal 10) match the TCG Pocket Bulbasaur First Partners 001: neutral wording (2026-12-07)",
+  "pocket": true,
   "added": "2026-11-21"
  },
  "1-bulbasaur-8": {
@@ -10284,7 +10294,7 @@
  },
  "1021-raging-bolt-3": {
   "pokemon": "Raging Bolt",
-  "card_name": "Raging Bolt",
+  "card_name": "Raging Bolt EX",
   "listing_id": 4625731754,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641844/1021_Raging_Bolt_3.jpg",
   "used": [],
@@ -10300,10 +10310,12 @@
  },
  "1021-raging-bolt-2": {
   "pokemon": "Raging Bolt",
-  "card_name": "Raging Bolt",
+  "card_name": "Raging Bolt EX",
   "listing_id": 4625731754,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641843/1021_Raging_Bolt_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 9,
@@ -10316,7 +10328,7 @@
  },
  "1021-raging-bolt-shiny-1": {
   "pokemon": "Raging Bolt",
-  "card_name": "Shiny Raging Bolt",
+  "card_name": "Shiny Raging Bolt EX",
   "listing_id": 4625731754,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641849/1021_Raging_Bolt_Shiny.jpg",
   "used": [],
@@ -12358,10 +12370,12 @@
  },
  "652-chesnaught-1": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught 1",
+  "card_name": "Chesnaught",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846461/652_Chesnaught_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -12374,7 +12388,7 @@
  },
  "652-chesnaught-2": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught 2",
+  "card_name": "Chesnaught",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846463/652_Chesnaught_2.jpg",
   "used": [],
@@ -12390,10 +12404,12 @@
  },
  "652-chesnaught-3": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught 3",
+  "card_name": "Chesnaught EX",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846467/652_Chesnaught_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -12406,10 +12422,12 @@
  },
  "652-chesnaught-4": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught 4",
+  "card_name": "Chesnaught EX",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846468/652_Chesnaught_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 13,
@@ -12422,7 +12440,7 @@
  },
  "652-chesnaught-5": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught 5",
+  "card_name": "Chesnaught EX",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846470/652_Chesnaught_5.jpg",
   "used": [],
@@ -12438,7 +12456,7 @@
  },
  "652-chesnaught-shiny-1": {
   "pokemon": "Chesnaught",
-  "card_name": "Chesnaught Shiny 1",
+  "card_name": "Shiny Chesnaught EX",
   "listing_id": 4627350687,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846471/652_Chesnaught_Shiny_1.jpg",
   "used": [],
@@ -12454,10 +12472,12 @@
  },
  "652-mega-chesnaught-1": {
   "pokemon": "Chesnaught",
-  "card_name": "Mega Chesnaught 1",
+  "card_name": "Mega Chesnaught EX",
   "listing_id": 4627350767,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795846473/652_Mega_Chesnaught_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-08"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -15705,5 +15725,103 @@
    "pocket_max": 24
   },
   "reviewed": "2026-12-03"
+ },
+ "908-meowscarada-1": {
+  "pokemon": "Meowscarada",
+  "card_name": "Meowscarada",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284001/908_Meowscarada_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 160
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A2b-073 Meowscarada, Shining Revelry, 160 inliers); no physical card (max 4 inliers): neutral wording",
+  "pocket": true,
+  "added": "2026-12-07"
+ },
+ "908-meowscarada-2": {
+  "pokemon": "Meowscarada",
+  "card_name": "Meowscarada",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284003/908_Meowscarada_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 129,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular card SV9-012 / sv09-018 (129/111 inliers): official illustration expanded to full art, this card doesn't exist physically (checked by eye 2026-12-07)",
+  "pocket": false,
+  "added": "2026-12-07"
+ },
+ "908-meowscarada-3": {
+  "pokemon": "Meowscarada",
+  "card_name": "Meowscarada EX",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284005/908_Meowscarada_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 27,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same pose and pink pixel background as the physical full art Meowscarada ex sv02-231 / svp-078 / SV4a-321 (26-27 inliers, checked by eye 2026-12-07)",
+  "pocket": false,
+  "added": "2026-12-07"
+ },
+ "908-meowscarada-4": {
+  "pokemon": "Meowscarada",
+  "card_name": "Meowscarada EX",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284006/908_Meowscarada_4.jpg",
+  "used": [
+   "2026-12-08"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 5 inliers); name + HP 160 + Flower Trick / Solar Beam 80 match the TCG Pocket Meowscarada ex B2a-003 (Paldean Wonders): neutral wording",
+  "pocket": true,
+  "added": "2026-12-07"
+ },
+ "908-meowscarada-5": {
+  "pokemon": "Meowscarada",
+  "card_name": "Meowscarada EX",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284008/908_Meowscarada_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 96,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: same art and crop as the physical special illustration rare Meowscarada ex SV1a-096 / sv02-256 (96/67 inliers)",
+  "pocket": false,
+  "added": "2026-12-07"
+ },
+ "908-meowscarada-shiny-1": {
+  "pokemon": "Meowscarada",
+  "card_name": "Shiny Meowscarada EX",
+  "listing_id": 4631235028,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284009/908_Meowscarada_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of Meowscarada 4; artwork not official (max 5 inliers); text matches the TCG Pocket Meowscarada ex B2a-003: neutral wording",
+  "pocket": true,
+  "added": "2026-12-07"
  }
 }

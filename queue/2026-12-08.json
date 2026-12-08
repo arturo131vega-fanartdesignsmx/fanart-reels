@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-08-r1",
+   "type": "reel",
+   "publish_at": "2026-12-08T08:00:00-06:00",
+   "pokemon": "Bulbasaur",
+   "listing_id": null,
+   "design_key": "1-bulbasaur-6",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/01_Bulbasaur_6.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Good morning from Bulbasaur...",
+      "soaking up the sunrise on a holo card."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-cut and polished,",
+      "foil-bright holo,",
+      "sized like a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Gather two or more",
+      [
+       "and twenty-five percent drops away",
+       "and 25% drops away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Sunshine's waiting at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 170824,
+   "music_seed": 382596,
+   "highlight": [
+    "Bulbasaur",
+    "Hand-cut",
+    "holo"
+   ],
+   "caption_ig": "Rise and shine with a sun-soaked Bulbasaur Pokémon card ☀️🌱\nBulbasaur's bulb drinks in the morning light so it grows a little stronger every day.\nHandmade holographic full art proxy card at real card size, sunbeams included.\n\nSunny trail or shady forest: where would your Bulbasaur nap? 👇\n\n🌱 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the sunbeams to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#bulbasaur #kantostarter #pokemoncards #customcards #fanartdesignsmx",
+   "caption_fb": "Rise and shine with a sun-soaked Bulbasaur Pokémon card ☀️🌱\nBulbasaur's bulb drinks in the morning light so it grows a little stronger every day.\nHandmade holographic full art proxy card at real card size, sunbeams included.\n\nSunny trail or shady forest: where would your Bulbasaur nap? 👇\n\n🌱 Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring this Bulbasaur home: https://fanartsdesignsmx.etsy.com/?search_query=bulbasaur\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#bulbasaur #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-08-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-08T12:00:00-06:00",
+   "pokemon": "Regigigas",
+   "listing_id": 4543735594,
+   "design_keys": [
+    "486-regigigas-8",
+    "486-regigigas-6",
+    "486-regigigas-7",
+    "486-regigigas-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_8.jpg",
+     "alt": "Regigigas EX Pokémon fan art card with Regigigas towering over a blazing orange and purple sky, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_6.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/486_Regigigas_1.jpg"
+     ],
+     "alt": "Regigigas EX swinging an icy blue punch, Regigigas rising over a red canyon at sunset and a painted close-up of Regigigas: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Regigigas EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Regigigas EX Pokémon card: the giant that wakes the Regis ⛰️\n\nHandmade holo full art proxy, cut to real card size.\nSlide 3 stacks three more Regigigas designs 🗿\n\nWhich Regigigas would you wake up first? 👇\n\n🗿 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regigigas #regigigasex #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Regigigas EX Pokémon card: the giant that wakes the Regis ⛰️\n\nHandmade holo full art proxy, cut to real card size.\nSlide 3 stacks three more Regigigas designs 🗿\n\nWhich Regigigas would you wake up first? 👇\n\n🗿 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4543735594\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regigigas #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-08-r2",
+   "type": "reel",
+   "publish_at": "2026-12-08T14:00:00-06:00",
+   "pokemon": "Meowscarada",
+   "listing_id": 4631235028,
+   "design_key": "908-meowscarada-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284006/908_Meowscarada_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Meowscarada EX just pulled its best trick...",
+      "a Pocket card you can actually hold."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Crafted by hand, card by card,",
+      "moonlit holo shine,",
+      "true real-card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Conjure up two or more",
+      [
+       "and twenty-five percent goes poof",
+       "and 25% goes poof"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Make yours appear from the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 982863,
+   "music_seed": 224053,
+   "highlight": [
+    "Meowscarada",
+    "Crafted",
+    "holo"
+   ],
+   "caption_ig": "Now you see it: a Meowscarada EX Pokémon card under a full moon 🌕🎩\nMeowscarada, Paldea's Grass/Dark Magician Pokémon, plays tricks with its flower bombs.\nA TCG Pocket card made physical: handmade holo, real card size.\n\nMeowscarada, Skeledirge or Quaquaval: which Paldea starter got your vote? 👇\n\n🌸 Buy 2+ cards, save 25% with code 25OFF\n🛒 Your next trick is waiting at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#meowscarada #sprigatito #tcgpocket #pokemoncards #fanartdesignsmx",
+   "caption_fb": "Now you see it: a Meowscarada EX Pokémon card under a full moon 🌕🎩\nMeowscarada, Paldea's Grass/Dark Magician Pokémon, plays tricks with its flower bombs.\nA TCG Pocket card made physical: handmade holo, real card size.\n\nMeowscarada, Skeledirge or Quaquaval: which Paldea starter got your vote? 👇\n\n🌸 Buy 2+ cards, save 25% with code 25OFF\n🛒 Meowscarada EX is ready to appear: https://fanartsdesignsmx.etsy.com/listing/4631235028\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#meowscarada #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-08-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-08T18:00:00-06:00",
+   "pokemon": "Chesnaught",
+   "listing_id": 4627350687,
+   "design_keys": [
+    "652-chesnaught-3",
+    "652-chesnaught-4",
+    "652-chesnaught-1",
+    "652-mega-chesnaught-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1795846467/652_Chesnaught_3.jpg",
+     "alt": "Chesnaught EX Pokémon fan art card with Chesnaught bracing its spiked shell in a sunlit jungle, holographic full art handmade proxy card by Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795846468/652_Chesnaught_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795846461/652_Chesnaught_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795846473/652_Mega_Chesnaught_1.jpg"
+     ],
+     "alt": "Chesnaught EX glowing on an emerald burst, Chesnaught standing guard in a misty rainforest and Mega Chesnaught EX raising its shield in an autumn forest: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Chesnaught EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Spikes up! A Chesnaught EX Pokémon card built like a fortress 🛡️\n\nEach one handmade: holo full art proxy at real card size.\nSlide 3: three more Chesnaught, Mega Chesnaught EX included 🌰\n\nWhich Chesnaught would hold the line in your deck? 👇\n\n🌰 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#chesnaught #megachesnaught #pokemonfanart #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Spikes up! A Chesnaught EX Pokémon card built like a fortress 🛡️\n\nEach one handmade: holo full art proxy at real card size.\nSlide 3: three more Chesnaught, Mega Chesnaught EX included 🌰\n\nWhich Chesnaught would hold the line in your deck? 👇\n\n🌰 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4627350687\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#chesnaught #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-08-r3",
+   "type": "reel",
+   "publish_at": "2026-12-08T20:30:00-06:00",
+   "pokemon": "Raging Bolt",
+   "listing_id": 4625731754,
+   "design_key": "1021-raging-bolt-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641843/1021_Raging_Bolt_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Raging Bolt EX just split the night sky...",
+      "and the thunder won't stop rolling."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Pieced together by hand,",
+      "storm-bright holo,",
+      "exact real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Power up with two or more",
+      [
+       "and twenty-five percent strikes off",
+       "and 25% strikes off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the lightning to my bio link!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 494539,
+   "music_seed": 198820,
+   "highlight": [
+    "Raging Bolt",
+    "by hand",
+    "holo"
+   ],
+   "caption_ig": "Thunder from the ancient past: a Raging Bolt EX Pokémon card ⚡🐉\nRaging Bolt is an Ancient Paradox Pokémon, an Electric/Dragon echo of Raikou.\nHandmade holo full art proxy card at real card size, crackling with neon lightning.\n\nRaging Bolt or Raikou: which thunder beast rules your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Ride the storm to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ragingbolt #ragingboltex #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Thunder from the ancient past: a Raging Bolt EX Pokémon card ⚡🐉\nRaging Bolt is an Ancient Paradox Pokémon, an Electric/Dragon echo of Raikou.\nHandmade holo full art proxy card at real card size, crackling with neon lightning.\n\nRaging Bolt or Raikou: which thunder beast rules your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Raging Bolt EX is charged and ready: https://fanartsdesignsmx.etsy.com/listing/4625731754\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ragingbolt #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
