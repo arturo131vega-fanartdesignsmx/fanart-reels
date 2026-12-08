@@ -1,165 +1,46 @@
 {
  "candidates": [
   {
-   "key": "658-greninja-7",
-   "name": "658_Greninja_7",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921661/658_Greninja_7.jpg"
+   "key": "908-meowscarada-1",
+   "name": "908_Meowscarada_1",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284001/908_Meowscarada_1.jpg"
   },
   {
-   "key": "658-greninja-1",
-   "name": "658_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921649/658_Greninja_1.jpg"
+   "key": "908-meowscarada-2",
+   "name": "908_Meowscarada_2",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284003/908_Meowscarada_2.jpg"
   },
   {
-   "key": "658-greninja-2",
-   "name": "658_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921650/658_Greninja_2.jpg"
+   "key": "908-meowscarada-3",
+   "name": "908_Meowscarada_3",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284005/908_Meowscarada_3.jpg"
   },
   {
-   "key": "658-greninja-shiny-1",
-   "name": "658_Greninja_Shiny_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921664/658_Greninja_Shiny_1.jpg"
+   "key": "908-meowscarada-4",
+   "name": "908_Meowscarada_4",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284006/908_Meowscarada_4.jpg"
   },
   {
-   "key": "658-greninja-6",
-   "name": "658_Greninja_6",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921660/658_Greninja_6.jpg"
+   "key": "908-meowscarada-5",
+   "name": "908_Meowscarada_5",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284008/908_Meowscarada_5.jpg"
   },
   {
-   "key": "658-greninja-5",
-   "name": "658_Greninja_5",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921658/658_Greninja_5.jpg"
-  },
-  {
-   "key": "658-greninja-3",
-   "name": "658_Greninja_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921655/658_Greninja_3.jpg"
-  },
-  {
-   "key": "658-greninja-4",
-   "name": "658_Greninja_4",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921656/658_Greninja_4.jpg"
-  },
-  {
-   "key": "658-greninja-8",
-   "name": "658_Greninja_8",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921663/658_Greninja_8.jpg"
-  },
-  {
-   "key": "658-greninja-shiny-2",
-   "name": "658_Greninja_Shiny_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921665/658_Greninja_Shiny_2.jpg"
-  },
-  {
-   "key": "658-greninja-shiny-3",
-   "name": "658_Greninja_Shiny_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921667/658_Greninja_Shiny_3.jpg"
-  },
-  {
-   "key": "658-greninja-tera-2",
-   "name": "658_Greninja_Tera_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921672/658_Greninja_Tera_2.jpg"
-  },
-  {
-   "key": "658-greninja-tera-3",
-   "name": "658_Greninja_Tera_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921674/658_Greninja_Tera_3.jpg"
-  },
-  {
-   "key": "658-greninja-tera-1",
-   "name": "658_Greninja_Tera_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921668/658_Greninja_Tera_1.jpg"
-  },
-  {
-   "key": "658-ash-greninja-2",
-   "name": "658_Ash_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg"
-  },
-  {
-   "key": "658-ash-greninja-1",
-   "name": "658_Ash_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921645/658_Ash_Greninja_1.jpg"
-  },
-  {
-   "key": "658-mega-greninja-4",
-   "name": "658_Mega_Greninja_4",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921680/658_Mega_Greninja_4.jpg"
-  },
-  {
-   "key": "658-mega-greninja-5",
-   "name": "658_Mega_Greninja_5",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921681/658_Mega_Greninja_5.jpg"
-  },
-  {
-   "key": "658-mega-greninja-gold",
-   "name": "658_Mega_Greninja_Gold",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921683/658_Mega_Greninja_Gold.jpg"
-  },
-  {
-   "key": "658-mega-greninja-1",
-   "name": "658_Mega_Greninja_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921675/658_Mega_Greninja_1.jpg"
-  },
-  {
-   "key": "658-mega-greninja-3",
-   "name": "658_Mega_Greninja_3",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921678/658_Mega_Greninja_3.jpg"
-  },
-  {
-   "key": "658-mega-greninja-2",
-   "name": "658_Mega_Greninja_2",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921677/658_Mega_Greninja_2.jpg"
-  },
-  {
-   "key": "658-mega-greninja-shiny-1",
-   "name": "658_Mega_Greninja_Shiny_1",
-   "pokemon": "Greninja",
-   "dex": 658,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921685/658_Mega_Greninja_Shiny_1.jpg"
+   "key": "908-meowscarada-shiny-1",
+   "name": "908_Meowscarada_Shiny_1",
+   "pokemon": "Meowscarada",
+   "dex": 908,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284009/908_Meowscarada_Shiny_1.jpg"
   }
  ]
 }
