@@ -5789,5 +5789,93 @@
    "permalink": "https://www.facebook.com/reel/1158016746713783/"
   },
   "done": "2026-12-08T02:31:12.775746+00:00"
+ },
+ "2026-12-08-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r1.jpg",
+  "render": {
+   "duration": 18.533333333333335,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 104,
+    "root": 62,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.13,
+    "text": "Good morning from Bulbasaur..."
+   },
+   {
+    "t0": 2.13,
+    "t1": 4.645,
+    "text": "soaking up the sunrise on a holo card."
+   },
+   {
+    "t0": 4.945,
+    "t1": 6.325,
+    "text": "Hand-cut and polished,"
+   },
+   {
+    "t0": 6.325,
+    "t1": 7.655,
+    "text": "foil-bright holo,"
+   },
+   {
+    "t0": 7.655,
+    "t1": 9.4,
+    "text": "sized like a real card."
+   },
+   {
+    "t0": 9.66,
+    "t1": 10.93,
+    "text": "Gather two or more"
+   },
+   {
+    "t0": 10.93,
+    "t1": 13.19,
+    "text": "and 25% drops away"
+   },
+   {
+    "t0": 13.19,
+    "t1": 14.756,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.056,
+    "t1": 17.526,
+    "text": "Sunshine's waiting at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-08T11:40:11.226414+00:00",
+  "render_seconds": 128
+ },
+ "2026-12-08-c1": {
+  "attempts": 0
+ },
+ "2026-12-08-r2": {
+  "attempts": 0
+ },
+ "2026-12-08-c2": {
+  "attempts": 0
+ },
+ "2026-12-08-r3": {
+  "attempts": 0
  }
 }
