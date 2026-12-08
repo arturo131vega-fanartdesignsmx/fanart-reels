@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "908-meowscarada-1",
+  "name": "908_Meowscarada_1",
+  "pokemon": "Meowscarada",
+  "dex": 908,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284001/908_Meowscarada_1.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "A2b-073",
+   "lang": "en",
+   "name": "Meowscarada",
+   "pocket": true,
+   "inliers": 160,
+   "set": "Shining Revelry",
+   "illustrator": "danciao",
+   "hp": 140,
+   "attacks": [
+    "Fighting Claws"
+   ]
+  },
+  {
+   "id": "me06-014",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv01-015",
+   "lang": "en",
+   "name": "Meowscarada",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV4a-014",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

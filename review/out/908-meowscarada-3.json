@@ -1,0 +1,68 @@
+{
+ "candidate": {
+  "key": "908-meowscarada-3",
+  "name": "908_Meowscarada_3",
+  "pokemon": "Meowscarada",
+  "dex": 908,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284005/908_Meowscarada_3.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "svp-078",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 27,
+   "set": "SVP Black Star Promos",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "Scratching Nails"
+   ]
+  },
+  {
+   "id": "sv02-231",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 26,
+   "set": "Paldea Evolved",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "Scratching Nails"
+   ]
+  },
+  {
+   "id": "SV4a-321",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 26,
+   "set": "シャイニートレジャーex",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "スクラッチネイル"
+   ]
+  },
+  {
+   "id": "SV1a-101",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 18,
+   "set": "トリプレットビート",
+   "illustrator": "5ban Graphics",
+   "hp": 310,
+   "attacks": [
+    "スクラッチネイル"
+   ]
+  }
+ ]
+}

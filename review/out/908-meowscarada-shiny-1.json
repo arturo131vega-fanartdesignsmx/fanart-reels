@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "908-meowscarada-shiny-1",
+  "name": "908_Meowscarada_Shiny_1",
+  "pokemon": "Meowscarada",
+  "dex": 908,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284009/908_Meowscarada_Shiny_1.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "svp-033",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv02-231",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SV9-012",
+   "lang": "ja",
+   "name": "マスカーニャ",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV1a-086",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

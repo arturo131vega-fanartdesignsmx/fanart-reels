@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "908-meowscarada-2",
+  "name": "908_Meowscarada_2",
+  "pokemon": "Meowscarada",
+  "dex": 908,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284003/908_Meowscarada_2.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "SV9-012",
+   "lang": "ja",
+   "name": "マスカーニャ",
+   "pocket": false,
+   "inliers": 129,
+   "set": "バトルパートナーズ",
+   "illustrator": "kodama",
+   "hp": 160,
+   "attacks": [
+    "ライジングブルーム"
+   ]
+  },
+  {
+   "id": "sv09-018",
+   "lang": "en",
+   "name": "Meowscarada",
+   "pocket": false,
+   "inliers": 111,
+   "set": "Journey Together",
+   "illustrator": "kodama",
+   "hp": 160,
+   "attacks": [
+    "Rising Bloom"
+   ]
+  },
+  {
+   "id": "SV1a-086",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "me06-014",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

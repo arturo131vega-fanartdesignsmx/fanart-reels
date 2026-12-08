@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "908-meowscarada-4",
+  "name": "908_Meowscarada_4",
+  "pokemon": "Meowscarada",
+  "dex": 908,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796284006/908_Meowscarada_4.jpg"
+ },
+ "official_cards_checked": 18,
+ "lookup": {
+  "en": 15,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "SV4a-014",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "SV1a-086",
+   "lang": "ja",
+   "name": "マスカーニャex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "me06-014",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv02-015",
+   "lang": "en",
+   "name": "Meowscarada ex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}
