@@ -5694,9 +5694,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Mimikyu EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17928580935221735",
+   "permalink": "https://www.instagram.com/p/DgqqvTvpcw8/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126688249449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126688249449530"
+  },
+  "done": "2026-12-08T00:01:14.599846+00:00"
  },
  "2026-12-07-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-07_2026-12-07-r3.jpg",
+  "render": {
+   "duration": 18.366666666666667,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 113,
+    "root": 56,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.5,
+    "text": "Darkrai EX rises under a blood-orange moon..."
+   },
+   {
+    "t0": 3.5,
+    "t1": 5.361,
+    "text": "and the whole city drifts to sleep."
+   },
+   {
+    "t0": 5.661,
+    "t1": 7.191,
+    "text": "Cut and finished by hand,"
+   },
+   {
+    "t0": 7.191,
+    "t1": 8.631,
+    "text": "midnight holo shimmer,"
+   },
+   {
+    "t0": 8.631,
+    "t1": 10.261,
+    "text": "matching real card size."
+   },
+   {
+    "t0": 10.521,
+    "t1": 11.681,
+    "text": "Collect two or more"
+   },
+   {
+    "t0": 11.681,
+    "t1": 13.891,
+    "text": "and 25% disappears"
+   },
+   {
+    "t0": 13.891,
+    "t1": 15.336,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.636,
+    "t1": 17.344,
+    "text": "Sleepwalk to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-08T00:02:37.433440+00:00",
+  "render_seconds": 83
  }
 }
