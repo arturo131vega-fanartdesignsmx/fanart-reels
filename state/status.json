@@ -6102,5 +6102,93 @@
    "permalink": "https://www.facebook.com/reel/2430383904383278/"
   },
   "done": "2026-12-09T02:32:20.348943+00:00"
+ },
+ "2026-12-09-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r1.jpg",
+  "render": {
+   "duration": 17.733333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 128,
+    "root": 59,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.04,
+    "text": "Mesprit just rose from the depths of Lake Verity..."
+   },
+   {
+    "t0": 3.04,
+    "t1": 5.46,
+    "text": "straight from TCG Pocket into your hands."
+   },
+   {
+    "t0": 5.76,
+    "t1": 7.39,
+    "text": "Made by hand, one at a time,"
+   },
+   {
+    "t0": 7.39,
+    "t1": 8.36,
+    "text": "lake-blue holo,"
+   },
+   {
+    "t0": 8.36,
+    "t1": 9.951,
+    "text": "matching a real card's size."
+   },
+   {
+    "t0": 10.211,
+    "t1": 11.221,
+    "text": "Pick out two or more"
+   },
+   {
+    "t0": 11.221,
+    "t1": 12.991,
+    "text": "and 25% lifts away"
+   },
+   {
+    "t0": 12.991,
+    "t1": 14.409,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.709,
+    "t1": 16.727,
+    "text": "Follow your heart to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-09T11:13:06.085777+00:00",
+  "render_seconds": 85
+ },
+ "2026-12-09-c1": {
+  "attempts": 0
+ },
+ "2026-12-09-r2": {
+  "attempts": 0
+ },
+ "2026-12-09-c2": {
+  "attempts": 0
+ },
+ "2026-12-09-r3": {
+  "attempts": 0
  }
 }
