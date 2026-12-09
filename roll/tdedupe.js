@@ -18,7 +18,7 @@
     "Lycanroc Midday & Lycanroc EX Pokemon Proxy Card incl. Shiny": "Lycanroc EX Pokemon Proxy Card incl. Midday Form & Shiny",
     "Mimikyu EX Tera & Mimikyu VMAX Pokemon Proxy Card": "Mimikyu VMAX Pokemon Proxy Card incl. Tera EX",
     "Sandslash EX, Alolan & Shiny Sandslash Pokemon Proxy Card": "Sandslash EX Pokemon Proxy Card incl. Alolan Form & Shiny",
-    "Zekrom EX, GX & N's Zekrom Pokemon Proxy Card incl. Shiny": "Zekrom EX, GX Pokemon Proxy Card incl. N's Version & Shiny",
+    "Zekrom EX, GX & N's Zekrom Pokemon Proxy Card incl. Shiny": "Zekrom EX & GX Pokemon Proxy Card incl. N's Version and Shiny",
     "Reshiram & Reshiram EX Pokemon Proxy Card incl. N's Reshiram and Shiny": "Reshiram EX Pokemon Proxy Card incl. N's Version & Shiny",
     "Rotom & Fan Rotom Pokemon Proxy Card": "Rotom Pokemon Proxy Card incl. Fan Form",
     "Togepi & Togepi Cleffa Igglybuff GX": "Togepi Pokemon Proxy Card incl. Cleffa & Igglybuff Tag Team GX"
@@ -26,7 +26,7 @@
   const TAILS = [
     'Custom Holographic Fan Art Card, Handmade Full Art TCG',
     'Custom Holographic Fan Art Card, Handmade TCG',
-    'Custom Holographic Fan Art Card, Handmade',
+    'Custom Handmade Holographic Fan Art Card',
     'Custom Handmade Fan Art Card',
     'Handmade Fan Art Card',
     'Handmade Fan Art'];
@@ -89,7 +89,7 @@
       const ex = [...incl2, ...(shiny ? ['Shiny'] : [])];
       const leadHasAmp = leadStr.includes('&');
       let inclStr = '';
-      if (ex.length) inclStr = ' incl. ' + (ex.length > 1 ? (leadHasAmp ? ex.join(', ') : ex.slice(0, -1).join(', ') + ' & ' + ex[ex.length - 1]) : ex[0]);
+      if (ex.length) inclStr = ' incl. ' + (ex.length > 1 ? ex.slice(0, -1).join(', ') + (leadHasAmp ? ' and ' : ' & ') + ex[ex.length - 1] : ex[0]);
       head = leadStr + ' Pokemon Proxy Card' + inclStr;
     }
     if ((head.match(/&/g) || []).length > 1) return { nt: null, why: 'too many &: ' + head };
