@@ -304,11 +304,13 @@
     bar(`${R.pos}/${R.q.length} · ${NT}\nalt text…`);
     const exp = {};
     const tiles = h.grid().filter(x => !x.v).map(x => String(x.id));
-    for (const iid of tiles) {
+    for (let ti2 = 0; ti2 < tiles.length; ti2++) {
+      const iid = tiles[ti2];
       const a = norm(pre.alts[iid]);
       if (!a) continue;
       const m = a.match(/ – ((?:all \d+ designs|Design \d+.*|Bundle.*))$/);
-      const na = NT + (m ? ' – ' + m[1] : '');
+      // infographics (no suffix, not the main photo) never carry alt text
+      const na = m ? NT + ' – ' + m[1] : (ti2 === 0 ? NT : '');
       exp[iid] = na;
       if (a !== na) await setAlt(h, iid, na);
     }
@@ -324,7 +326,7 @@
     document.getElementById('__rr_frame').innerHTML = '';
     bar(`${R.pos}/${R.q.length} · ${NT}\nverificando…`);
     let post = null, okA = false;
-    for (let k = 0; k < 3 && !okA; k++) { await sleep(k ? 12000 : 3000); post = await pubInfo(q.id); okA = Object.entries(exp).every(([iid, na]) => post.alts[iid] === undefined || norm(post.alts[iid]) === na); }
+    for (let k = 0; k < 3 && !okA; k++) { await sleep(k ? 12000 : 3000); post = await pubInfo(q.id); okA = Object.entries(exp).every(([iid, na]) => post.alts[iid] === undefined || norm(post.alts[iid]) === na || (!na && !post.alts[iid])); }
     if (!okA) iss.push('VERIFICAR alt');
     if (JSON.stringify(post.map) !== JSON.stringify(pre.map)) iss.push('VERIFICAR ligas cambiaron');
     return { st: iss.some(x => x.startsWith('VERIFICAR')) ? 'revisar' : 'ok', iss, s: Math.round((Date.now() - t0) / 1000), na: Object.keys(exp).length };
