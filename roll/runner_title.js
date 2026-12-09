@@ -295,10 +295,10 @@
     bar(`${R.pos}/${R.q.length} · ${NT}\ntítulo…`);
     const ti = D.getElementById('listing-title-input'); if (!ti) throw new Error('no title input');
     const cur = norm(ti.value);
-    if (cur === NT) iss.push('ya tenía el título nuevo');
+    if (cur === NT) iss.push('título ya estaba');
     else if (cur !== norm(q.old)) throw new Error('título distinto al esperado: ' + cur.slice(0, 90));
     if (ti.value !== NT) h.setVal(ti, NT);
-    const trs = [...D.querySelectorAll('input[id^="field-translations-"][id$=".title-input"]')];
+    const trs = [...D.querySelectorAll('[id^="field-translations-"][id$=".title-input"]')];
     for (const te of trs) if (te.value !== NT) h.setVal(te, NT);
     if (!trs.length) iss.push('sin campo de traducción');
     bar(`${R.pos}/${R.q.length} · ${NT}\nalt text…`);
@@ -316,10 +316,10 @@
     bar(`${R.pos}/${R.q.length} · ${NT}\npublicando…`);
     const pb = [...D.querySelectorAll('button')].find(b => /^Publish changes$/.test(b.innerText.trim()));
     if (!pb) throw new Error('no publish button');
-    await until(() => ![...D.querySelectorAll('[role=alert],[role=status]')].some(e => /Loading|Uploading|Processing/i.test(e.innerText || '')), 120000, 1000);
+    await until(() => ![...D.querySelectorAll('[role=alert],[role=status]')].some(e => e.offsetParent !== null && /Uploading|Processing/i.test(e.innerText || '')), 20000, 700);
     await sleep(1200);
     pb.click();
-    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 120000, 500);
+    const left = await until(() => { try { return !/listing-editor/.test(w.location.pathname); } catch (e) { return true; } }, 90000, 500);
     if (!left) { const errs = [...D.querySelectorAll('[role=alert],.wt-alert,.wt-validation__message,[aria-invalid=true]')].map(e => (e.innerText || e.id || '').trim()).filter(Boolean).slice(0, 6).join(' | '); throw new Error('no se publicó: ' + (errs || 'sin mensaje')); }
     document.getElementById('__rr_frame').innerHTML = '';
     bar(`${R.pos}/${R.q.length} · ${NT}\nverificando…`);
