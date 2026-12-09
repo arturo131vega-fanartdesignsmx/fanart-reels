@@ -6007,9 +6007,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Chesnaught EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18103545899400580",
+   "permalink": "https://www.instagram.com/p/DgtPhtjIHEv/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122126954427449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122126954427449530"
+  },
+  "done": "2026-12-09T00:01:09.195874+00:00"
  },
  "2026-12-08-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-08_2026-12-08-r3.jpg",
+  "render": {
+   "duration": 17.733333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 106,
+    "root": 56,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.23,
+    "text": "Raging Bolt EX just split the night sky..."
+   },
+   {
+    "t0": 3.23,
+    "t1": 5.007,
+    "text": "and the thunder won't stop rolling."
+   },
+   {
+    "t0": 5.307,
+    "t1": 6.687,
+    "text": "Pieced together by hand,"
+   },
+   {
+    "t0": 6.687,
+    "t1": 7.767,
+    "text": "storm-bright holo,"
+   },
+   {
+    "t0": 7.767,
+    "t1": 9.467,
+    "text": "exact real card size."
+   },
+   {
+    "t0": 9.727,
+    "t1": 11.237,
+    "text": "Power up with two or more"
+   },
+   {
+    "t0": 11.237,
+    "t1": 13.037,
+    "text": "and 25% strikes off"
+   },
+   {
+    "t0": 13.037,
+    "t1": 14.489,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.789,
+    "t1": 16.702,
+    "text": "Follow the lightning to my bio link!"
+   }
+  ],
+  "rendered_at": "2026-12-09T00:03:11.201109+00:00",
+  "render_seconds": 122
  }
 }
