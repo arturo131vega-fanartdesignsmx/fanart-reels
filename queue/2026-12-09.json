@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-09-r1",
+   "type": "reel",
+   "publish_at": "2026-12-09T08:00:00-06:00",
+   "pokemon": "Mesprit",
+   "listing_id": 4553591000,
+   "design_key": "481-mesprit-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/481_Mesprit_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Mesprit just rose from the depths of Lake Verity...",
+      "straight from TCG Pocket into your hands."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Made by hand, one at a time,",
+      "lake-blue holo,",
+      "matching a real card's size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Pick out two or more",
+      [
+       "and twenty-five percent lifts away",
+       "and 25% lifts away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow your heart to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 441564,
+   "music_seed": 211128,
+   "highlight": [
+    "Mesprit",
+    "by hand",
+    "holo"
+   ],
+   "caption_ig": "Feel that? A Mesprit Pokémon card straight from TCG Pocket 💗✨\nMesprit, the Emotion Pokémon, guards Lake Verity with Uxie and Azelf.\nPocket-only art, now a handmade holo proxy card at real card size.\n\nUxie, Mesprit or Azelf: which Lake Guardian is your favorite? 👇\n\n💗 Buy 2+ cards, save 25% with code 25OFF\n🛒 Let your heart lead you to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mesprit #lakeguardians #tcgpocket #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Feel that? A Mesprit Pokémon card straight from TCG Pocket 💗✨\nMesprit, the Emotion Pokémon, guards Lake Verity with Uxie and Azelf.\nPocket-only art, now a handmade holo proxy card at real card size.\n\nUxie, Mesprit or Azelf: which Lake Guardian is your favorite? 👇\n\n💗 Buy 2+ cards, save 25% with code 25OFF\n🛒 Mesprit is ready to float your way: https://fanartsdesignsmx.etsy.com/listing/4553591000\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mesprit #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-09-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-09T12:00:00-06:00",
+   "pokemon": "Sceptile",
+   "listing_id": 4609198399,
+   "design_keys": [
+    "254-mega-sceptile-4",
+    "254-mega-sceptile-2",
+    "254-mega-sceptile-5",
+    "254-sceptile-3"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_4.jpg",
+     "alt": "Mega Sceptile EX Pokémon fan art card with Mega Sceptile perched on a mossy log in a sunlit forest, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_5.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/254_Sceptile_3.jpg"
+     ],
+     "alt": "Mega Sceptile EX slashing through an orange and pink burst, Mega Sceptile EX glowing in neon green and Sceptile EX dashing through a jungle: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Sceptile EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Jungle king: a Mega Sceptile EX Pokémon card from TCG Pocket 🌿\n\nNow physical, handmade holo, real card size.\nSlide 3 hides three more Sceptile designs in the leaves 🍃\n\nWhich one rules your Grass deck? 👇\n\n🍃 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sceptile #megasceptile #tcgpocket #pokemoncards #fanartdesignsmx",
+   "caption_fb": "Jungle king: a Mega Sceptile EX Pokémon card from TCG Pocket 🌿\n\nNow physical, handmade holo, real card size.\nSlide 3 hides three more Sceptile designs in the leaves 🍃\n\nWhich one rules your Grass deck? 👇\n\n🍃 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4609198399\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sceptile #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-09-r2",
+   "type": "reel",
+   "publish_at": "2026-12-09T14:00:00-06:00",
+   "pokemon": "Primarina",
+   "listing_id": 4628391926,
+   "design_key": "730_primarina_7",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994602/730_Primarina_7.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Shh... Primarina EX is singing tonight,",
+      "and every bubble sparkles."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-finished with care,",
+      "sea-glass holo,",
+      "sized just like a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Bring home two or more",
+      [
+       "and twenty-five percent drifts away",
+       "and 25% drifts away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the song to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 763137,
+   "music_seed": 221622,
+   "highlight": [
+    "Primarina",
+    "Hand-finished",
+    "holo"
+   ],
+   "caption_ig": "Shh, the show's starting: a Primarina EX Pokémon card 🎤🌊\nPrimarina, Alola's Water/Fairy Soloist, sings to steer its water balloons.\nHandmade holo full art proxy card at real card size, bubbles and all.\n\nPopplio fans: did yours make it all the way to Primarina? 👇\n\n🫧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Catch the encore at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#primarina #alolastarter #pokemonfanart #holocards #fanartdesignsmx",
+   "caption_fb": "Shh, the show's starting: a Primarina EX Pokémon card 🎤🌊\nPrimarina, Alola's Water/Fairy Soloist, sings to steer its water balloons.\nHandmade holo full art proxy card at real card size, bubbles and all.\n\nPopplio fans: did yours make it all the way to Primarina? 👇\n\n🫧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Primarina EX takes a bow here: https://fanartsdesignsmx.etsy.com/listing/4628391926\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#primarina #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-09-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-09T18:00:00-06:00",
+   "pokemon": "Abomasnow",
+   "listing_id": 4560874122,
+   "design_keys": [
+    "460-abomasnow-4",
+    "460-mega-abomasnow-2",
+    "460-abomasnow-3",
+    "460-abomasnow-2"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_4.jpg",
+     "alt": "Abomasnow EX Pokémon fan art card with Abomasnow roaring against a magenta sky and snowy pines, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/460_Mega_Abomasnow_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_2.jpg"
+     ],
+     "alt": "Mega Abomasnow EX in a swirling blizzard, Abomasnow EX stomping through a snowy forest and Abomasnow in a purple snowstorm: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Abomasnow EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Snow day! An Abomasnow EX Pokémon card built for winter ❄️\n\nFrosty holo full art proxy, handmade at real card size.\nSlide 3: two more Abomasnow plus a Mega Abomasnow EX 🌲\n\nWould this Frost Tree Pokémon fit your winter binder? 👇\n\n🌲 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#abomasnow #megaabomasnow #pokemonbinder #holocards #fanartdesignsmx",
+   "caption_fb": "Snow day! An Abomasnow EX Pokémon card built for winter ❄️\n\nFrosty holo full art proxy, handmade at real card size.\nSlide 3: two more Abomasnow plus a Mega Abomasnow EX 🌲\n\nWould this Frost Tree Pokémon fit your winter binder? 👇\n\n🌲 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4560874122\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#abomasnow #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-09-r3",
+   "type": "reel",
+   "publish_at": "2026-12-09T20:30:00-06:00",
+   "pokemon": "Regidrago",
+   "listing_id": 4543731042,
+   "design_key": "895-regidrago-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/895_Regidrago_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Regidrago EX just opened its dragon jaws...",
+      "and the whole sky turned red."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Assembled by hand,",
+      "ember-red holo,",
+      "right at real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Stack up two or more",
+      [
+       "and twenty-five percent turns to ash",
+       "and 25% turns to ash"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Your dragon's waiting at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 370263,
+   "music_seed": 341320,
+   "highlight": [
+    "Regidrago",
+    "Assembled by hand",
+    "holo"
+   ],
+   "caption_ig": "Here be dragons: a Regidrago EX Pokémon card that roars 🐉🔥\nRegidrago, the Dragon Orb Pokémon, waits in the ruins of Galar's Crown Tundra.\nHandmade holo full art proxy card at real card size, glowing like dragon fire.\n\nRegieleki or Regidrago: which Crown Tundra titan would you wake? 👇\n\n🐉 Buy 2+ cards, save 25% with code 25OFF\n🛒 Claim your dragon at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regidrago #regidragoex #pokemontcg #customcards #fanartdesignsmx",
+   "caption_fb": "Here be dragons: a Regidrago EX Pokémon card that roars 🐉🔥\nRegidrago, the Dragon Orb Pokémon, waits in the ruins of Galar's Crown Tundra.\nHandmade holo full art proxy card at real card size, glowing like dragon fire.\n\nRegieleki or Regidrago: which Crown Tundra titan would you wake? 👇\n\n🐉 Buy 2+ cards, save 25% with code 25OFF\n🛒 Regidrago EX is ready to roar: https://fanartsdesignsmx.etsy.com/listing/4543731042\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#regidrago #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

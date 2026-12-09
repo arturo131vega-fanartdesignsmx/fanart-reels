@@ -1970,7 +1970,9 @@
   "listing_id": 4560874122,
   "design_label": "Design 2",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -1987,7 +1989,9 @@
   "listing_id": 4560874122,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -2021,7 +2025,9 @@
   "listing_id": 4560874122,
   "design_label": "Design 5",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/460_Abomasnow_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -2038,7 +2044,9 @@
   "listing_id": 4560869318,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/460_Mega_Abomasnow_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -3451,7 +3459,9 @@
   "listing_id": 4553591000,
   "design_label": "Design 1 Mesprit",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/481_Mesprit_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 2,
@@ -5551,7 +5561,9 @@
   "listing_id": 4543731042,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/895_Regidrago_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -6263,7 +6275,9 @@
   "card_name": "Mega Sceptile EX",
   "listing_id": 4609198399,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -6295,7 +6309,9 @@
   "card_name": "Mega Sceptile EX",
   "listing_id": 4609198399,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -6311,7 +6327,9 @@
   "card_name": "Mega Sceptile EX",
   "listing_id": 4609198399,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/254_Mega_Sceptile_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -6391,7 +6409,9 @@
   "card_name": "Sceptile EX",
   "listing_id": 4605347075,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/254_Sceptile_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -13971,15 +13991,18 @@
  },
  "730_primarina_7": {
   "pokemon": "Primarina",
-  "card_name": "Primarina 7",
+  "card_name": "Primarina EX",
   "listing_id": 4628391926,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994602/730_Primarina_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-09"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 4 inliers)",
   "pocket": false,
-  "added": "2026-11-29"
+  "added": "2026-11-29",
+  "design_label": "Primarina 7"
  },
  "730_primarina_8": {
   "pokemon": "Primarina",
