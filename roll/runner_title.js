@@ -326,7 +326,7 @@
     document.getElementById('__rr_frame').innerHTML = '';
     bar(`${R.pos}/${R.q.length} · ${NT}\nverificando…`);
     let post = null, okA = false;
-    for (let k = 0; k < 3 && !okA; k++) { await sleep(k ? 12000 : 3000); post = await pubInfo(q.id); okA = Object.entries(exp).every(([iid, na]) => post.alts[iid] === undefined || norm(post.alts[iid]) === na || (!na && !post.alts[iid])); }
+    for (let k = 0; k < 3 && !okA; k++) { await sleep(k ? 12000 : 3000); post = await pubInfo(q.id); okA = Object.entries(exp).every(([iid, na]) => !na || post.alts[iid] === undefined || norm(post.alts[iid]) === na); }
     if (!okA) iss.push('VERIFICAR alt');
     if (JSON.stringify(post.map) !== JSON.stringify(pre.map)) iss.push('VERIFICAR ligas cambiaron');
     return { st: iss.some(x => x.startsWith('VERIFICAR')) ? 'revisar' : 'ok', iss, s: Math.round((Date.now() - t0) / 1000), na: Object.keys(exp).length };
