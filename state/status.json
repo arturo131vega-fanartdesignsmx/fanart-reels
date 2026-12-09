@@ -6206,10 +6206,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Mega Sceptile EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18107977631039972",
+   "permalink": "https://www.instagram.com/p/DgvLMuclD4T/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127175437449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127175437449530"
+  },
+  "done": "2026-12-09T18:01:50.093530+00:00"
  },
  "2026-12-09-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r2.jpg",
+  "render": {
+   "duration": 18.133333333333333,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 111,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.6,
+    "text": "Shh... Primarina EX is singing tonight,"
+   },
+   {
+    "t0": 3.6,
+    "t1": 5.03,
+    "text": "and every bubble sparkles."
+   },
+   {
+    "t0": 5.33,
+    "t1": 6.72,
+    "text": "Hand-finished with care,"
+   },
+   {
+    "t0": 6.72,
+    "t1": 8.0,
+    "text": "sea-glass holo,"
+   },
+   {
+    "t0": 8.0,
+    "t1": 9.857,
+    "text": "sized just like a real card."
+   },
+   {
+    "t0": 10.117,
+    "t1": 11.537,
+    "text": "Bring home two or more"
+   },
+   {
+    "t0": 11.537,
+    "t1": 13.407,
+    "text": "and 25% drifts away"
+   },
+   {
+    "t0": 13.407,
+    "t1": 14.817,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.117,
+    "t1": 17.118,
+    "text": "Follow the song to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-09T18:03:43.424520+00:00",
+  "render_seconds": 113
  },
  "2026-12-09-c2": {
   "attempts": 0
