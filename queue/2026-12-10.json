@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-10-r1",
+   "type": "reel",
+   "publish_at": "2026-12-10T08:00:00-06:00",
+   "pokemon": "Sigilyph",
+   "listing_id": 4627066863,
+   "design_key": "561-sigilyph-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810172/561_Sigilyph_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Sigilyph EX guarded a lost desert city for ages...",
+      "now it guards your binder."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-trimmed one by one,",
+      "hot-pink holo,",
+      "as big as a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Add two or more",
+      [
+       "and twenty-five percent vanishes into the sand",
+       "and 25% vanishes into the sand"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the glyphs to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 959282,
+   "music_seed": 152224,
+   "highlight": [
+    "Sigilyph",
+    "Hand-trimmed",
+    "holo"
+   ],
+   "caption_ig": "Ancient guardian spotted: a Sigilyph EX Pokémon card 🔮✨\nSigilyph, the Psychic/Flying Avianoid Pokémon, guarded an ancient Unova city.\nHandmade holo full art proxy card at real card size, in hot pink.\n\nUnderrated gem: would Sigilyph get a slot in your binder? 👇\n\n🔮 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the glyphs to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sigilyph #unovapokemon #pokemoncollector #customcards #fanartdesignsmx",
+   "caption_fb": "Ancient guardian spotted: a Sigilyph EX Pokémon card 🔮✨\nSigilyph, the Psychic/Flying Avianoid Pokémon, guarded an ancient Unova city.\nHandmade holo full art proxy card at real card size, in hot pink.\n\nUnderrated gem: would Sigilyph get a slot in your binder? 👇\n\n🔮 Buy 2+ cards, save 25% with code 25OFF\n🛒 Sigilyph EX lands here: https://fanartsdesignsmx.etsy.com/listing/4627066863\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sigilyph #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-10-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-10T12:00:00-06:00",
+   "pokemon": "Rayquaza",
+   "listing_id": null,
+   "design_keys": [
+    "384-mega-rayquaza-3",
+    "384-mega-rayquaza-7",
+    "384-rayquaza-2",
+    "384-rayquaza-3"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/384_Mega_Rayquaza_3.jpg",
+     "alt": "Mega Rayquaza EX Pokémon fan art card with Mega Rayquaza glowing in neon yellow, blue and pink light, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/384_Mega_Rayquaza_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/384_Rayquaza_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/384_Rayquaza_3.jpg"
+     ],
+     "alt": "Mega Rayquaza EX coiled in a starry cosmos, Rayquaza flying above planet Earth and Rayquaza EX in a golden sunburst: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Rayquaza EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Look up: a Mega Rayquaza EX Pokémon card is diving in 🐉\n\nNeon holo full art proxy, handmade at real card size.\nSlide 3: three more Rayquaza, one circling planet Earth 🌍\n\nOzone layer or outer space: where does yours fly? 👇\n\n🌠 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rayquaza #megarayquaza #pokemoncollector #holocards #fanartdesignsmx",
+   "caption_fb": "Look up: a Mega Rayquaza EX Pokémon card is diving in 🐉\n\nNeon holo full art proxy, handmade at real card size.\nSlide 3: three more Rayquaza, one circling planet Earth 🌍\n\nOzone layer or outer space: where does yours fly? 👇\n\n🌠 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=rayquaza\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rayquaza #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-10-r2",
+   "type": "reel",
+   "publish_at": "2026-12-10T14:00:00-06:00",
+   "pokemon": "Umbreon",
+   "listing_id": null,
+   "design_key": "197-umbreon-shiny-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/197_Umbreon_Shiny_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Umbreon EX waited all night for this full moon...",
+      "and its rings just lit up."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-pressed and finished,",
+      "midnight holo glow,",
+      "the same size as a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Choose any two or more",
+      [
+       "and twenty-five percent fades into the night",
+       "and 25% fades into the night"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Moonwalk over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 682951,
+   "music_seed": 973672,
+   "highlight": [
+    "Umbreon",
+    "Hand-pressed",
+    "holo"
+   ],
+   "caption_ig": "Full moon, rings on: an Umbreon EX Pokémon card 🌕🖤\nUmbreon, the Moonlight Pokémon, is the Dark-type Eeveelution whose rings glow at night.\nHandmade holo full art proxy card at real card size, lakeside under the moon.\n\nNight owls, sound off: is Umbreon your top Eeveelution? 👇\n\n🌙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Moonwalk over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#umbreon #eeveelution #pokemonbinder #holocards #fanartdesignsmx",
+   "caption_fb": "Full moon, rings on: an Umbreon EX Pokémon card 🌕🖤\nUmbreon, the Moonlight Pokémon, is the Dark-type Eeveelution whose rings glow at night.\nHandmade holo full art proxy card at real card size, lakeside under the moon.\n\nNight owls, sound off: is Umbreon your top Eeveelution? 👇\n\n🌙 Buy 2+ cards, save 25% with code 25OFF\n🛒 Umbreon after dark, right here: https://fanartsdesignsmx.etsy.com/?search_query=umbreon\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#umbreon #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-10-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-10T18:00:00-06:00",
+   "pokemon": "Lucario",
+   "listing_id": null,
+   "design_keys": [
+    "448-lucario-4",
+    "448-mega-lucario-z-3",
+    "448-lucario-shiny-1",
+    "448-mega-lucario-3"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/448_Lucario_4.jpg",
+     "alt": "Lucario EX Pokémon fan art card with Lucario charging a blue Aura Sphere through crackling sparks, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/448_Mega_Lucario_Z_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/448_Lucario_Shiny_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/448_Mega_Lucario_3.jpg"
+     ],
+     "alt": "Mega Lucario Z EX in a swirling aura vortex, Shiny Lucario EX on a snowy peak and Mega Lucario EX against a fiery red sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Lucario EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Feel that aura? This Lucario EX Pokémon card has it 🔵\n\nA handmade holo full art proxy, cut to real card size.\nSwipe to slide 3 for Mega and Shiny Lucario EX too 👊\n\nClassic, Mega or Shiny: which Lucario wins? 👇\n\n💥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lucario #megalucario #pokemonfanart #customcards #fanartdesignsmx",
+   "caption_fb": "Feel that aura? This Lucario EX Pokémon card has it 🔵\n\nA handmade holo full art proxy, cut to real card size.\nSwipe to slide 3 for Mega and Shiny Lucario EX too 👊\n\nClassic, Mega or Shiny: which Lucario wins? 👇\n\n💥 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=lucario\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lucario #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-10-r3",
+   "type": "reel",
+   "publish_at": "2026-12-10T20:30:00-06:00",
+   "pokemon": "Gyarados",
+   "listing_id": null,
+   "design_key": "130-mega-gyarados-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/130_Mega_Gyarados_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Mega Gyarados EX just turned the sea into a thunderstorm...",
+      "don't stand too close."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-built from scratch,",
+      "storm-blue holo,",
+      "with real card dimensions."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Reel in two or more",
+      [
+       "and twenty-five percent gets swept away",
+       "and 25% gets swept away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Ride the wave to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 999242,
+   "music_seed": 484142,
+   "highlight": [
+    "Mega Gyarados",
+    "Hand-built",
+    "holo"
+   ],
+   "caption_ig": "Storm warning: a Mega Gyarados EX Pokémon card ⚡🌊\nMega Evolution turns Gyarados Water/Dark, and this one rides the lightning.\nHandmade holo full art proxy card at real card size, waves crashing below.\n\nMagikarp to Mega Gyarados: how long did your grind take? 👇\n\n🌊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Brave the waves to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gyarados #megagyarados #pokemontcg #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "Storm warning: a Mega Gyarados EX Pokémon card ⚡🌊\nMega Evolution turns Gyarados Water/Dark, and this one rides the lightning.\nHandmade holo full art proxy card at real card size, waves crashing below.\n\nMagikarp to Mega Gyarados: how long did your grind take? 👇\n\n🌊 Buy 2+ cards, save 25% with code 25OFF\n🛒 Every Gyarados in the shop, one tap: https://fanartsdesignsmx.etsy.com/?search_query=gyarados\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gyarados #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

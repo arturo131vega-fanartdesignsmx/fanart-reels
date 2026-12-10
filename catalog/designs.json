@@ -1398,7 +1398,9 @@
   "pokemon": "Umbreon",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/197_Umbreon_Shiny_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -2688,7 +2690,9 @@
   "card_name": "Mega Gyarados EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/130_Mega_Gyarados_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4473,7 +4477,9 @@
   "card_name": "Mega Rayquaza EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/384_Mega_Rayquaza_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -4541,7 +4547,9 @@
   "card_name": "Mega Rayquaza EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/384_Mega_Rayquaza_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -4639,7 +4647,9 @@
   "card_name": "Rayquaza",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/384_Rayquaza_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 251,
@@ -4655,7 +4665,9 @@
   "card_name": "Rayquaza EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/384_Rayquaza_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4753,7 +4765,9 @@
   "card_name": "Lucario EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/448_Lucario_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4785,7 +4799,9 @@
   "card_name": "Shiny Lucario EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/448_Lucario_Shiny_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -4849,7 +4865,9 @@
   "card_name": "Mega Lucario EX",
   "listing_id": 4609202631,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/448_Mega_Lucario_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -4980,7 +4998,9 @@
   "card_name": "Mega Lucario Z EX",
   "listing_id": 4543708601,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/448_Mega_Lucario_Z_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 33,
@@ -11605,7 +11625,9 @@
   "card_name": "Sigilyph 3",
   "listing_id": 4627066863,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810172/561_Sigilyph_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-10"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
