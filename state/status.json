@@ -6320,9 +6320,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Abomasnow EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18470911171191814",
+   "permalink": "https://www.instagram.com/p/Dgv0WFnDNcL/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127239337449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127239337449530"
+  },
+  "done": "2026-12-10T00:01:22.243519+00:00"
  },
  "2026-12-09-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-09_2026-12-09-r3.jpg",
+  "render": {
+   "duration": 17.633333333333333,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.37,
+    "text": "Regidrago EX just opened its dragon jaws..."
+   },
+   {
+    "t0": 3.37,
+    "t1": 5.042,
+    "text": "and the whole sky turned red."
+   },
+   {
+    "t0": 5.342,
+    "t1": 6.522,
+    "text": "Assembled by hand,"
+   },
+   {
+    "t0": 6.522,
+    "t1": 7.662,
+    "text": "ember-red holo,"
+   },
+   {
+    "t0": 7.662,
+    "t1": 9.194,
+    "text": "right at real card size."
+   },
+   {
+    "t0": 9.454,
+    "t1": 10.774,
+    "text": "Stack up two or more"
+   },
+   {
+    "t0": 10.774,
+    "t1": 12.714,
+    "text": "and 25% turns to ash"
+   },
+   {
+    "t0": 12.714,
+    "t1": 14.096,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.396,
+    "t1": 16.628,
+    "text": "Your dragon's waiting at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-10T00:03:23.707358+00:00",
+  "render_seconds": 121
  }
 }
