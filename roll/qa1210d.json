@@ -1,0 +1,50 @@
+[
+ {
+  "id": 4637103614,
+  "d": 0,
+  "t": "Dragapult EX Pokemon Proxy Card incl. Shiny – Custom Handmade Fan Art Card",
+  "keep": [
+   9065071325,
+   9065071667,
+   9017240634,
+   9065072261,
+   9065072547,
+   9065072839,
+   9017242022
+  ],
+  "del": [],
+  "how": 9065073735,
+  "sfx": {
+   "9065071325": "all 6 designs",
+   "9065071667": "Design 1",
+   "9017240634": "Design 2",
+   "9065072261": "Design 3",
+   "9065072547": "Design 4 Shiny",
+   "9065072839": "Design 5",
+   "9017242022": "Design 6"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ },
+ {
+  "id": 4637103995,
+  "d": 0,
+  "t": "Tera Dragapult EX Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9017243264,
+   9065074747,
+   9017243742
+  ],
+  "del": [],
+  "how": 9065075189,
+  "sfx": {
+   "9017243264": "both designs",
+   "9065074747": "Design 1",
+   "9017243742": "Design 2"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61589804
+ }
+]
