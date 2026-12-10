@@ -6415,5 +6415,93 @@
    "permalink": "https://www.facebook.com/reel/2644534709364492/"
   },
   "done": "2026-12-10T02:35:35.069628+00:00"
+ },
+ "2026-12-10-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r1.jpg",
+  "render": {
+   "duration": 19.633333333333333,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 115,
+    "root": 60,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.09,
+    "text": "Sigilyph EX guarded a lost desert city for ages..."
+   },
+   {
+    "t0": 4.09,
+    "t1": 5.711,
+    "text": "now it guards your binder."
+   },
+   {
+    "t0": 6.011,
+    "t1": 7.501,
+    "text": "Hand-trimmed one by one,"
+   },
+   {
+    "t0": 7.501,
+    "t1": 8.761,
+    "text": "hot-pink holo,"
+   },
+   {
+    "t0": 8.761,
+    "t1": 10.413,
+    "text": "as big as a real card."
+   },
+   {
+    "t0": 10.673,
+    "t1": 11.843,
+    "text": "Add two or more"
+   },
+   {
+    "t0": 11.843,
+    "t1": 14.413,
+    "text": "and 25% vanishes into the sand"
+   },
+   {
+    "t0": 14.413,
+    "t1": 16.066,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 16.366,
+    "t1": 18.621,
+    "text": "Follow the glyphs to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-10T11:28:17.677638+00:00",
+  "render_seconds": 110
+ },
+ "2026-12-10-c1": {
+  "attempts": 0
+ },
+ "2026-12-10-r2": {
+  "attempts": 0
+ },
+ "2026-12-10-c2": {
+  "attempts": 0
+ },
+ "2026-12-10-r3": {
+  "attempts": 0
  }
 }
