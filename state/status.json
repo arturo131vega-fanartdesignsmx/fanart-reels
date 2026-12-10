@@ -6502,10 +6502,109 @@
   "done": "2026-12-10T14:01:10.429444+00:00"
  },
  "2026-12-10-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-c1_slide1.jpg",
+    "alt": "Mega Rayquaza EX Pokémon fan art card with Mega Rayquaza glowing in neon yellow, blue and pink light, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-c1_slide3.jpg",
+    "alt": "Mega Rayquaza EX coiled in a starry cosmos, Rayquaza flying above planet Earth and Rayquaza EX in a golden sunburst: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Mega Rayquaza EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18082826507417415",
+   "permalink": "https://www.instagram.com/p/DgxwAskARzN/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127487257449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127487257449530"
+  },
+  "done": "2026-12-10T18:01:59.005902+00:00"
  },
  "2026-12-10-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r2.jpg",
+  "render": {
+   "duration": 18.2,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 124,
+    "root": 61,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.23,
+    "text": "Umbreon EX waited all night for this full moon..."
+   },
+   {
+    "t0": 3.23,
+    "t1": 4.661,
+    "text": "and its rings just lit up."
+   },
+   {
+    "t0": 4.961,
+    "t1": 6.381,
+    "text": "Hand-pressed and finished,"
+   },
+   {
+    "t0": 6.381,
+    "t1": 7.811,
+    "text": "midnight holo glow,"
+   },
+   {
+    "t0": 7.811,
+    "t1": 9.6,
+    "text": "the same size as a real card."
+   },
+   {
+    "t0": 9.86,
+    "t1": 11.18,
+    "text": "Choose any two or more"
+   },
+   {
+    "t0": 11.18,
+    "t1": 13.42,
+    "text": "and 25% fades into the night"
+   },
+   {
+    "t0": 13.42,
+    "t1": 14.889,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.189,
+    "t1": 17.175,
+    "text": "Moonwalk over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-10T18:04:05.343178+00:00",
+  "render_seconds": 126
  },
  "2026-12-10-c2": {
   "attempts": 0
