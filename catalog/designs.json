@@ -321,7 +321,9 @@
   "listing_id": 4560874458,
   "image": "https://i.etsystatic.com/66814655/r/il/d92bbb/8860370094/il_fullxfull.8860370094_reci.jpg",
   "verdict": "approved",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "reason": "Fan-made Mega, artwork not official",
   "pocket": false,
   "own": false,
@@ -329,7 +331,8 @@
    "printed_max": 0,
    "pocket_max": 0
   },
-  "own_note": "Not confirmed as Arturo's own design: never claim authorship (19-nov-2026)"
+  "own_note": "Not confirmed as Arturo's own design: never claim authorship (19-nov-2026)",
+  "card_name": "Mega Ninetales EX"
  },
  "4560874458-2": {
   "pokemon": "Ninetales",
@@ -2132,7 +2135,9 @@
   "card_name": "Mega Ninetales EX",
   "listing_id": 4560874458,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/38_Mega_Ninetales_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 0,
@@ -5673,7 +5678,9 @@
   "listing_id": 4605351343,
   "design_label": "Design 4 Shiny",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_Shiny_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -5709,7 +5716,9 @@
   "listing_id": 4605351343,
   "design_label": "Design 6",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -5726,7 +5735,9 @@
   "listing_id": 4543730964,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -5762,7 +5773,9 @@
   "listing_id": 4543730964,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_6.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 139,
@@ -8338,7 +8351,9 @@
   "card_name": "Mega Mewtwo X EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/150_Mega_Mewtwo_X.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -8470,7 +8485,9 @@
   "card_name": "Mega Mewtwo Y EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/150_Mega_Mewtwo_Y_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -8582,7 +8599,9 @@
   "card_name": "Team Rocket's Mewtwo EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/150_Mewtwo_15.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -8726,7 +8745,9 @@
   "card_name": "Mewtwo EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/150_Mewtwo_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -9395,10 +9416,12 @@
  },
  "936-armarouge-4": {
   "pokemon": "Armarouge",
-  "card_name": "Armarouge",
+  "card_name": "Armarouge EX",
   "listing_id": 4606615641,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641777/936_Armarouge_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -10400,10 +10423,12 @@
  },
  "990-iron-treads-3": {
   "pokemon": "Iron Treads",
-  "card_name": "Iron Treads",
+  "card_name": "Iron Treads EX",
   "listing_id": 4625726207,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641853/990_Iron_Treads_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-11"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,

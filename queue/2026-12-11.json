@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-11-r1",
+   "type": "reel",
+   "publish_at": "2026-12-11T08:00:00-06:00",
+   "pokemon": "Ninetales",
+   "listing_id": 4560874458,
+   "design_key": "4560874458-1",
+   "card_image": "https://i.etsystatic.com/66814655/r/il/d92bbb/8860370094/il_fullxfull.8860370094_reci.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Mega Ninetales EX is a Mega you'll never pull from a booster pack...",
+      "and it knows it."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Every edge trimmed by hand,",
+      "violet foxfire holo,",
+      "the same footprint as a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Bag two or more",
+      [
+       "and twenty-five percent goes up in foxfire",
+       "and 25% goes up in foxfire"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "All nine tails point to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 866023,
+   "music_seed": 809525,
+   "highlight": [
+    "Mega Ninetales",
+    "trimmed",
+    "holo"
+   ],
+   "caption_ig": "Violet fire in every tail: a Mega Ninetales EX Pokémon card 🦊🔥\nMega Ninetales is a fan-made Mega Evolution of Kanto's nine-tailed fox.\nHandmade holo full art proxy card at real card size, prayer beads and all.\n\nIf Ninetales ever got a real Mega, should it look like this? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 All nine tails point to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ninetales #meganinetales #fakemon #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "Violet fire in every tail: a Mega Ninetales EX Pokémon card 🦊🔥\nMega Ninetales is a fan-made Mega Evolution of Kanto's nine-tailed fox.\nHandmade holo full art proxy card at real card size, prayer beads and all.\n\nIf Ninetales ever got a real Mega, should it look like this? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Mega Ninetales EX is here: https://fanartsdesignsmx.etsy.com/listing/4560874458\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ninetales #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-11-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-11T12:00:00-06:00",
+   "pokemon": "Giratina",
+   "listing_id": null,
+   "design_keys": [
+    "487-giratina-3",
+    "487-giratina-shiny-1",
+    "487-giratina-7",
+    "487-giratina-6"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_3.jpg",
+     "alt": "Giratina EX Pokémon fan art card with golden-crested Origin Forme Giratina in a purple starburst, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_Shiny_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_6.jpg"
+     ],
+     "alt": "Shiny Giratina EX under a full moon in a mosaic sky, Origin Forme Giratina over a shattered blue sky and Giratina charging through a lightning storm: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Giratina EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Out of the Distortion World: a Giratina EX Pokémon card 🌀\n\nPocket-only card, now a handmade holo full art proxy.\nReal card size. Slide 3 hides three more Giratina 👀\n\nAltered or Origin Forme: which one rules your binder? 👇\n\n🌌 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#giratina #shinygiratina #tcgpocket #holocards #fanartdesignsmx",
+   "caption_fb": "Out of the Distortion World: a Giratina EX Pokémon card 🌀\n\nPocket-only card, now a handmade holo full art proxy.\nReal card size. Slide 3 hides three more Giratina 👀\n\nAltered or Origin Forme: which one rules your binder? 👇\n\n🌌 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=giratina\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#giratina #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-11-r2",
+   "type": "reel",
+   "publish_at": "2026-12-11T14:00:00-06:00",
+   "pokemon": "Iron Treads",
+   "listing_id": 4625726207,
+   "design_key": "990-iron-treads-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641853/990_Iron_Treads_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Iron Treads EX just rolled in from the far future...",
+      "and it doesn't do brakes."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Made by hand, edge to edge,",
+      "cosmic holo shimmer,",
+      "cut to real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Load up two or more",
+      [
+       "and twenty-five percent rolls right off",
+       "and 25% rolls right off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Full speed ahead to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 731450,
+   "music_seed": 820924,
+   "highlight": [
+    "Iron Treads",
+    "Made by hand",
+    "holo"
+   ],
+   "caption_ig": "Rolling in from the future: an Iron Treads EX Pokémon card ⚙️🌌\nIron Treads is a Ground/Steel Paradox Pokémon, a futuristic twist on Donphan.\nHandmade holo full art proxy card at real card size, racing past a galaxy.\n\nTeam Future or Team Ancient: which Paradox crew are you on? 👇\n\n🌌 Buy 2+ cards, save 25% with code 25OFF\n🛒 Full speed ahead to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#irontreads #paradoxpokemon #pokemoncollector #customcards #fanartdesignsmx",
+   "caption_fb": "Rolling in from the future: an Iron Treads EX Pokémon card ⚙️🌌\nIron Treads is a Ground/Steel Paradox Pokémon, a futuristic twist on Donphan.\nHandmade holo full art proxy card at real card size, racing past a galaxy.\n\nTeam Future or Team Ancient: which Paradox crew are you on? 👇\n\n🌌 Buy 2+ cards, save 25% with code 25OFF\n🛒 Iron Treads EX, right here: https://fanartsdesignsmx.etsy.com/listing/4625726207\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#irontreads #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-11-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-11T18:00:00-06:00",
+   "pokemon": "Mewtwo",
+   "listing_id": null,
+   "design_keys": [
+    "150-mega-mewtwo-x",
+    "150-mewtwo-4",
+    "150-mewtwo-15",
+    "150-mega-mewtwo-y-4"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/150_Mega_Mewtwo_X.jpg",
+     "alt": "Mega Mewtwo X EX Pokémon fan art card with Mega Mewtwo X charging a fiery orb on a neon rainbow grid, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/150_Mewtwo_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/150_Mewtwo_15.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/150_Mega_Mewtwo_Y_4.jpg"
+     ],
+     "alt": "Mewtwo EX in a purple psychic storm, Team Rocket's Mewtwo EX in front of a giant red R and Mega Mewtwo Y EX in a pink psychic swirl: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Mewtwo X EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Built in a lab, unleashed in Mega: a Mega Mewtwo X EX Pokémon card 🧬\n\nRainbow holo full art proxy, handmade at real card size.\nSlide 3: Mewtwo EX, Team Rocket's and Mega Y 🔮\n\nWhich Mewtwo would you pull first? 👇\n\n💜 Buy 2+ cards, save 25% with code 25OFF\n🛒 Link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mewtwo #megamewtwox #pokemoncollector #holocards #fanartdesignsmx",
+   "caption_fb": "Built in a lab, unleashed in Mega: a Mega Mewtwo X EX Pokémon card 🧬\n\nRainbow holo full art proxy, handmade at real card size.\nSlide 3: Mewtwo EX, Team Rocket's and Mega Y 🔮\n\nWhich Mewtwo would you pull first? 👇\n\n💜 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=mewtwo\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mewtwo #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-11-r3",
+   "type": "reel",
+   "publish_at": "2026-12-11T20:30:00-06:00",
+   "pokemon": "Armarouge",
+   "listing_id": 4606615641,
+   "design_key": "936-armarouge-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641777/936_Armarouge_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Armarouge EX just locked on with both arm cannons...",
+      "so you'd better take cover."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-polished at every edge,",
+      "molten-gold holo,",
+      "real-card size and sleeve-ready."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Arm yourself with two or more",
+      [
+       "and twenty-five percent blasts away",
+       "and 25% blasts away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Aim straight for the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 378698,
+   "music_seed": 114661,
+   "highlight": [
+    "Armarouge",
+    "Hand-polished",
+    "holo"
+   ],
+   "caption_ig": "Arm cannons locked on: an Armarouge EX Pokémon card 🔥🛡️\nArmarouge is the Fire/Psychic Fire Warrior Pokémon from Paldea, armored in gold.\nHandmade holo full art proxy card at real card size, wrapped in a flame vortex.\n\nArmarouge or Ceruledge: whose side are you on? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Aim straight for the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#armarouge #armarougeex #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Arm cannons locked on: an Armarouge EX Pokémon card 🔥🛡️\nArmarouge is the Fire/Psychic Fire Warrior Pokémon from Paldea, armored in gold.\nHandmade holo full art proxy card at real card size, wrapped in a flame vortex.\n\nArmarouge or Ceruledge: whose side are you on? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Armarouge EX lives here: https://fanartsdesignsmx.etsy.com/listing/4606615641\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#armarouge #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
