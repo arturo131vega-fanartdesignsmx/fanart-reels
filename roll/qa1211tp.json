@@ -1,0 +1,50 @@
+[
+ {
+  "id": 4637619806,
+  "d": 0,
+  "t": "Terapagos EX Pokemon Proxy Card incl. Shiny – Handmade Fan Art Card, Custom Holo",
+  "keep": [
+   9068782423,
+   9020953448,
+   9020953528,
+   9020953576,
+   9068782765,
+   9020953782
+  ],
+  "del": [],
+  "how": 9068782995,
+  "sfx": {
+   "9068782423": "all 5 designs",
+   "9020953448": "Design 1",
+   "9020953528": "Design 2",
+   "9020953576": "Design 3",
+   "9068782765": "Design 4 Shiny",
+   "9020953782": "Design 5"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61604449
+ },
+ {
+  "id": 4637620681,
+  "d": 0,
+  "t": "Tera Terapagos EX Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9068783191,
+   9068783315,
+   9068783405,
+   9020954564
+  ],
+  "del": [],
+  "how": 9020954676,
+  "sfx": {
+   "9068783191": "all 3 designs",
+   "9068783315": "Design 1",
+   "9068783405": "Design 2",
+   "9020954564": "Design 3"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61604449
+ }
+]
