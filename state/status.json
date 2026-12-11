@@ -6633,9 +6633,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Lucario EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18000583572080980",
+   "permalink": "https://www.instagram.com/p/DgyZHv0ju7z/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127510669449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127510669449530"
+  },
+  "done": "2026-12-11T00:01:10.118739+00:00"
  },
  "2026-12-10-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-10_2026-12-10-r3.jpg",
+  "render": {
+   "duration": 18.1,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 104,
+    "root": 55,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.21,
+    "text": "Mega Gyarados EX just turned the sea into a thunderstorm..."
+   },
+   {
+    "t0": 4.21,
+    "t1": 5.678,
+    "text": "don't stand too close."
+   },
+   {
+    "t0": 5.978,
+    "t1": 7.248,
+    "text": "Hand-built from scratch,"
+   },
+   {
+    "t0": 7.248,
+    "t1": 8.288,
+    "text": "storm-blue holo,"
+   },
+   {
+    "t0": 8.288,
+    "t1": 9.821,
+    "text": "with real card dimensions."
+   },
+   {
+    "t0": 10.081,
+    "t1": 11.451,
+    "text": "Reel in two or more"
+   },
+   {
+    "t0": 11.451,
+    "t1": 13.101,
+    "text": "and 25% gets swept away"
+   },
+   {
+    "t0": 13.101,
+    "t1": 15.012,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.312,
+    "t1": 17.095,
+    "text": "Ride the wave to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-11T00:03:14.074873+00:00",
+  "render_seconds": 124
  }
 }
