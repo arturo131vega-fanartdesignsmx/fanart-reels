@@ -1,0 +1,76 @@
+[
+ {
+  "id": 4609208743,
+  "d": 0,
+  "t": "Baxcalibur EX Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9019906034,
+   9019906226,
+   9067735689,
+   9019906522,
+   9019906666,
+   9019906788,
+   9067736141
+  ],
+  "del": [
+   8836054728,
+   8905765464,
+   8953542645
+  ],
+  "how": 8953542493,
+  "sfx": {
+   "9019906034": "all 6 designs",
+   "9019906226": "Design 1",
+   "9067735689": "Design 2",
+   "9019906522": "Design 3",
+   "9019906666": "Design 4",
+   "9019906788": "Design 5",
+   "9067736141": "Design 6"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61604449
+ },
+ {
+  "id": 4637484041,
+  "d": 0,
+  "t": "Mega Baxcalibur EX Pokemon Proxy Card – Handmade Fan Art Card, Custom Holo Full Art",
+  "keep": [
+   9067739425,
+   9019910392,
+   9067739649
+  ],
+  "del": [],
+  "how": 9019910574,
+  "sfx": {
+   "9067739425": "both designs",
+   "9019910392": "Design 1",
+   "9067739649": "Design 2"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61680795
+ },
+ {
+  "id": 4637483618,
+  "d": 0,
+  "t": "Baxcalibur EX, Frigibax & Arctibax Pokemon Proxy Card Bundle – Custom Handmade Fan Art Cards",
+  "keep": [
+   9067743141,
+   9067743293,
+   9067743399,
+   9019914378
+  ],
+  "del": [],
+  "how": 9067743597,
+  "sfx": {
+   "9067743141": "bundle or individual cards",
+   "9067743293": "Design 1 Baxcalibur EX",
+   "9067743399": "Design 2 Frigibax",
+   "9019914378": "Design 3 Arctibax"
+  },
+  "chg": [],
+  "hc": 0,
+  "sec": 61510525
+ }
+]
