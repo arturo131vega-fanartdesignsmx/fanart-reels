@@ -6728,5 +6728,93 @@
    "permalink": "https://www.facebook.com/reel/1503166861909213/"
   },
   "done": "2026-12-11T02:31:08.099768+00:00"
+ },
+ "2026-12-11-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-11_2026-12-11-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-11_2026-12-11-r1.jpg",
+  "render": {
+   "duration": 20.433333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 107,
+    "root": 56,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.52,
+    "text": "Mega Ninetales EX is a Mega you'll never pull from a booster pack..."
+   },
+   {
+    "t0": 4.52,
+    "t1": 5.327,
+    "text": "and it knows it."
+   },
+   {
+    "t0": 5.627,
+    "t1": 7.377,
+    "text": "Every edge trimmed by hand,"
+   },
+   {
+    "t0": 7.377,
+    "t1": 9.327,
+    "text": "violet foxfire holo,"
+   },
+   {
+    "t0": 9.327,
+    "t1": 11.303,
+    "text": "the same footprint as a real card."
+   },
+   {
+    "t0": 11.563,
+    "t1": 12.693,
+    "text": "Bag two or more"
+   },
+   {
+    "t0": 12.693,
+    "t1": 15.003,
+    "text": "and 25% goes up in foxfire"
+   },
+   {
+    "t0": 15.003,
+    "t1": 16.741,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 17.041,
+    "t1": 19.407,
+    "text": "All nine tails point to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-11T12:05:08.668542+00:00",
+  "render_seconds": 143
+ },
+ "2026-12-11-c1": {
+  "attempts": 0
+ },
+ "2026-12-11-r2": {
+  "attempts": 0
+ },
+ "2026-12-11-c2": {
+  "attempts": 0
+ },
+ "2026-12-11-r3": {
+  "attempts": 0
  }
 }
