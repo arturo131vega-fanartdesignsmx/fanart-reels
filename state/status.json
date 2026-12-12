@@ -7041,5 +7041,93 @@
    "permalink": "https://www.facebook.com/reel/2038407153796617/"
   },
   "done": "2026-12-12T02:31:14.818527+00:00"
+ },
+ "2026-12-12-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r1.jpg",
+  "render": {
+   "duration": 20.233333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 123,
+    "root": 62,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.01,
+    "text": "Mega Dragonite EX made it out of TCG Pocket..."
+   },
+   {
+    "t0": 4.01,
+    "t1": 5.715,
+    "text": "and landed right in your hand."
+   },
+   {
+    "t0": 6.015,
+    "t1": 8.115,
+    "text": "Shaped by hand, corner to corner,"
+   },
+   {
+    "t0": 8.115,
+    "t1": 9.555,
+    "text": "ocean-blue holo sparkle,"
+   },
+   {
+    "t0": 9.555,
+    "t1": 11.678,
+    "text": "a true match for any real card."
+   },
+   {
+    "t0": 11.938,
+    "t1": 13.468,
+    "text": "Fly home with two or more"
+   },
+   {
+    "t0": 13.468,
+    "t1": 16.078,
+    "text": "and 25% flies off the total"
+   },
+   {
+    "t0": 16.078,
+    "t1": 17.519,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 17.819,
+    "t1": 19.228,
+    "text": "Glide to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-12T11:57:01.293368+00:00",
+  "render_seconds": 139
+ },
+ "2026-12-12-c1": {
+  "attempts": 0
+ },
+ "2026-12-12-r2": {
+  "attempts": 0
+ },
+ "2026-12-12-c2": {
+  "attempts": 0
+ },
+ "2026-12-12-r3": {
+  "attempts": 0
  }
 }
