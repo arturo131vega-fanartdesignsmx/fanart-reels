@@ -7145,10 +7145,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Tyranitar EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17955076023054279",
+   "permalink": "https://www.instagram.com/p/Dg25hE-ETLP/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127971349449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127971349449530"
+  },
+  "done": "2026-12-12T18:01:17.415051+00:00"
  },
  "2026-12-12-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r2.jpg",
+  "render": {
+   "duration": 18.233333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 112,
+    "root": 56,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.45,
+    "text": "Meet Bellsprout, swaying through a jungle of flowers..."
+   },
+   {
+    "t0": 3.45,
+    "t1": 4.779,
+    "text": "and stealing the whole show."
+   },
+   {
+    "t0": 5.079,
+    "t1": 6.269,
+    "text": "Hand-cut with care,"
+   },
+   {
+    "t0": 6.269,
+    "t1": 7.629,
+    "text": "leafy holo glow,"
+   },
+   {
+    "t0": 7.629,
+    "t1": 9.864,
+    "text": "same size as the cards you already own."
+   },
+   {
+    "t0": 10.124,
+    "t1": 11.894,
+    "text": "Plant two or more in your cart"
+   },
+   {
+    "t0": 11.894,
+    "t1": 13.394,
+    "text": "and 25% gets pruned"
+   },
+   {
+    "t0": 13.394,
+    "t1": 15.149,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.449,
+    "t1": 17.213,
+    "text": "Sprout over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-12T18:03:23.349913+00:00",
+  "render_seconds": 126
  },
  "2026-12-12-c2": {
   "attempts": 0
