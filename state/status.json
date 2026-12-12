@@ -6946,9 +6946,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Mega Mewtwo X EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18135726604809123",
+   "permalink": "https://www.instagram.com/p/Dg0-AycDxcT/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122127837813449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122127837813449530"
+  },
+  "done": "2026-12-12T00:02:01.631647+00:00"
  },
  "2026-12-11-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-11_2026-12-11-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-11_2026-12-11-r3.jpg",
+  "render": {
+   "duration": 18.5,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 127,
+    "root": 60,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.53,
+    "text": "Armarouge EX just locked on with both arm cannons..."
+   },
+   {
+    "t0": 3.53,
+    "t1": 4.913,
+    "text": "so you'd better take cover."
+   },
+   {
+    "t0": 5.213,
+    "t1": 6.883,
+    "text": "Hand-polished at every edge,"
+   },
+   {
+    "t0": 6.883,
+    "t1": 8.133,
+    "text": "molten-gold holo,"
+   },
+   {
+    "t0": 8.133,
+    "t1": 9.955,
+    "text": "real-card size and sleeve-ready."
+   },
+   {
+    "t0": 10.215,
+    "t1": 11.815,
+    "text": "Arm yourself with two or more"
+   },
+   {
+    "t0": 11.815,
+    "t1": 14.005,
+    "text": "and 25% blasts away"
+   },
+   {
+    "t0": 14.005,
+    "t1": 15.412,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.712,
+    "t1": 17.467,
+    "text": "Aim straight for the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-12T00:04:14.463073+00:00",
+  "render_seconds": 133
  }
 }
