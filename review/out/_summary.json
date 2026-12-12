@@ -1,122 +1,34 @@
 {
- "908-meowscarada-1": {
-  "name": "908_Meowscarada_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A2b-073",
-   "lang": "en",
-   "name": "Meowscarada",
-   "pocket": true,
-   "inliers": 160,
-   "set": "Shining Revelry",
-   "illustrator": "danciao",
-   "hp": 140,
-   "attacks": [
-    "Fighting Claws"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 15,
-   "ja": 8
-  }
- },
- "908-meowscarada-2": {
-  "name": "908_Meowscarada_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV9-012",
-   "lang": "ja",
-   "name": "マスカーニャ",
-   "pocket": false,
-   "inliers": 129,
-   "set": "バトルパートナーズ",
-   "illustrator": "kodama",
-   "hp": 160,
-   "attacks": [
-    "ライジングブルーム"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 15,
-   "ja": 8
-  }
- },
- "908-meowscarada-3": {
-  "name": "908_Meowscarada_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "svp-078",
-   "lang": "en",
-   "name": "Meowscarada ex",
-   "pocket": false,
-   "inliers": 27,
-   "set": "SVP Black Star Promos",
-   "illustrator": "5ban Graphics",
-   "hp": 310,
-   "attacks": [
-    "Scratching Nails"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 15,
-   "ja": 8
-  }
- },
- "908-meowscarada-4": {
-  "name": "908_Meowscarada_4",
+ "970-mega-glimmora-1": {
+  "name": "970_Mega_Glimmora_1",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "SV4a-014",
+   "id": "SV6-063",
    "lang": "ja",
-   "name": "マスカーニャex",
+   "name": "キラフロル",
    "pocket": false,
-   "inliers": 5
+   "inliers": 2
   },
-  "official_cards_checked": 18,
+  "official_cards_checked": 13,
   "lookup": {
-   "en": 15,
-   "ja": 8
+   "en": 6,
+   "ja": 7
   }
  },
- "908-meowscarada-5": {
-  "name": "908_Meowscarada_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV1a-096",
-   "lang": "ja",
-   "name": "マスカーニャex",
-   "pocket": false,
-   "inliers": 96,
-   "set": "トリプレットビート",
-   "illustrator": "Kouki Saitou",
-   "hp": 310,
-   "attacks": [
-    "スクラッチネイル"
-   ]
-  },
-  "official_cards_checked": 18,
-  "lookup": {
-   "en": 15,
-   "ja": 8
-  }
- },
- "908-meowscarada-shiny-1": {
-  "name": "908_Meowscarada_Shiny_1",
+ "970-mega-glimmora-2": {
+  "name": "970_Mega_Glimmora_2",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "svp-033",
+   "id": "sv06-109",
    "lang": "en",
-   "name": "Meowscarada ex",
+   "name": "Glimmora",
    "pocket": false,
-   "inliers": 5
+   "inliers": 4
   },
-  "official_cards_checked": 18,
+  "official_cards_checked": 13,
   "lookup": {
-   "en": 15,
-   "ja": 8
+   "en": 6,
+   "ja": 7
   }
  }
 }
