@@ -7128,7 +7128,24 @@
   "done": "2026-12-12T14:01:33.924547+00:00"
  },
  "2026-12-12-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-c1_slide1.jpg",
+    "alt": "Tyranitar EX Pokémon fan art card with Tyranitar roaring through lightning and flying rocks in a desert canyon, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-c1_slide3.jpg",
+    "alt": "Mega Tyranitar EX in a storm of golden boulders, Mega Tyranitar EX roaring in a neon pink and cyan sky and Tyranitar EX over molten lava: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Tyranitar EX from Fanart Designs MX"
+   }
+  ]
  },
  "2026-12-12-r2": {
   "attempts": 0
