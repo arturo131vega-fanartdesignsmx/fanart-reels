@@ -7458,10 +7458,92 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Dragapult EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "18126464011942846",
+   "permalink": "https://www.instagram.com/p/Dg5eWrVAIZl/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122128184589449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122128184589449530"
+  },
+  "done": "2026-12-13T18:01:40.001880+00:00"
  },
  "2026-12-13-r2": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r2.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r2.jpg",
+  "render": {
+   "duration": 18.333333333333332,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 105,
+    "root": 60,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.57,
+    "text": "Arcanine EX just raced across a blazing meadow..."
+   },
+   {
+    "t0": 3.57,
+    "t1": 5.572,
+    "text": "and left a trail of sparks behind."
+   },
+   {
+    "t0": 5.872,
+    "t1": 7.262,
+    "text": "Hand-trimmed and polished,"
+   },
+   {
+    "t0": 7.262,
+    "t1": 8.702,
+    "text": "fiery holo glow,"
+   },
+   {
+    "t0": 8.702,
+    "t1": 10.775,
+    "text": "a perfect fit next to your real cards."
+   },
+   {
+    "t0": 11.035,
+    "t1": 12.175,
+    "text": "Fetch two or more"
+   },
+   {
+    "t0": 12.175,
+    "t1": 13.915,
+    "text": "and 25% runs off"
+   },
+   {
+    "t0": 13.915,
+    "t1": 15.328,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.628,
+    "t1": 17.314,
+    "text": "Race you to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-13T18:03:49.052566+00:00",
+  "render_seconds": 129
  },
  "2026-12-13-c2": {
   "attempts": 0
