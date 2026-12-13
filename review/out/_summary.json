@@ -1,34 +1,165 @@
 {
- "970-mega-glimmora-1": {
-  "name": "970_Mega_Glimmora_1",
+ "887-dragapult-1": {
+  "name": "887_Dragapult_1",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "SV6-063",
-   "lang": "ja",
-   "name": "キラフロル",
-   "pocket": false,
-   "inliers": 2
-  },
-  "official_cards_checked": 13,
-  "lookup": {
-   "en": 6,
-   "ja": 7
-  }
- },
- "970-mega-glimmora-2": {
-  "name": "970_Mega_Glimmora_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sv06-109",
+   "id": "me02.5-160",
    "lang": "en",
-   "name": "Glimmora",
+   "name": "Dragapult ex",
    "pocket": false,
    "inliers": 4
   },
-  "official_cards_checked": 13,
+  "official_cards_checked": 20,
   "lookup": {
-   "en": 6,
-   "ja": 7
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-2": {
+  "name": "887_Dragapult_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sv08.5-165",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-3": {
+  "name": "887_Dragapult_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh2-183",
+   "lang": "en",
+   "name": "Dragapult V",
+   "pocket": false,
+   "inliers": 43,
+   "set": "Rebel Clash",
+   "illustrator": "aky CG Works",
+   "hp": 210,
+   "attacks": [
+    "Bite",
+    "Jet Assault"
+   ]
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-4": {
+  "name": "887_Dragapult_4",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh12-089",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 93,
+   "set": "Silver Tempest",
+   "illustrator": "Teeziro",
+   "hp": 150,
+   "attacks": [
+    "Dragon Launcher",
+    "Spooky Shot"
+   ]
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-5": {
+  "name": "887_Dragapult_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "swsh8-130",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 231,
+   "set": "Fusion Strike",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 150,
+   "attacks": [
+    "Fusion Strike Assault",
+    "Speed Attack"
+   ]
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-shiny-1": {
+  "name": "887_Dragapult_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh2-93",
+   "lang": "en",
+   "name": "Dragapult VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-tera-1": {
+  "name": "887_Dragapult_Tera_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv08.5-165",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 148,
+   "set": "Prismatic Evolutions",
+   "illustrator": "Jerky",
+   "hp": 320,
+   "attacks": [
+    "Jet Headbutt",
+    "Phantom Dive"
+   ]
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
+  }
+ },
+ "887-dragapult-tera-2": {
+  "name": "887_Dragapult_Tera_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv06-200",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 112,
+   "set": "Twilight Masquerade",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "Jet Headbutt",
+    "Phantom Dive"
+   ]
+  },
+  "official_cards_checked": 20,
+  "lookup": {
+   "en": 17,
+   "ja": 8
   }
  }
 }

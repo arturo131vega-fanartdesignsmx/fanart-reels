@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "887-dragapult-tera-2",
+  "name": "887_Dragapult_Tera_2",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_2.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "sv06-200",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 112,
+   "set": "Twilight Masquerade",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "Jet Headbutt",
+    "Phantom Dive"
+   ]
+  },
+  {
+   "id": "SV6-120",
+   "lang": "ja",
+   "name": "ドラパルトex",
+   "pocket": false,
+   "inliers": 67,
+   "set": "変幻の仮面",
+   "illustrator": "5ban Graphics",
+   "hp": 320,
+   "attacks": [
+    "ジェットヘッド",
+    "ファントムダイブ"
+   ]
+  },
+  {
+   "id": "sv08.5-073",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "me02.5-160",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 8
+  }
+ ]
+}

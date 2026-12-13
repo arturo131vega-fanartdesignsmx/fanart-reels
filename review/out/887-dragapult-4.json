@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "887-dragapult-4",
+  "name": "887_Dragapult_4",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_4.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "swsh12-089",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 93,
+   "set": "Silver Tempest",
+   "illustrator": "Teeziro",
+   "hp": 150,
+   "attacks": [
+    "Dragon Launcher",
+    "Spooky Shot"
+   ]
+  },
+  {
+   "id": "S11-054",
+   "lang": "ja",
+   "name": "ドラパルト",
+   "pocket": false,
+   "inliers": 88,
+   "set": "ロストアビス",
+   "illustrator": "Teeziro",
+   "hp": 150,
+   "attacks": [
+    "ドラゴンランチャー",
+    "ホロウショット"
+   ]
+  },
+  {
+   "id": "swsh2-197",
+   "lang": "en",
+   "name": "Dragapult VMAX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sv06-200",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

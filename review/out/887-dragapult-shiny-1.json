@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "887-dragapult-shiny-1",
+  "name": "887_Dragapult_Shiny_1",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Shiny_1.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "swsh2-93",
+   "lang": "en",
+   "name": "Dragapult VMAX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv08.5-165",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh12-089",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "swsh8-130",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

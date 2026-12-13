@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "887-dragapult-2",
+  "name": "887_Dragapult_2",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_2.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "sv08.5-165",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-183",
+   "lang": "en",
+   "name": "Dragapult V",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH132",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "SV6-081",
+   "lang": "ja",
+   "name": "ドラパルトex",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

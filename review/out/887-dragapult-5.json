@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "887-dragapult-5",
+  "name": "887_Dragapult_5",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_5.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "swsh8-130",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 231,
+   "set": "Fusion Strike",
+   "illustrator": "Souichirou Gunjima",
+   "hp": 150,
+   "attacks": [
+    "Fusion Strike Assault",
+    "Speed Attack"
+   ]
+  },
+  {
+   "id": "SV6-081",
+   "lang": "ja",
+   "name": "ドラパルトex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swshp-SWSH097",
+   "lang": "en",
+   "name": "Dragapult VMAX",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "sv08.5-073",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 0
+  }
+ ]
+}

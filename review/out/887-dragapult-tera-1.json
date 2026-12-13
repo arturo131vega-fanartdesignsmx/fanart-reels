@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "887-dragapult-tera-1",
+  "name": "887_Dragapult_Tera_1",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_1.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "sv08.5-165",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 148,
+   "set": "Prismatic Evolutions",
+   "illustrator": "Jerky",
+   "hp": 320,
+   "attacks": [
+    "Jet Headbutt",
+    "Phantom Dive"
+   ]
+  },
+  {
+   "id": "SV8a-221",
+   "lang": "ja",
+   "name": "ドラパルトex",
+   "pocket": false,
+   "inliers": 120,
+   "set": "テラスタルフェスex",
+   "illustrator": "Jerky",
+   "hp": 320,
+   "attacks": [
+    "ジェットヘッド",
+    "ファントムダイブ"
+   ]
+  },
+  {
+   "id": "sv08.5-073",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 9
+  },
+  {
+   "id": "me02.5-160",
+   "lang": "en",
+   "name": "Dragapult ex",
+   "pocket": false,
+   "inliers": 8
+  }
+ ]
+}

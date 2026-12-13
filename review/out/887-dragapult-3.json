@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "887-dragapult-3",
+  "name": "887_Dragapult_3",
+  "pokemon": "Dragapult",
+  "dex": 887,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_3.jpg"
+ },
+ "official_cards_checked": 20,
+ "lookup": {
+  "en": 17,
+  "ja": 8
+ },
+ "top": [
+  {
+   "id": "swsh2-183",
+   "lang": "en",
+   "name": "Dragapult V",
+   "pocket": false,
+   "inliers": 43,
+   "set": "Rebel Clash",
+   "illustrator": "aky CG Works",
+   "hp": 210,
+   "attacks": [
+    "Bite",
+    "Jet Assault"
+   ]
+  },
+  {
+   "id": "swshp-SWSH096",
+   "lang": "en",
+   "name": "Dragapult V",
+   "pocket": false,
+   "inliers": 17,
+   "set": "SWSH Black Star Promos",
+   "illustrator": "aky CG Works",
+   "hp": 210,
+   "attacks": [
+    "Bite",
+    "Jet Assault"
+   ]
+  },
+  {
+   "id": "swsh2-91",
+   "lang": "en",
+   "name": "Dragapult",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh2-197",
+   "lang": "en",
+   "name": "Dragapult VMAX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}
