@@ -7354,5 +7354,93 @@
    "permalink": "https://www.facebook.com/reel/1168815568959843/"
   },
   "done": "2026-12-13T02:33:39.732338+00:00"
+ },
+ "2026-12-13-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r1.jpg",
+  "render": {
+   "duration": 17.533333333333335,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 104,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.11,
+    "text": "Iron Hands EX just charged up both fists..."
+   },
+   {
+    "t0": 3.11,
+    "t1": 4.684,
+    "text": "and the whole room went static."
+   },
+   {
+    "t0": 4.984,
+    "t1": 6.574,
+    "text": "Handcrafted from edge to edge,"
+   },
+   {
+    "t0": 6.574,
+    "t1": 7.954,
+    "text": "electric holo shine,"
+   },
+   {
+    "t0": 7.954,
+    "t1": 9.458,
+    "text": "built to real card size."
+   },
+   {
+    "t0": 9.718,
+    "t1": 10.948,
+    "text": "Team up two or more"
+   },
+   {
+    "t0": 10.948,
+    "t1": 13.088,
+    "text": "and 25% gets punched off"
+   },
+   {
+    "t0": 13.088,
+    "t1": 14.338,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.638,
+    "t1": 16.523,
+    "text": "Punch through to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-13T11:29:40.623146+00:00",
+  "render_seconds": 125
+ },
+ "2026-12-13-c1": {
+  "attempts": 0
+ },
+ "2026-12-13-r2": {
+  "attempts": 0
+ },
+ "2026-12-13-c2": {
+  "attempts": 0
+ },
+ "2026-12-13-r3": {
+  "attempts": 0
  }
 }
