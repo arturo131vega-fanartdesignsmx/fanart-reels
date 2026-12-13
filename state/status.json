@@ -7259,9 +7259,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Ho-Oh EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17974334106228359",
+   "permalink": "https://www.instagram.com/p/Dg3itggDV8n/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122128080315449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122128080315449530"
+  },
+  "done": "2026-12-13T00:01:13.243910+00:00"
  },
  "2026-12-12-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-12_2026-12-12-r3.jpg",
+  "render": {
+   "duration": 19.6,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 105,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.5,
+    "text": "Glimmora just bloomed in a cave full of rainbow crystals..."
+   },
+   {
+    "t0": 4.5,
+    "t1": 5.468,
+    "text": "look, but don't touch."
+   },
+   {
+    "t0": 5.768,
+    "t1": 7.688,
+    "text": "Handmade from start to finish,"
+   },
+   {
+    "t0": 7.688,
+    "t1": 8.958,
+    "text": "crystal-bright holo,"
+   },
+   {
+    "t0": 8.958,
+    "t1": 10.647,
+    "text": "a perfect real-card fit."
+   },
+   {
+    "t0": 10.907,
+    "t1": 12.677,
+    "text": "Stack two or more in your cart"
+   },
+   {
+    "t0": 12.677,
+    "t1": 14.807,
+    "text": "and 25% shatters away"
+   },
+   {
+    "t0": 14.807,
+    "t1": 16.386,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 16.686,
+    "t1": 18.568,
+    "text": "Dig it up at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-13T00:03:29.467089+00:00",
+  "render_seconds": 136
  }
 }
