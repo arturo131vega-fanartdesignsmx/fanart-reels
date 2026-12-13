@@ -1,18 +1,60 @@
 {
  "candidates": [
   {
-   "key": "970-mega-glimmora-1",
-   "name": "970_Mega_Glimmora_1",
-   "pokemon": "Glimmora",
-   "dex": 970,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810202/970_Mega_Glimmora_1.jpg"
+   "key": "887-dragapult-1",
+   "name": "887_Dragapult_1",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_1.jpg"
   },
   {
-   "key": "970-mega-glimmora-2",
-   "name": "970_Mega_Glimmora_2",
-   "pokemon": "Glimmora",
-   "dex": 970,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810204/970_Mega_Glimmora_2.jpg"
+   "key": "887-dragapult-2",
+   "name": "887_Dragapult_2",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_2.jpg"
+  },
+  {
+   "key": "887-dragapult-3",
+   "name": "887_Dragapult_3",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_3.jpg"
+  },
+  {
+   "key": "887-dragapult-4",
+   "name": "887_Dragapult_4",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_4.jpg"
+  },
+  {
+   "key": "887-dragapult-5",
+   "name": "887_Dragapult_5",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_5.jpg"
+  },
+  {
+   "key": "887-dragapult-shiny-1",
+   "name": "887_Dragapult_Shiny_1",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Shiny_1.jpg"
+  },
+  {
+   "key": "887-dragapult-tera-1",
+   "name": "887_Dragapult_Tera_1",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_1.jpg"
+  },
+  {
+   "key": "887-dragapult-tera-2",
+   "name": "887_Dragapult_Tera_2",
+   "pokemon": "Dragapult",
+   "dex": 887,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_2.jpg"
   }
  ]
 }
