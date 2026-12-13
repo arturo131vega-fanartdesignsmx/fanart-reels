@@ -1,0 +1,262 @@
+{
+ "items": [
+  {
+   "id": "2026-12-13-r1",
+   "type": "reel",
+   "publish_at": "2026-12-13T08:00:00-06:00",
+   "pokemon": "Iron Hands",
+   "listing_id": 4625734886,
+   "design_key": "992-iron-hands-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641861/992_Iron_Hands_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Iron Hands EX just charged up both fists...",
+      "and the whole room went static."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handcrafted from edge to edge,",
+      "electric holo shine,",
+      "built to real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Team up two or more",
+      [
+       "and twenty-five percent gets punched off",
+       "and 25% gets punched off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Punch through to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 304149,
+   "music_seed": 549468,
+   "highlight": [
+    "Iron Hands",
+    "Handcrafted",
+    "holo"
+   ],
+   "caption_ig": "Fully charged and ready to swing: an Iron Hands EX Pokémon card ⚡🥊\nIron Hands, the Fighting/Electric Paradox Pokémon from the far future, winds up a thunder punch under a cosmic storm.\nHandmade holo full art proxy card at real card size, glowing in gold and violet.\n\nTeam Ancient or Team Future: which side are you on? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Power up at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ironhands #paradoxpokemon #pokemontcg #holocards #fanartdesignsmx",
+   "caption_fb": "Fully charged and ready to swing: an Iron Hands EX Pokémon card ⚡🥊\nIron Hands, the Fighting/Electric Paradox Pokémon from the far future, winds up a thunder punch under a cosmic storm.\nHandmade holo full art proxy card at real card size, glowing in gold and violet.\n\nTeam Ancient or Team Future: which side are you on? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Iron Hands EX is ready to ship: https://fanartsdesignsmx.etsy.com/listing/4625734886\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ironhands #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-13-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-13T12:00:00-06:00",
+   "pokemon": "Dragapult",
+   "listing_id": null,
+   "design_keys": [
+    "887-dragapult-2",
+    "887-dragapult-1",
+    "887-dragapult-4",
+    "887-dragapult-5"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_2.jpg",
+     "alt": "Dragapult EX Pokémon fan art card with Dragapult launching two Dreepy over a stormy blue sea, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_4.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_5.jpg"
+     ],
+     "alt": "Dragapult over a ghost ship in a storm, Dragapult in a glowing violet forest and Dragapult racing through a neon city at night: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Dragapult EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Three dragons, one launch: a Dragapult EX Pokémon card 🐉👻\n\nGhost-dragon holo full art proxy, handmade at real card size.\nSlide 3 fans out three more Dragapult designs ➡️\n\nStorm, forest or neon city: which Dragapult wins? 👇\n\n👻 Buy 2+ cards, save 25% with code 25OFF\n🛒 Launch over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#dragapult #dreepy #pokemontcg #customcards #fanartdesignsmx",
+   "caption_fb": "Three dragons, one launch: a Dragapult EX Pokémon card 🐉👻\n\nGhost-dragon holo full art proxy, handmade at real card size.\nSlide 3 fans out three more Dragapult designs ➡️\n\nStorm, forest or neon city: which Dragapult wins? 👇\n\n👻 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=dragapult\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#dragapult #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-13-r2",
+   "type": "reel",
+   "publish_at": "2026-12-13T14:00:00-06:00",
+   "pokemon": "Arcanine",
+   "listing_id": null,
+   "design_key": "59-arcanine-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/59_Arcanine_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Arcanine EX just raced across a blazing meadow...",
+      "and left a trail of sparks behind."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-trimmed and polished,",
+      "fiery holo glow,",
+      "a perfect fit next to your real cards."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Fetch two or more",
+      [
+       "and twenty-five percent runs off",
+       "and 25% runs off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Race you to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 218888,
+   "music_seed": 563741,
+   "highlight": [
+    "Arcanine",
+    "Hand-trimmed",
+    "holo"
+   ],
+   "caption_ig": "Fast as a wildfire: this Arcanine EX Pokémon card 🔥🐕\nArcanine, Kanto's Fire-type Legendary Pokémon, dashes across a blooming meadow under a golden sunset sky.\nHandmade holo full art proxy card at real card size, packed with warm color.\n\nKanto or Hisuian Arcanine: which one would you pick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Dash over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#arcanine #growlithe #pokemonfanart #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Fast as a wildfire: this Arcanine EX Pokémon card 🔥🐕\nArcanine, Kanto's Fire-type Legendary Pokémon, dashes across a blooming meadow under a golden sunset sky.\nHandmade holo full art proxy card at real card size, packed with warm color.\n\nKanto or Hisuian Arcanine: which one would you pick? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Every Arcanine in the shop: https://fanartsdesignsmx.etsy.com/?search_query=arcanine\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#arcanine #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-13-c2",
+   "type": "carousel",
+   "publish_at": "2026-12-13T18:00:00-06:00",
+   "pokemon": "Rotom",
+   "listing_id": 4560875214,
+   "design_keys": [
+    "479-rotom-wash-1",
+    "479-rotom-frost-1",
+    "479-rotom-fan-2",
+    "479-rotom-mow-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Wash_1.jpg",
+     "alt": "Wash Rotom EX Pokémon fan art card with Wash Rotom spinning through soap bubbles in a laundromat, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Frost_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Fan_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Mow_1.jpg"
+     ],
+     "alt": "Frost Rotom EX bursting from an icy freezer, Fan Rotom EX in a swirl of autumn leaves and Mow Rotom EX cutting across a sunny lawn: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Wash Rotom EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Wash, spin, repeat: a Wash Rotom EX Pokémon card 🫧⚡\n\nHandmade holo full art proxy, the same size as a real card.\nFrost, Fan and Mow Rotom EX are waiting on slide 3 ➡️\n\nWhich appliance would your Rotom take over? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Plug in at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rotom #washrotom #holocards #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Wash, spin, repeat: a Wash Rotom EX Pokémon card 🫧⚡\n\nHandmade holo full art proxy, the same size as a real card.\nFrost, Fan and Mow Rotom EX are waiting on slide 3 ➡️\n\nWhich appliance would your Rotom take over? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/listing/4560875214\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#rotom #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-13-r3",
+   "type": "reel",
+   "publish_at": "2026-12-13T20:30:00-06:00",
+   "pokemon": "Sylveon",
+   "listing_id": null,
+   "design_key": "700-sylveon-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/700_Sylveon_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Sylveon EX is twirling its ribbons through a sky of petals...",
+      "and it's no longer stuck in TCG Pocket."
+     ],
+     "speed": 0.97,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Crafted by hand with care,",
+      "pastel holo shimmer,",
+      "sized just like the cards in your binder."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Tie two or more together",
+      [
+       "and twenty-five percent flutters off",
+       "and 25% flutters off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Follow the ribbons to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 185321,
+   "music_seed": 822890,
+   "highlight": [
+    "Sylveon",
+    "by hand",
+    "holo"
+   ],
+   "caption_ig": "Ribbons, petals and pure Fairy magic: a Sylveon EX Pokémon card 🎀🌸\nSylveon, the Fairy-type Eeveelution first seen in Kalos, swirls its ribbons over a field of flowers.\nA TCG Pocket card made physical: handmade holo full art proxy at real card size.\n\nWhich Eeveelution owns the top spot in your binder? 👇\n\n🎀 Buy 2+ cards, save 25% with code 25OFF\n🛒 Tie it up at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sylveon #eeveelution #tcgpocket #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Ribbons, petals and pure Fairy magic: a Sylveon EX Pokémon card 🎀🌸\nSylveon, the Fairy-type Eeveelution first seen in Kalos, swirls its ribbons over a field of flowers.\nA TCG Pocket card made physical: handmade holo full art proxy at real card size.\n\nWhich Eeveelution owns the top spot in your binder? 👇\n\n🎀 Buy 2+ cards, save 25% with code 25OFF\n🛒 All the Sylveon cards: https://fanartsdesignsmx.etsy.com/?search_query=sylveon\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#sylveon #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

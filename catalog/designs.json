@@ -1475,7 +1475,9 @@
   "pokemon": "Arcanine",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/59_Arcanine_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -1483,7 +1485,8 @@
   },
   "verdict": "approved",
   "reason": "Artwork not official",
-  "pocket": false
+  "pocket": false,
+  "card_name": "Arcanine EX"
  },
  "59-arcanine-4": {
   "pokemon": "Arcanine",
@@ -1768,7 +1771,9 @@
   "listing_id": 4560875214,
   "design_label": "Design 2 Wash Rotom",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Wash_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 9,
@@ -1785,7 +1790,9 @@
   "listing_id": 4560875214,
   "design_label": "Design 3 Fan Rotom",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Fan_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
@@ -1819,7 +1826,9 @@
   "listing_id": 4560875214,
   "design_label": "Design 5 Frost Rotom",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Frost_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -1836,7 +1845,9 @@
   "listing_id": 4560875214,
   "design_label": "Design 6 Mow Rotom",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/479_Rotom_Mow_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 7,
@@ -10557,17 +10568,19 @@
  },
  "992-iron-hands-2": {
   "pokemon": "Iron Hands",
-  "card_name": "Iron Hands",
+  "card_name": "Iron Hands EX",
   "listing_id": 4625734886,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641861/992_Iron_Hands_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
+  "reason": "Artwork not official; card text uses TCG Pocket wording (Energy Zone) but no Pocket Iron Hands ex with Electric Arm Press / Chaotic Thunderclap exists (web-checked 2026-12-12): not pocket, neutral wording",
   "pocket": false,
   "added": "2026-11-25"
  },
@@ -12266,7 +12279,9 @@
   "card_name": "Sylveon EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/700_Sylveon_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-13"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -15917,5 +15932,149 @@
   "reason": "Shiny recolor of Meowscarada 4; artwork not official (max 5 inliers); text matches the TCG Pocket Meowscarada ex B2a-003: neutral wording",
   "pocket": true,
   "added": "2026-12-07"
+ },
+ "887-dragapult-1": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_1.jpg",
+  "used": [
+   "2026-12-13"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); attack Dragon Darts not found as an official or TCG Pocket card in web search",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-2": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_2.jpg",
+  "used": [
+   "2026-12-13"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); Dragon Missile / Phantom Shadow not found as an official or TCG Pocket card in web search",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-shiny-1": {
+  "pokemon": "Dragapult",
+  "card_name": "Shiny Dragapult EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); shiny recolor of Dragapult 2, do not pair them in one post",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-4": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_4.jpg",
+  "used": [
+   "2026-12-13"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 93,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular Dragapult swsh12-089 / S11-054 (93/88 inliers; art box only on the physical card, checked by eye); extended art allowed",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-5": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_5.jpg",
+  "used": [
+   "2026-12-13"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 231,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular Dragapult swsh8-130 Fusion Strike (231 inliers; art box only on the physical card, checked by eye); extended art allowed",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-3": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 43,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Dragapult V swsh2-183 full art (43 inliers, same illustration and crop by eye)",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-tera-1": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 148,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Dragapult ex sv08.5-165 / SV8a-221 special illustration rare (148/120 inliers, same illustration by eye; shows a set number)",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
+ },
+ "887-dragapult-tera-2": {
+  "pokemon": "Dragapult",
+  "card_name": "Dragapult EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 112,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Dragapult ex sv06-200 / SV6-120 full art (112/67 inliers, same illustration by eye; shows a set number)",
+  "pocket": false,
+  "added": "2026-12-12",
+  "reviewed": "2026-12-12"
  }
 }
