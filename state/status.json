@@ -7572,9 +7572,91 @@
     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
     "alt": "More handmade holographic Pokémon proxy cards like Wash Rotom EX from Fanart Designs MX"
    }
-  ]
+  ],
+  "ig": {
+   "media_id": "17971408590230267",
+   "permalink": "https://www.instagram.com/p/Dg6HnXZAiZH/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122128250307449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122128250307449530"
+  },
+  "done": "2026-12-14T00:02:16.503996+00:00"
  },
  "2026-12-13-r3": {
-  "attempts": 0
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r3.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-13_2026-12-13-r3.jpg",
+  "render": {
+   "duration": 21.466666666666665,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 108,
+    "root": 56,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.33,
+    "text": "Sylveon EX is twirling its ribbons through a sky of petals..."
+   },
+   {
+    "t0": 4.33,
+    "t1": 7.017,
+    "text": "and it's no longer stuck in TCG Pocket."
+   },
+   {
+    "t0": 7.317,
+    "t1": 9.057,
+    "text": "Crafted by hand with care,"
+   },
+   {
+    "t0": 9.057,
+    "t1": 10.557,
+    "text": "pastel holo shimmer,"
+   },
+   {
+    "t0": 10.557,
+    "t1": 12.905,
+    "text": "sized just like the cards in your binder."
+   },
+   {
+    "t0": 13.165,
+    "t1": 14.655,
+    "text": "Tie two or more together"
+   },
+   {
+    "t0": 14.655,
+    "t1": 16.525,
+    "text": "and 25% flutters off"
+   },
+   {
+    "t0": 16.525,
+    "t1": 17.981,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 18.281,
+    "t1": 20.439,
+    "text": "Follow the ribbons to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-14T00:04:22.497239+00:00",
+  "render_seconds": 126
  }
 }
