@@ -49,7 +49,8 @@ def name_tags(t0,tags):
     out=[]
     for c in cands:
         core=' '.join(w for w in re.findall(r"[\w'\-\.]+",c) if w.lower() not in STOP)
-        core=fix_ex(core.title().replace("'S","'s"))
+        cm={w.lower():w for w in re.findall(r"[\w'\-\.]+",head)}
+        core=fix_ex(' '.join(cm.get(w.lower(),w.title()) for w in core.split()).replace("'S","'s"))
         if core and core.lower() not in [o.lower() for o in out] and len(core)<=20: out.append(core)
     return out
 def make_tags(t0,tags,pocket):
