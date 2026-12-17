@@ -7667,5 +7667,90 @@
    "permalink": "https://www.facebook.com/reel/1156252173693089/"
   },
   "done": "2026-12-14T10:46:56.080520+00:00"
+ },
+ "2026-12-17-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-17_2026-12-17-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-17_2026-12-17-r1.jpg",
+  "render": {
+   "duration": 18.266666666666666,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 127,
+    "root": 59,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.7,
+    "text": "Lycanroc EX waits for sunset..."
+   },
+   {
+    "t0": 2.7,
+    "t1": 4.952,
+    "text": "then one howl sends boulders flying."
+   },
+   {
+    "t0": 5.232,
+    "t1": 6.552,
+    "text": "Handmade for your binder,"
+   },
+   {
+    "t0": 6.552,
+    "t1": 8.042,
+    "text": "sunset-colored holo,"
+   },
+   {
+    "t0": 8.042,
+    "t1": 10.089,
+    "text": "the same size as a pack-fresh card."
+   },
+   {
+    "t0": 10.329,
+    "t1": 12.099,
+    "text": "Run with a pack of two or more"
+   },
+   {
+    "t0": 12.099,
+    "t1": 14.019,
+    "text": "and 25% breaks loose"
+   },
+   {
+    "t0": 14.019,
+    "t1": 15.348,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.628,
+    "t1": 17.264,
+    "text": "Howl back at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-17T19:54:42.221794+00:00",
+  "render_seconds": 125,
+  "ig": {
+   "media_id": "18145011220712772",
+   "permalink": "https://www.instagram.com/reel/DhD_Ix8h1Xw/"
+  },
+  "fb": {
+   "video_id": "2350908629018126",
+   "permalink": "https://www.facebook.com/reel/2350908629018126/"
+  },
+  "done": "2026-12-17T20:01:11.455342+00:00"
  }
 }
