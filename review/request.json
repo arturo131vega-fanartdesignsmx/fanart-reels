@@ -1,60 +1,130 @@
 {
  "candidates": [
   {
-   "key": "887-dragapult-1",
-   "name": "887_Dragapult_1",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_1.jpg"
+   "key": "745-lycanroc-midnight-1",
+   "name": "745_Lycanroc_Midnight_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_1.jpg"
   },
   {
-   "key": "887-dragapult-2",
-   "name": "887_Dragapult_2",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_2.jpg"
+   "key": "745-lycanroc-midnight-2",
+   "name": "745_Lycanroc_Midnight_2",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_2.jpg"
   },
   {
-   "key": "887-dragapult-3",
-   "name": "887_Dragapult_3",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_3.jpg"
+   "key": "745-lycanroc-midnight-3",
+   "name": "745_Lycanroc_Midnight_3",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_3.jpg"
   },
   {
-   "key": "887-dragapult-4",
-   "name": "887_Dragapult_4",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_4.jpg"
+   "key": "745-lycanroc-midnight-4",
+   "name": "745_Lycanroc_Midnight_4",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_4.jpg"
   },
   {
-   "key": "887-dragapult-5",
-   "name": "887_Dragapult_5",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_5.jpg"
+   "key": "745-lycanroc-midnight-5",
+   "name": "745_Lycanroc_Midnight_5",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_5.jpg"
   },
   {
-   "key": "887-dragapult-shiny-1",
-   "name": "887_Dragapult_Shiny_1",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Shiny_1.jpg"
+   "key": "745-lycanroc-midnight-shiny-1",
+   "name": "745_Lycanroc_Midnight_Shiny_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_Shiny_1.jpg"
   },
   {
-   "key": "887-dragapult-tera-1",
-   "name": "887_Dragapult_Tera_1",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_1.jpg"
+   "key": "745-lycanroc-twilight-1",
+   "name": "745_Lycanroc_Twilight_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_1.jpg"
   },
   {
-   "key": "887-dragapult-tera-2",
-   "name": "887_Dragapult_Tera_2",
-   "pokemon": "Dragapult",
-   "dex": 887,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/887_Dragapult_Tera_2.jpg"
+   "key": "745-lycanroc-twilight-2",
+   "name": "745_Lycanroc_Twilight_2",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_2.jpg"
+  },
+  {
+   "key": "745-lycanroc-twilight-3",
+   "name": "745_Lycanroc_Twilight_3",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_3.jpg"
+  },
+  {
+   "key": "745-lycanroc-twilight-4",
+   "name": "745_Lycanroc_Twilight_4",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_4.jpg"
+  },
+  {
+   "key": "745-lycanroc-twilight-5",
+   "name": "745_Lycanroc_Twilight_5",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_5.jpg"
+  },
+  {
+   "key": "745-lycanroc-twilight-shiny-1",
+   "name": "745_Lycanroc_Twilight_Shiny_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_Shiny_1.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-1",
+   "name": "745_Lycanroc_Day_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_1.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-2",
+   "name": "745_Lycanroc_Day_2",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_2.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-3",
+   "name": "745_Lycanroc_Day_3",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_3.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-4",
+   "name": "745_Lycanroc_Day_4",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_4.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-5",
+   "name": "745_Lycanroc_Day_5",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_5.jpg"
+  },
+  {
+   "key": "745-lycanroc-day-shiny-1",
+   "name": "745_Lycanroc_Day_Shiny_1",
+   "pokemon": "Lycanroc",
+   "dex": 745,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_Shiny_1.jpg"
   }
  ]
 }
