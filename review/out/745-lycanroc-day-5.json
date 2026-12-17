@@ -1,0 +1,52 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-day-5",
+  "name": "745_Lycanroc_Day_5",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_5.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "sm3-136",
+   "lang": "en",
+   "name": "Lycanroc GX",
+   "pocket": false,
+   "inliers": 12,
+   "set": "Burning Shadows",
+   "illustrator": "5ban Graphics",
+   "hp": 200,
+   "attacks": [
+    "Crunch",
+    "Accelerock",
+    "Lycanfang GX"
+   ]
+  },
+  {
+   "id": "P-A-068",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "A3a-078",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 6
+  },
+  {
+   "id": "smp-SM105",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 6
+  }
+ ]
+}

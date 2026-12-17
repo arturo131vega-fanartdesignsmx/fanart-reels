@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-twilight-3",
+  "name": "745_Lycanroc_Twilight_3",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_3.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "A3a-078",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 124,
+   "set": "Extradimensional Crisis",
+   "illustrator": "PLANETA CG Works",
+   "hp": 150,
+   "attacks": [
+    "Lycanfang"
+   ]
+  },
+  {
+   "id": "B1-323",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 18,
+   "set": "Mega Rising",
+   "illustrator": "PLANETA CG Works",
+   "hp": 150,
+   "attacks": [
+    "Lycanfang"
+   ]
+  },
+  {
+   "id": "sm3-155",
+   "lang": "en",
+   "name": "Lycanroc GX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh7-91",
+   "lang": "en",
+   "name": "Lycanroc V",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

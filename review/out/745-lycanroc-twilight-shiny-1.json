@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-twilight-shiny-1",
+  "name": "745_Lycanroc_Twilight_Shiny_1",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_Shiny_1.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "A3a-085",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 45,
+   "set": "Extradimensional Crisis",
+   "illustrator": "Jiro Sasumo",
+   "hp": 150,
+   "attacks": [
+    "Lycanfang"
+   ]
+  },
+  {
+   "id": "sm12-124",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "SV3-062",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh3.5-30",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

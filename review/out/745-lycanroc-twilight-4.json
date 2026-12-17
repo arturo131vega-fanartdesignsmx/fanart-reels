@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-twilight-4",
+  "name": "745_Lycanroc_Twilight_4",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_4.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "SV9-052",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sm6-76",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A3-100",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sm12-124",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

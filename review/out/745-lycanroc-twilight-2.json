@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-twilight-2",
+  "name": "745_Lycanroc_Twilight_2",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_2.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "sv03-117",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh12.5-074",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A3a-078",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "sv09-085",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

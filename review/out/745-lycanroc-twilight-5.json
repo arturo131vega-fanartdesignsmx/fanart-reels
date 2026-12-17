@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-twilight-5",
+  "name": "745_Lycanroc_Twilight_5",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_5.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "smp-SM118",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 46,
+   "set": "SM Black Star Promos",
+   "illustrator": "sui",
+   "hp": 120,
+   "attacks": [
+    "Dangerous Rogue",
+    "Accelerock"
+   ]
+  },
+  {
+   "id": "sm2-74",
+   "lang": "en",
+   "name": "Lycanroc GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm2-138",
+   "lang": "en",
+   "name": "Lycanroc GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "B1-323",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

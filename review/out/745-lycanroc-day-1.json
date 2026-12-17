@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-day-1",
+  "name": "745_Lycanroc_Day_1",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_1.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "SV9-107",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 63,
+   "set": "バトルパートナーズ",
+   "illustrator": "GIDORA",
+   "hp": 120,
+   "attacks": [
+    "クラッチファング"
+   ]
+  },
+  {
+   "id": "sv09-166",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 49,
+   "set": "Journey Together",
+   "illustrator": "GIDORA",
+   "hp": 120,
+   "attacks": [
+    "Clamping Fangs"
+   ]
+  },
+  {
+   "id": "swsh3.5-30",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "P-A-068",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,165 +1,362 @@
 {
- "887-dragapult-1": {
-  "name": "887_Dragapult_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "me02.5-160",
-   "lang": "en",
-   "name": "Dragapult ex",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 20,
-  "lookup": {
-   "en": 17,
-   "ja": 8
-  }
- },
- "887-dragapult-2": {
-  "name": "887_Dragapult_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sv08.5-165",
-   "lang": "en",
-   "name": "Dragapult ex",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 20,
-  "lookup": {
-   "en": 17,
-   "ja": 8
-  }
- },
- "887-dragapult-3": {
-  "name": "887_Dragapult_3",
+ "745-lycanroc-midnight-1": {
+  "name": "745_Lycanroc_Midnight_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh2-183",
+   "id": "30th-138",
    "lang": "en",
-   "name": "Dragapult V",
+   "name": "Lycanroc",
    "pocket": false,
-   "inliers": 43,
-   "set": "Rebel Clash",
-   "illustrator": "aky CG Works",
-   "hp": 210,
+   "inliers": 69,
+   "set": "30th Celebration",
+   "illustrator": "Raita Kazama",
+   "hp": 130,
    "attacks": [
-    "Bite",
-    "Jet Assault"
+    "Counter",
+    "Boulder Crush"
    ]
   },
-  "official_cards_checked": 20,
+  "official_cards_checked": 45,
   "lookup": {
-   "en": 17,
-   "ja": 8
+   "en": 41,
+   "ja": 30
   }
  },
- "887-dragapult-4": {
-  "name": "887_Dragapult_4",
+ "745-lycanroc-midnight-2": {
+  "name": "745_Lycanroc_Midnight_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "A3a-085",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 4
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-midnight-3": {
+  "name": "745_Lycanroc_Midnight_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sv02-241",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": false,
+   "inliers": 10
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-midnight-4": {
+  "name": "745_Lycanroc_Midnight_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh12-089",
-   "lang": "en",
-   "name": "Dragapult",
+   "id": "SV1a-050",
+   "lang": "ja",
+   "name": "ルガルガンex",
    "pocket": false,
-   "inliers": 93,
-   "set": "Silver Tempest",
-   "illustrator": "Teeziro",
+   "inliers": 70,
+   "set": "トリプレットビート",
+   "illustrator": "kawayoo",
+   "hp": 260,
+   "attacks": [
+    "いわおとし",
+    "スケアリーファング"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-midnight-5": {
+  "name": "745_Lycanroc_Midnight_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "S12-054",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 202,
+   "set": "パラダイムトリガー",
+   "illustrator": "kodama",
+   "hp": 120,
+   "attacks": [
+    "ミッドナイトファング"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-midnight-shiny-1": {
+  "name": "745_Lycanroc_Midnight_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "P-A-068",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": true,
+   "inliers": 5
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-twilight-1": {
+  "name": "745_Lycanroc_Twilight_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3a-085",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 105,
+   "set": "Extradimensional Crisis",
+   "illustrator": "Jiro Sasumo",
    "hp": 150,
    "attacks": [
-    "Dragon Launcher",
-    "Spooky Shot"
+    "Lycanfang"
    ]
   },
-  "official_cards_checked": 20,
+  "official_cards_checked": 45,
   "lookup": {
-   "en": 17,
-   "ja": 8
+   "en": 41,
+   "ja": 30
   }
  },
- "887-dragapult-5": {
-  "name": "887_Dragapult_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "swsh8-130",
-   "lang": "en",
-   "name": "Dragapult",
-   "pocket": false,
-   "inliers": 231,
-   "set": "Fusion Strike",
-   "illustrator": "Souichirou Gunjima",
-   "hp": 150,
-   "attacks": [
-    "Fusion Strike Assault",
-    "Speed Attack"
-   ]
-  },
-  "official_cards_checked": 20,
-  "lookup": {
-   "en": 17,
-   "ja": 8
-  }
- },
- "887-dragapult-shiny-1": {
-  "name": "887_Dragapult_Shiny_1",
+ "745-lycanroc-twilight-2": {
+  "name": "745_Lycanroc_Twilight_2",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh2-93",
+   "id": "sv03-117",
    "lang": "en",
-   "name": "Dragapult VMAX",
+   "name": "Lycanroc",
    "pocket": false,
-   "inliers": 4
+   "inliers": 6
   },
-  "official_cards_checked": 20,
+  "official_cards_checked": 45,
   "lookup": {
-   "en": 17,
-   "ja": 8
+   "en": 41,
+   "ja": 30
   }
  },
- "887-dragapult-tera-1": {
-  "name": "887_Dragapult_Tera_1",
+ "745-lycanroc-twilight-3": {
+  "name": "745_Lycanroc_Twilight_3",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "sv08.5-165",
+   "id": "A3a-078",
    "lang": "en",
-   "name": "Dragapult ex",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 124,
+   "set": "Extradimensional Crisis",
+   "illustrator": "PLANETA CG Works",
+   "hp": 150,
+   "attacks": [
+    "Lycanfang"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-twilight-4": {
+  "name": "745_Lycanroc_Twilight_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "SV9-052",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-twilight-5": {
+  "name": "745_Lycanroc_Twilight_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "smp-SM118",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 46,
+   "set": "SM Black Star Promos",
+   "illustrator": "sui",
+   "hp": 120,
+   "attacks": [
+    "Dangerous Rogue",
+    "Accelerock"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-twilight-shiny-1": {
+  "name": "745_Lycanroc_Twilight_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3a-085",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 45,
+   "set": "Extradimensional Crisis",
+   "illustrator": "Jiro Sasumo",
+   "hp": 150,
+   "attacks": [
+    "Lycanfang"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-day-1": {
+  "name": "745_Lycanroc_Day_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "SV9-107",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 63,
+   "set": "バトルパートナーズ",
+   "illustrator": "GIDORA",
+   "hp": 120,
+   "attacks": [
+    "クラッチファング"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-day-2": {
+  "name": "745_Lycanroc_Day_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sm3-76",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 128,
+   "set": "Burning Shadows",
+   "illustrator": "Masakazu Fukuda",
+   "hp": 110,
+   "attacks": [
+    "Rock Throw",
+    "Accelerock"
+   ]
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-day-3": {
+  "name": "745_Lycanroc_Day_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "SV9-052",
+   "lang": "ja",
+   "name": "ルガルガン",
    "pocket": false,
    "inliers": 148,
-   "set": "Prismatic Evolutions",
-   "illustrator": "Jerky",
-   "hp": 320,
+   "set": "バトルパートナーズ",
+   "illustrator": "Shiburingaru",
+   "hp": 120,
    "attacks": [
-    "Jet Headbutt",
-    "Phantom Dive"
+    "クラッチファング"
    ]
   },
-  "official_cards_checked": 20,
+  "official_cards_checked": 45,
   "lookup": {
-   "en": 17,
-   "ja": 8
+   "en": 41,
+   "ja": 30
   }
  },
- "887-dragapult-tera-2": {
-  "name": "887_Dragapult_Tera_2",
-  "verdict": "ART_MATCH",
+ "745-lycanroc-day-4": {
+  "name": "745_Lycanroc_Day_4",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sv06-200",
+   "id": "swsh3.5-30",
    "lang": "en",
-   "name": "Dragapult ex",
+   "name": "Lycanroc",
    "pocket": false,
-   "inliers": 112,
-   "set": "Twilight Masquerade",
+   "inliers": 0
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-day-5": {
+  "name": "745_Lycanroc_Day_5",
+  "verdict": "POSSIBLE",
+  "best": {
+   "id": "sm3-136",
+   "lang": "en",
+   "name": "Lycanroc GX",
+   "pocket": false,
+   "inliers": 12,
+   "set": "Burning Shadows",
    "illustrator": "5ban Graphics",
-   "hp": 320,
+   "hp": 200,
    "attacks": [
-    "Jet Headbutt",
-    "Phantom Dive"
+    "Crunch",
+    "Accelerock",
+    "Lycanfang GX"
    ]
   },
-  "official_cards_checked": 20,
+  "official_cards_checked": 45,
   "lookup": {
-   "en": 17,
-   "ja": 8
+   "en": 41,
+   "ja": 30
+  }
+ },
+ "745-lycanroc-day-shiny-1": {
+  "name": "745_Lycanroc_Day_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh12.5-074",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 45,
+  "lookup": {
+   "en": 41,
+   "ja": 30
   }
  }
 }

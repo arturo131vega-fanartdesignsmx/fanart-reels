@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-midnight-5",
+  "name": "745_Lycanroc_Midnight_5",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_5.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "S12-054",
+   "lang": "ja",
+   "name": "ルガルガン",
+   "pocket": false,
+   "inliers": 202,
+   "set": "パラダイムトリガー",
+   "illustrator": "kodama",
+   "hp": 120,
+   "attacks": [
+    "ミッドナイトファング"
+   ]
+  },
+  {
+   "id": "swsh12.5-074",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 199,
+   "set": "Crown Zenith",
+   "illustrator": "kodama",
+   "hp": 120,
+   "attacks": [
+    "Midnight Fang"
+   ]
+  },
+  {
+   "id": "sm3-76",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "A3a-085",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": true,
+   "inliers": 4
+  }
+ ]
+}

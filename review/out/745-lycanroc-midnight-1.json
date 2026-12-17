@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-midnight-1",
+  "name": "745_Lycanroc_Midnight_1",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_1.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "30th-138",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 69,
+   "set": "30th Celebration",
+   "illustrator": "Raita Kazama",
+   "hp": 130,
+   "attacks": [
+    "Counter",
+    "Boulder Crush"
+   ]
+  },
+  {
+   "id": "swsh4-95",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "swsh3.5-30",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sv05-090",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

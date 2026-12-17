@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "745-lycanroc-midnight-3",
+  "name": "745_Lycanroc_Midnight_3",
+  "pokemon": "Lycanroc",
+  "dex": 745,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_3.jpg"
+ },
+ "official_cards_checked": 45,
+ "lookup": {
+  "en": 41,
+  "ja": 30
+ },
+ "top": [
+  {
+   "id": "sv02-241",
+   "lang": "en",
+   "name": "Lycanroc ex",
+   "pocket": false,
+   "inliers": 10
+  },
+  {
+   "id": "swsh7-91",
+   "lang": "en",
+   "name": "Lycanroc V",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "swsh3.5-30",
+   "lang": "en",
+   "name": "Lycanroc",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swsh7-187",
+   "lang": "en",
+   "name": "Lycanroc V",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}
