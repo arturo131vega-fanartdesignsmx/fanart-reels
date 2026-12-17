@@ -19,6 +19,8 @@ def parse(title):
     if m:
         extra=re.sub(r'\s+(Duo|Form|EX|GX|VMAX|VSTAR)$','',m.group(1)).strip()
         if extra and extra not in ('Shiny','Tera','Form') and extra.lower() not in head.lower(): head=f"{head} & {extra}"
+    mt=re.search(r'incl\.\s+(?:Shiny\s*&\s*)?(Tera(?:\s+(?:EX|GX|VMAX|VSTAR))?)',t)
+    if mt and not re.search(r'\bTera\b',head): head=f"{head} & {mt.group(1)}"
     return head,shiny,bundle
 def make_title(t0,sir,pocket):
     head,shiny,bundle=parse(t0)
