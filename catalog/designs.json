@@ -16076,5 +16076,313 @@
   "pocket": false,
   "added": "2026-12-12",
   "reviewed": "2026-12-12"
+ },
+ "745-lycanroc-midnight-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 69,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Lycanroc 30th-138 (30th Celebration full art, 69 inliers), same illustration and crop by eye, only recolored",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-midnight-2": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official in TCGdex (max 4 inliers); name, ability and attack = TCG Pocket Lycanroc ex (C1 Dual Fusion, Reflexive Retaliation / Slashing Claw); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-midnight-3": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 10,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No physical match (max 10 inliers on sv02-241, different pose by eye); name, ability and attack = TCG Pocket Lycanroc ex (C1 Dual Fusion, Reflexive Retaliation / Slashing Claw); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-midnight-4": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 70,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular Lycanroc ex SV1a-050 / sv02-117 (70/66 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-midnight-5": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 202,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Lycanroc S12-054 / swsh12.5-074 (202/199 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-midnight-shiny-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Shiny Lycanroc EX",
+  "listing_id": 4605352965,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Midnight_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 5
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of the same art as 745-lycanroc-midnight-2 (do not show both together); name, ability and attack = TCG Pocket Lycanroc ex (C1 Dual Fusion, Reflexive Retaliation / Slashing Claw); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 105
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3a-085, 105 inliers), not a physical card; never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-2": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers)",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-3": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 124
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3a-078, 124 inliers), not a physical card; never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-4": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_4.jpg",
+  "used": [
+   "2026-12-17"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 6 inliers); Twilight Gaze not found as a Pocket card",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-5": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 46,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the Lycanroc promo smp-SM118 (46 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-twilight-shiny-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Shiny Lycanroc EX",
+  "listing_id": 4605352849,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 45
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork A3a-085 (45 inliers), not a physical card; same art as 745-lycanroc-twilight-1 (do not show both together); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 63,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Wider view of the art rare Lycanroc SV9-107 / sv09-166 (63/49 inliers): whole body and more scenery, no sleeping Rockruff, not the same crop as the physical card; extended art allowed; never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-2": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 128,
+   "pocket_max": 4
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Lycanroc sm3-76 (128 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-3": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 148,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of Lycanroc SV9-052 / sv09-085 (148/95 inliers): official art window expanded into a full art, no physical card like this (rule 1); never claim authorship",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-4": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 0,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (0 inliers)",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-5": {
+  "pokemon": "Lycanroc",
+  "card_name": "Lycanroc EX",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 12,
+   "pocket_max": 6
+  },
+  "verdict": "approved",
+  "reason": "12 inliers on Lycanroc GX sm3-136 but a different pose and drawing by eye",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
+ },
+ "745-lycanroc-day-shiny-1": {
+  "pokemon": "Lycanroc",
+  "card_name": "Shiny Lycanroc EX",
+  "listing_id": 4579406796,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Day_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers); shiny recolor of the same art as 745-lycanroc-day-4 (do not show both together)",
+  "pocket": false,
+  "added": "2026-12-16",
+  "reviewed": "2026-12-16"
  }
 }

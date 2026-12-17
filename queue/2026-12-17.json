@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "id": "2026-12-17-r1",
+   "type": "reel",
+   "publish_at": "2026-12-17T14:00:00-06:00",
+   "pokemon": "Lycanroc",
+   "listing_id": 4605352849,
+   "design_key": "745-lycanroc-twilight-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/745_Lycanroc_Twilight_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Lycanroc EX waits for sunset...",
+      "then one howl sends boulders flying."
+     ],
+     "speed": 0.99,
+     "pause": 0.28
+    },
+    {
+     "chunks": [
+      "Handmade for your binder,",
+      "sunset-colored holo,",
+      "the same size as a pack-fresh card."
+     ],
+     "speed": 1.04,
+     "pause": 0.24
+    },
+    {
+     "chunks": [
+      "Run with a pack of two or more",
+      [
+       "and twenty-five percent breaks loose",
+       "and 25% breaks loose"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.06,
+     "pause": 0.28
+    },
+    {
+     "chunks": [
+      "Howl back at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 328920,
+   "music_seed": 949384,
+   "highlight": [
+    "Lycanroc",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Golden hour, but make it fierce: a Lycanroc EX Pokémon card 🌅🐺\nDusk Form Lycanroc, Alola's Rock-type wolf, howls while burning boulders rain over a red canyon.\nA custom Pokémon card, handmade with a rainbow-edged holographic full art and the same size as the real thing.\n\nMidday, Midnight or Dusk: which Lycanroc leads your pack? 👇\n\n🐾 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the howl to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lycanroc #rockruff #pokemoncards #customcards #fanartdesignsmx",
+   "caption_fb": "Golden hour, but make it fierce: a Lycanroc EX Pokémon card 🌅🐺\nDusk Form Lycanroc, Alola's Rock-type wolf, howls while burning boulders rain over a red canyon.\nA custom Pokémon card, handmade with a rainbow-edged holographic full art and the same size as the real thing.\n\nMidday, Midnight or Dusk: which Lycanroc leads your pack? 👇\n\n🐾 Buy 2+ cards, save 25% with code 25OFF\n🛒 Dusk Lycanroc is here: https://fanartsdesignsmx.etsy.com/listing/4605352849\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#lycanroc #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
