@@ -7752,5 +7752,84 @@
    "permalink": "https://www.facebook.com/reel/2350908629018126/"
   },
   "done": "2026-12-17T20:01:11.455342+00:00"
+ },
+ "2026-12-19-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-19_2026-12-19-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-19_2026-12-19-r1.jpg",
+  "render": {
+   "duration": 20.8,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 61,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.19,
+    "text": "This Typhlosion EX doesn't burn orange..."
+   },
+   {
+    "t0": 3.19,
+    "t1": 5.104,
+    "text": "its ghost fire glows purple."
+   },
+   {
+    "t0": 5.404,
+    "t1": 7.124,
+    "text": "Handmade piece by piece,"
+   },
+   {
+    "t0": 7.124,
+    "t1": 8.804,
+    "text": "violet holo shimmer,"
+   },
+   {
+    "t0": 8.804,
+    "t1": 11.13,
+    "text": "exactly the size of a real card."
+   },
+   {
+    "t0": 11.39,
+    "t1": 12.69,
+    "text": "Call up two or more"
+   },
+   {
+    "t0": 12.69,
+    "t1": 15.23,
+    "text": "and 25% fades like smoke"
+   },
+   {
+    "t0": 15.23,
+    "t1": 16.783,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 17.083,
+    "t1": 19.77,
+    "text": "The spirits will guide you to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-19T17:56:26.120090+00:00",
+  "render_seconds": 135
+ },
+ "2026-12-19-c1": {
+  "attempts": 0
  }
 }
