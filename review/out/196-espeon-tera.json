@@ -1,0 +1,58 @@
+{
+ "candidate": {
+  "key": "196-espeon-tera",
+  "name": "196_Espeon_Tera",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Tera.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "sv08.5-155",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 99,
+   "set": "Prismatic Evolutions",
+   "illustrator": "sui",
+   "hp": 270,
+   "attacks": [
+    "Psych Out",
+    "Amazez"
+   ]
+  },
+  {
+   "id": "SV8a-211",
+   "lang": "ja",
+   "name": "エーフィex",
+   "pocket": false,
+   "inliers": 69,
+   "set": "テラスタルフェスex",
+   "illustrator": "sui",
+   "hp": 270,
+   "attacks": [
+    "サイコアウト",
+    "アマゼツ"
+   ]
+  },
+  {
+   "id": "pop5-16",
+   "lang": "en",
+   "name": "Espeon ★",
+   "pocket": false,
+   "inliers": 11
+  },
+  {
+   "id": "ex10-102",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 9
+  }
+ ]
+}

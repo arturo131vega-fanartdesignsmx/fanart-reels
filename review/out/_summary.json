@@ -1,362 +1,206 @@
 {
- "745-lycanroc-midnight-1": {
-  "name": "745_Lycanroc_Midnight_1",
+ "196-espeon-1": {
+  "name": "196_Espeon_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "30th-138",
+   "id": "A3b-075",
    "lang": "en",
-   "name": "Lycanroc",
-   "pocket": false,
-   "inliers": 69,
-   "set": "30th Celebration",
-   "illustrator": "Raita Kazama",
-   "hp": 130,
-   "attacks": [
-    "Counter",
-    "Boulder Crush"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-midnight-2": {
-  "name": "745_Lycanroc_Midnight_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "A3a-085",
-   "lang": "en",
-   "name": "Lycanroc ex",
+   "name": "Espeon",
    "pocket": true,
-   "inliers": 4
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-midnight-3": {
-  "name": "745_Lycanroc_Midnight_3",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sv02-241",
-   "lang": "en",
-   "name": "Lycanroc ex",
-   "pocket": false,
-   "inliers": 10
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-midnight-4": {
-  "name": "745_Lycanroc_Midnight_4",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV1a-050",
-   "lang": "ja",
-   "name": "ルガルガンex",
-   "pocket": false,
-   "inliers": 70,
-   "set": "トリプレットビート",
-   "illustrator": "kawayoo",
-   "hp": 260,
+   "inliers": 50,
+   "set": "Eevee Grove",
+   "illustrator": "rika",
+   "hp": 100,
    "attacks": [
-    "いわおとし",
-    "スケアリーファング"
+    "Energy Crush"
    ]
   },
-  "official_cards_checked": 45,
+  "official_cards_checked": 48,
   "lookup": {
-   "en": 41,
-   "ja": 30
+   "en": 48,
+   "ja": 18
   }
  },
- "745-lycanroc-midnight-5": {
-  "name": "745_Lycanroc_Midnight_5",
+ "196-espeon-2": {
+  "name": "196_Espeon_2",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "S12-054",
-   "lang": "ja",
-   "name": "ルガルガン",
-   "pocket": false,
-   "inliers": 202,
-   "set": "パラダイムトリガー",
-   "illustrator": "kodama",
-   "hp": 120,
-   "attacks": [
-    "ミッドナイトファング"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-midnight-shiny-1": {
-  "name": "745_Lycanroc_Midnight_Shiny_1",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "P-A-068",
+   "id": "swsh7-180",
    "lang": "en",
-   "name": "Lycanroc",
-   "pocket": true,
-   "inliers": 5
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-1": {
-  "name": "745_Lycanroc_Twilight_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3a-085",
-   "lang": "en",
-   "name": "Lycanroc ex",
-   "pocket": true,
-   "inliers": 105,
-   "set": "Extradimensional Crisis",
-   "illustrator": "Jiro Sasumo",
-   "hp": 150,
-   "attacks": [
-    "Lycanfang"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-2": {
-  "name": "745_Lycanroc_Twilight_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sv03-117",
-   "lang": "en",
-   "name": "Lycanroc",
+   "name": "Espeon V",
    "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-3": {
-  "name": "745_Lycanroc_Twilight_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3a-078",
-   "lang": "en",
-   "name": "Lycanroc ex",
-   "pocket": true,
-   "inliers": 124,
-   "set": "Extradimensional Crisis",
-   "illustrator": "PLANETA CG Works",
-   "hp": 150,
-   "attacks": [
-    "Lycanfang"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-4": {
-  "name": "745_Lycanroc_Twilight_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "SV9-052",
-   "lang": "ja",
-   "name": "ルガルガン",
-   "pocket": false,
-   "inliers": 6
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-5": {
-  "name": "745_Lycanroc_Twilight_5",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "smp-SM118",
-   "lang": "en",
-   "name": "Lycanroc",
-   "pocket": false,
-   "inliers": 46,
-   "set": "SM Black Star Promos",
-   "illustrator": "sui",
-   "hp": 120,
-   "attacks": [
-    "Dangerous Rogue",
-    "Accelerock"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-twilight-shiny-1": {
-  "name": "745_Lycanroc_Twilight_Shiny_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A3a-085",
-   "lang": "en",
-   "name": "Lycanroc ex",
-   "pocket": true,
-   "inliers": 45,
-   "set": "Extradimensional Crisis",
-   "illustrator": "Jiro Sasumo",
-   "hp": 150,
-   "attacks": [
-    "Lycanfang"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-day-1": {
-  "name": "745_Lycanroc_Day_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV9-107",
-   "lang": "ja",
-   "name": "ルガルガン",
-   "pocket": false,
-   "inliers": 63,
-   "set": "バトルパートナーズ",
-   "illustrator": "GIDORA",
-   "hp": 120,
-   "attacks": [
-    "クラッチファング"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-day-2": {
-  "name": "745_Lycanroc_Day_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sm3-76",
-   "lang": "en",
-   "name": "Lycanroc",
-   "pocket": false,
-   "inliers": 128,
-   "set": "Burning Shadows",
-   "illustrator": "Masakazu Fukuda",
-   "hp": 110,
-   "attacks": [
-    "Rock Throw",
-    "Accelerock"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-day-3": {
-  "name": "745_Lycanroc_Day_3",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "SV9-052",
-   "lang": "ja",
-   "name": "ルガルガン",
-   "pocket": false,
-   "inliers": 148,
-   "set": "バトルパートナーズ",
-   "illustrator": "Shiburingaru",
-   "hp": 120,
-   "attacks": [
-    "クラッチファング"
-   ]
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-day-4": {
-  "name": "745_Lycanroc_Day_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "swsh3.5-30",
-   "lang": "en",
-   "name": "Lycanroc",
-   "pocket": false,
-   "inliers": 0
-  },
-  "official_cards_checked": 45,
-  "lookup": {
-   "en": 41,
-   "ja": 30
-  }
- },
- "745-lycanroc-day-5": {
-  "name": "745_Lycanroc_Day_5",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "sm3-136",
-   "lang": "en",
-   "name": "Lycanroc GX",
-   "pocket": false,
-   "inliers": 12,
-   "set": "Burning Shadows",
-   "illustrator": "5ban Graphics",
+   "inliers": 100,
+   "set": "Evolving Skies",
+   "illustrator": "sowsow",
    "hp": 200,
    "attacks": [
-    "Crunch",
-    "Accelerock",
-    "Lycanfang GX"
+    "Zen Shot",
+    "Super Psy Bolt"
    ]
   },
-  "official_cards_checked": 45,
+  "official_cards_checked": 48,
   "lookup": {
-   "en": 41,
-   "ja": 30
+   "en": 48,
+   "ja": 18
   }
  },
- "745-lycanroc-day-shiny-1": {
-  "name": "745_Lycanroc_Day_Shiny_1",
+ "196-espeon-3": {
+  "name": "196_Espeon_3",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-205",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 60,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "Taira Akitsu",
+   "hp": 140,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-4": {
+  "name": "196_Espeon_4",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "swsh12.5-074",
+   "id": "neo2-1",
    "lang": "en",
-   "name": "Lycanroc",
+   "name": "Espeon",
    "pocket": false,
    "inliers": 5
   },
-  "official_cards_checked": 45,
+  "official_cards_checked": 48,
   "lookup": {
-   "en": 41,
-   "ja": 30
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-5": {
+  "name": "196_Espeon_5",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-190",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 86,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "PLANETA CG Works",
+   "hp": 140,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-6": {
+  "name": "196_Espeon_6",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm11-72",
+   "lang": "en",
+   "name": "Espeon & Deoxys GX",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-shiny-1": {
+  "name": "196_Espeon_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A4-205",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 47,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "Taira Akitsu",
+   "hp": 140,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-shiny-2": {
+  "name": "196_Espeon_Shiny_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "col1-4",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-tera": {
+  "name": "196_Espeon_Tera",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv08.5-155",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 99,
+   "set": "Prismatic Evolutions",
+   "illustrator": "sui",
+   "hp": 270,
+   "attacks": [
+    "Psych Out",
+    "Amazez"
+   ]
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
+  }
+ },
+ "196-espeon-vmax": {
+  "name": "196_Espeon_VMAX",
+  "verdict": "POSSIBLE",
+  "best": {
+   "id": "swsh8-270",
+   "lang": "en",
+   "name": "Espeon VMAX",
+   "pocket": false,
+   "inliers": 16,
+   "set": "Fusion Strike",
+   "illustrator": "Kouki Saitou",
+   "hp": 310,
+   "attacks": [
+    "Max Mindstorm"
+   ]
+  },
+  "official_cards_checked": 48,
+  "lookup": {
+   "en": 48,
+   "ja": 18
   }
  }
 }

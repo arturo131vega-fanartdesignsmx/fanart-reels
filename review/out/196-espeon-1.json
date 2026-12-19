@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "196-espeon-1",
+  "name": "196_Espeon_1",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_1.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "A3b-075",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": true,
+   "inliers": 50,
+   "set": "Eevee Grove",
+   "illustrator": "rika",
+   "hp": 100,
+   "attacks": [
+    "Energy Crush"
+   ]
+  },
+  {
+   "id": "ex11-4",
+   "lang": "en",
+   "name": "Espeon δ",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv08.5-155",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "neo4-4",
+   "lang": "en",
+   "name": "Dark Espeon",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

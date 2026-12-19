@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "196-espeon-shiny-2",
+  "name": "196_Espeon_Shiny_2",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_2.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "col1-4",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "bw5-48",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm1-61",
+   "lang": "en",
+   "name": "Espeon GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm11-72",
+   "lang": "en",
+   "name": "Espeon & Deoxys GX",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

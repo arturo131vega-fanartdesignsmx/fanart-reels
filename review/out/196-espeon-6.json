@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "196-espeon-6",
+  "name": "196_Espeon_6",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_6.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "sm11-72",
+   "lang": "en",
+   "name": "Espeon & Deoxys GX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sma-SV60",
+   "lang": "en",
+   "name": "Espeon-GX",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv08.5-034",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "bw5-48",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "196-espeon-vmax",
+  "name": "196_Espeon_VMAX",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_VMAX.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "swsh8-270",
+   "lang": "en",
+   "name": "Espeon VMAX",
+   "pocket": false,
+   "inliers": 16,
+   "set": "Fusion Strike",
+   "illustrator": "Kouki Saitou",
+   "hp": 310,
+   "attacks": [
+    "Max Mindstorm"
+   ]
+  },
+  {
+   "id": "sv08.5-033",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm1-61",
+   "lang": "en",
+   "name": "Espeon GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm8-89",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

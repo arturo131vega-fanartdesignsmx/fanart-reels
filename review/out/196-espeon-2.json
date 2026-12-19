@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "196-espeon-2",
+  "name": "196_Espeon_2",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_2.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "swsh7-180",
+   "lang": "en",
+   "name": "Espeon V",
+   "pocket": false,
+   "inliers": 100,
+   "set": "Evolving Skies",
+   "illustrator": "sowsow",
+   "hp": 200,
+   "attacks": [
+    "Zen Shot",
+    "Super Psy Bolt"
+   ]
+  },
+  {
+   "id": "bwp-BW92",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "sv08.5-155",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "ex11-4",
+   "lang": "en",
+   "name": "Espeon δ",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

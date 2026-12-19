@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "196-espeon-3",
+  "name": "196_Espeon_3",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_3.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "A4-205",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 60,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "Taira Akitsu",
+   "hp": 140,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  {
+   "id": "30th-070",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "A4-083",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 5
+  },
+  {
+   "id": "sm1-140",
+   "lang": "en",
+   "name": "Espeon GX",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}

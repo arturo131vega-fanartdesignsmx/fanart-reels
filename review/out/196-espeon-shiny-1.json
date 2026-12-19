@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "196-espeon-shiny-1",
+  "name": "196_Espeon_Shiny_1",
+  "pokemon": "Espeon",
+  "dex": 196,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_1.jpg"
+ },
+ "official_cards_checked": 48,
+ "lookup": {
+  "en": 48,
+  "ja": 18
+ },
+ "top": [
+  {
+   "id": "A4-205",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": true,
+   "inliers": 47,
+   "set": "Wisdom of Sea and Sky",
+   "illustrator": "Taira Akitsu",
+   "hp": 140,
+   "attacks": [
+    "Super Psy Bolt"
+   ]
+  },
+  {
+   "id": "hgss3-2",
+   "lang": "en",
+   "name": "Espeon",
+   "pocket": false,
+   "inliers": 7
+  },
+  {
+   "id": "sv08.5-034",
+   "lang": "en",
+   "name": "Espeon ex",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "SV8a-063",
+   "lang": "ja",
+   "name": "エーフィex",
+   "pocket": false,
+   "inliers": 5
+  }
+ ]
+}
