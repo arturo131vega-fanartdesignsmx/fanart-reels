@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-19-r1",
+   "type": "reel",
+   "publish_at": "2026-12-19T14:00:00-06:00",
+   "pokemon": "Typhlosion",
+   "listing_id": null,
+   "design_key": "157-typhlosion-hisui-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "This Typhlosion EX doesn't burn orange...",
+      "its ghost fire glows purple."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade piece by piece,",
+      "violet holo shimmer,",
+      "exactly the size of a real card."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Call up two or more",
+      [
+       "and twenty-five percent fades like smoke",
+       "and 25% fades like smoke"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "The spirits will guide you to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 846688,
+   "music_seed": 189003,
+   "highlight": [
+    "Typhlosion",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Not your usual fire starter: a Hisuian Typhlosion EX Pokémon card 👻🔥\nHisuian Typhlosion, the Fire/Ghost-type from the Hisui region, rears up in swirling violet flames.\nA custom proxy card with a rainbow holo border, handmade to sleeve right next to your real cards.\n\nBe honest: does purple fire beat the classic orange? 👇\n\n🕯️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Your ghost-fire card waits at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#typhlosion #hisuiantyphlosion #pokemonfanart #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Not your usual fire starter: a Hisuian Typhlosion EX Pokémon card 👻🔥\nHisuian Typhlosion, the Fire/Ghost-type from the Hisui region, rears up in swirling violet flames.\nA custom proxy card with a rainbow holo border, handmade to sleeve right next to your real cards.\n\nBe honest: does purple fire beat the classic orange? 👇\n\n🕯️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Hisuian Typhlosion and friends: https://fanartsdesignsmx.etsy.com/?search_query=typhlosion\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#typhlosion #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-19-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-19T18:00:00-06:00",
+   "pokemon": "Espeon",
+   "listing_id": null,
+   "design_keys": [
+    "196-espeon-4",
+    "196-espeon-1",
+    "196-espeon-3",
+    "196-espeon-5"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_4.jpg",
+     "alt": "Espeon EX Pokémon fan art card with Espeon perched on a rooftop above a glowing neon city at night, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_5.jpg"
+     ],
+     "alt": "Espeon among pink blossoms on a mountain cliff, Espeon EX leaping through a psychic vortex and Espeon EX shining on a magenta starry sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Espeon EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Neon nights hit different with this Espeon EX Pokémon card 🌆🔮\n\nPsychic Eeveelution, handmade holo full art proxy, real card size.\nSwipe on: three more Espeon looks wait on slide 3 ➡️\n\nCity lights, blossoms or stardust: which Espeon is yours? 👇\n\n🔮 Buy 2+ cards, save 25% with code 25OFF\n🛒 Grab yours through the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#espeon #eeveelution #pokemoncards #holocards #fanartdesignsmx",
+   "caption_fb": "Neon nights hit different with this Espeon EX Pokémon card 🌆🔮\n\nPsychic Eeveelution, handmade holo full art proxy, real card size.\nSwipe on: three more Espeon looks wait on slide 3 ➡️\n\nCity lights, blossoms or stardust: which Espeon is yours? 👇\n\n🔮 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=espeon\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#espeon #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

@@ -15242,7 +15242,9 @@
   "card_name": "Hisuian Typhlosion EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794640188/157_Typhlosion_Hisui_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-19"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 8,
@@ -16384,5 +16386,183 @@
   "pocket": false,
   "added": "2026-12-16",
   "reviewed": "2026-12-16"
+ },
+ "196-espeon-1": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_1.jpg",
+  "used": [
+   "2026-12-19"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 50
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A3b-075 Eevee Grove, 50 inliers), no physical card ≥12 (max 5); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-2": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 100,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Espeon V full art swsh7-180 (100 inliers), same library illustration and crop by eye",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-3": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_3.jpg",
+  "used": [
+   "2026-12-19"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 60
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A4-205 Espeon ex, 60 inliers), no physical card ≥12 (max 6); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-4": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_4.jpg",
+  "used": [
+   "2026-12-19"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 5 inliers); attacks Zen Shot / Super Psy Bolt are from the physical Espeon V, not a Pocket card",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-5": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_5.jpg",
+  "used": [
+   "2026-12-19"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 86
+  },
+  "verdict": "approved",
+  "reason": "TCG Pocket artwork (A4-190 Espeon ex, 86 inliers), no physical card ≥12 (max 5); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-6": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_6.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 0
+  },
+  "verdict": "needs_check",
+  "reason": "TCGdex max 5 inliers, but the scene is a '30' anniversary celebration (balloons, Eevee): may copy a 30th Celebration official illustration missing from TCGdex (e.g. Espeon 30th-069); hold until confirmed",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-shiny-1": {
+  "pokemon": "Espeon",
+  "card_name": "Shiny Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 7,
+   "pocket_max": 47
+  },
+  "verdict": "approved",
+  "reason": "Shiny recolor of TCG Pocket artwork A4-205 (47 inliers), no physical card ≥12 (max 7); same art as 196-espeon-3 (do not show both together); never claim authorship",
+  "pocket": true,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-shiny-2": {
+  "pokemon": "Espeon",
+  "card_name": "Shiny Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 4,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "No official match (max 4 inliers); shiny recolor of the same art as 196-espeon-4 (do not show both together)",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-tera": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon EX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Tera.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 99,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Espeon ex SIR sv08.5-155 / SV8a-211 (99/69 inliers), same illustration and crop by eye",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
+ },
+ "196-espeon-vmax": {
+  "pokemon": "Espeon",
+  "card_name": "Espeon VMAX",
+  "listing_id": null,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_VMAX.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 16,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork by eye: Espeon VMAX alt art swsh8-270 (16 inliers), same composition (town, birds, red ribbons) only recolored; also prints a set-style number 13/95",
+  "pocket": false,
+  "added": "2026-12-18",
+  "reviewed": "2026-12-18"
  }
 }
