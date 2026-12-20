@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "id": "2026-12-20-r1",
+   "type": "reel",
+   "publish_at": "2026-12-20T14:00:00-06:00",
+   "pokemon": "Gengar",
+   "listing_id": 4543718514,
+   "design_key": "4543718514-4",
+   "card_image": "https://i.etsystatic.com/66814655/r/il/b486eb/8924704599/il_fullxfull.8924704599_tcqe.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Mega Gengar EX just opened its third eye...",
+      "and picked you for its next prank."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade down to the last edge,",
+      "swirling psychedelic holo,",
+      "the exact size of the cards you collect."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Haunt your cart with two or more",
+      [
+       "and twenty-five percent ghosts away",
+       "and 25% ghosts away"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Drift through the wall to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 222057,
+   "music_seed": 767732,
+   "highlight": [
+    "Gengar",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Third eye open, grin locked on: a Mega Gengar EX Pokémon card 👁️👻\nThe Pocket-only Mega Gengar EX, now a card you can actually hold.\nGhost/Poison Mega Evolution as a handmade holo full art proxy, real card size.\n\nPrank master or pure nightmare fuel: what's your verdict? 👇\n\n👁️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Drift through the wall to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gengar #megagengar #tcgpocket #holocards #fanartdesignsmx",
+   "caption_fb": "Third eye open, grin locked on: a Mega Gengar EX Pokémon card 👁️👻\nThe Pocket-only Mega Gengar EX, now a card you can actually hold.\nGhost/Poison Mega Evolution as a handmade holo full art proxy, real card size.\n\nPrank master or pure nightmare fuel: what's your verdict? 👇\n\n👁️ Buy 2+ cards, save 25% with code 25OFF\n🛒 This Mega Gengar EX haunts here: https://fanartsdesignsmx.etsy.com/listing/4543718514\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gengar #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

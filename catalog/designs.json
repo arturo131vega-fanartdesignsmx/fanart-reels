@@ -121,7 +121,9 @@
   "listing_id": 4543718514,
   "image": "https://i.etsystatic.com/66814655/r/il/b486eb/8924704599/il_fullxfull.8924704599_tcqe.jpg",
   "verdict": "approved",
-  "used": [],
+  "used": [
+   "2026-12-20"
+  ],
   "reason": "Artwork not official; text = TCG Pocket Mega Gengar ex (Mega Shine)",
   "pocket": true,
   "own": false,
