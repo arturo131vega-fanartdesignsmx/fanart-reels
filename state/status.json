@@ -7866,5 +7866,90 @@
    "permalink": "https://www.facebook.com/1199826319888363_122130157569449530"
   },
   "done": "2026-12-20T00:01:17.267339+00:00"
+ },
+ "2026-12-20-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-20_2026-12-20-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-20_2026-12-20-r1.jpg",
+  "render": {
+   "duration": 18.933333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 60,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.93,
+    "text": "Mega Gengar EX just opened its third eye..."
+   },
+   {
+    "t0": 2.93,
+    "t1": 4.532,
+    "text": "and picked you for its next prank."
+   },
+   {
+    "t0": 4.832,
+    "t1": 6.552,
+    "text": "Handmade down to the last edge,"
+   },
+   {
+    "t0": 6.552,
+    "t1": 8.392,
+    "text": "swirling psychedelic holo,"
+   },
+   {
+    "t0": 8.392,
+    "t1": 10.497,
+    "text": "the exact size of the cards you collect."
+   },
+   {
+    "t0": 10.757,
+    "t1": 12.407,
+    "text": "Haunt your cart with two or more"
+   },
+   {
+    "t0": 12.407,
+    "t1": 14.207,
+    "text": "and 25% ghosts away"
+   },
+   {
+    "t0": 14.207,
+    "t1": 15.503,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.803,
+    "t1": 17.928,
+    "text": "Drift through the wall to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-20T18:20:43.237346+00:00",
+  "render_seconds": 78,
+  "ig": {
+   "media_id": "18201489367396085",
+   "permalink": "https://www.instagram.com/reel/DhLthlpqEho/"
+  },
+  "fb": {
+   "video_id": "2058579444840562",
+   "permalink": "https://www.facebook.com/reel/2058579444840562/"
+  },
+  "done": "2026-12-20T20:01:15.002464+00:00"
  }
 }
