@@ -7839,6 +7839,32 @@
   "done": "2026-12-19T20:40:14.599146+00:00"
  },
  "2026-12-19-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-19_2026-12-19-c1_slide1.jpg",
+    "alt": "Espeon EX Pokémon fan art card with Espeon perched on a rooftop above a glowing neon city at night, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-19_2026-12-19-c1_slide3.jpg",
+    "alt": "Espeon among pink blossoms on a mountain cliff, Espeon EX leaping through a psychic vortex and Espeon EX shining on a magenta starry sky: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Espeon EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18133117459895700",
+   "permalink": "https://www.instagram.com/p/DhJkR_JCSDk/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122130157569449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122130157569449530"
+  },
+  "done": "2026-12-20T00:01:17.267339+00:00"
  }
 }
