@@ -1,206 +1,109 @@
 {
- "196-espeon-1": {
-  "name": "196_Espeon_1",
+ "637-volcarona-1": {
+  "name": "637_Volcarona_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "A3b-075",
+   "id": "sv10.5b-100",
    "lang": "en",
-   "name": "Espeon",
-   "pocket": true,
-   "inliers": 50,
-   "set": "Eevee Grove",
-   "illustrator": "rika",
-   "hp": 100,
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 41,
+   "set": "Black Bolt",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 120,
    "attacks": [
-    "Energy Crush"
+    "Fire Wing"
    ]
   },
-  "official_cards_checked": 48,
+  "official_cards_checked": 25,
   "lookup": {
-   "en": 48,
-   "ja": 18
+   "en": 23,
+   "ja": 12
   }
  },
- "196-espeon-2": {
-  "name": "196_Espeon_2",
+ "637-volcarona-2": {
+  "name": "637_Volcarona_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm12-35",
+   "lang": "en",
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 25,
+  "lookup": {
+   "en": 23,
+   "ja": 12
+  }
+ },
+ "637-volcarona-3": {
+  "name": "637_Volcarona_3",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh7-180",
+   "id": "swsh7-21",
    "lang": "en",
-   "name": "Espeon V",
+   "name": "Volcarona V",
    "pocket": false,
-   "inliers": 100,
+   "inliers": 95,
    "set": "Evolving Skies",
-   "illustrator": "sowsow",
-   "hp": 200,
+   "illustrator": "kawayoo",
+   "hp": 210,
    "attacks": [
-    "Zen Shot",
-    "Super Psy Bolt"
+    "Surging Flames",
+    "Fire Blast"
    ]
   },
-  "official_cards_checked": 48,
+  "official_cards_checked": 25,
   "lookup": {
-   "en": 48,
-   "ja": 18
+   "en": 23,
+   "ja": 12
   }
  },
- "196-espeon-3": {
-  "name": "196_Espeon_3",
+ "637-volcarona-4": {
+  "name": "637_Volcarona_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "A4-205",
+   "id": "sm12-35",
    "lang": "en",
-   "name": "Espeon ex",
-   "pocket": true,
-   "inliers": 60,
-   "set": "Wisdom of Sea and Sky",
-   "illustrator": "Taira Akitsu",
-   "hp": 140,
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 43,
+   "set": "Cosmic Eclipse",
+   "illustrator": "Hiroyuki Yamamoto",
+   "hp": 210,
    "attacks": [
-    "Super Psy Bolt"
+    "Backfire",
+    "Massive Heat Wave GX"
    ]
   },
-  "official_cards_checked": 48,
+  "official_cards_checked": 25,
   "lookup": {
-   "en": 48,
-   "ja": 18
+   "en": 23,
+   "ja": 12
   }
  },
- "196-espeon-4": {
-  "name": "196_Espeon_4",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "neo2-1",
-   "lang": "en",
-   "name": "Espeon",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-5": {
-  "name": "196_Espeon_5",
+ "637-volcarona-shiny-1": {
+  "name": "637_Volcarona_Shiny_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "A4-190",
+   "id": "swsh7-21",
    "lang": "en",
-   "name": "Espeon ex",
-   "pocket": true,
-   "inliers": 86,
-   "set": "Wisdom of Sea and Sky",
-   "illustrator": "PLANETA CG Works",
-   "hp": 140,
+   "name": "Volcarona V",
+   "pocket": false,
+   "inliers": 57,
+   "set": "Evolving Skies",
+   "illustrator": "kawayoo",
+   "hp": 210,
    "attacks": [
-    "Super Psy Bolt"
+    "Surging Flames",
+    "Fire Blast"
    ]
   },
-  "official_cards_checked": 48,
+  "official_cards_checked": 25,
   "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-6": {
-  "name": "196_Espeon_6",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "sm11-72",
-   "lang": "en",
-   "name": "Espeon & Deoxys GX",
-   "pocket": false,
-   "inliers": 5
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-shiny-1": {
-  "name": "196_Espeon_Shiny_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "A4-205",
-   "lang": "en",
-   "name": "Espeon ex",
-   "pocket": true,
-   "inliers": 47,
-   "set": "Wisdom of Sea and Sky",
-   "illustrator": "Taira Akitsu",
-   "hp": 140,
-   "attacks": [
-    "Super Psy Bolt"
-   ]
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-shiny-2": {
-  "name": "196_Espeon_Shiny_2",
-  "verdict": "NO_ART_MATCH",
-  "best": {
-   "id": "col1-4",
-   "lang": "en",
-   "name": "Espeon",
-   "pocket": false,
-   "inliers": 4
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-tera": {
-  "name": "196_Espeon_Tera",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv08.5-155",
-   "lang": "en",
-   "name": "Espeon ex",
-   "pocket": false,
-   "inliers": 99,
-   "set": "Prismatic Evolutions",
-   "illustrator": "sui",
-   "hp": 270,
-   "attacks": [
-    "Psych Out",
-    "Amazez"
-   ]
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
-  }
- },
- "196-espeon-vmax": {
-  "name": "196_Espeon_VMAX",
-  "verdict": "POSSIBLE",
-  "best": {
-   "id": "swsh8-270",
-   "lang": "en",
-   "name": "Espeon VMAX",
-   "pocket": false,
-   "inliers": 16,
-   "set": "Fusion Strike",
-   "illustrator": "Kouki Saitou",
-   "hp": 310,
-   "attacks": [
-    "Max Mindstorm"
-   ]
-  },
-  "official_cards_checked": 48,
-  "lookup": {
-   "en": 48,
-   "ja": 18
+   "en": 23,
+   "ja": 12
   }
  }
 }

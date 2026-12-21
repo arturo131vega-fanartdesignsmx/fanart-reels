@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "637-volcarona-1",
+  "name": "637_Volcarona_1",
+  "pokemon": "Volcarona",
+  "dex": 637,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_1.jpg"
+ },
+ "official_cards_checked": 25,
+ "lookup": {
+  "en": 23,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sv10.5b-100",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 41,
+   "set": "Black Bolt",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 120,
+   "attacks": [
+    "Fire Wing"
+   ]
+  },
+  {
+   "id": "xy11-15",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-24",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "A1a-014",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": true,
+   "inliers": 3
+  }
+ ]
+}

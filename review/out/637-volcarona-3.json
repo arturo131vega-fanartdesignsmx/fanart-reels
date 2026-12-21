@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "637-volcarona-3",
+  "name": "637_Volcarona_3",
+  "pokemon": "Volcarona",
+  "dex": 637,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_3.jpg"
+ },
+ "official_cards_checked": 25,
+ "lookup": {
+  "en": 23,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "swsh7-21",
+   "lang": "en",
+   "name": "Volcarona V",
+   "pocket": false,
+   "inliers": 95,
+   "set": "Evolving Skies",
+   "illustrator": "kawayoo",
+   "hp": 210,
+   "attacks": [
+    "Surging Flames",
+    "Fire Blast"
+   ]
+  },
+  {
+   "id": "sv09-029",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm12-35",
+   "lang": "en",
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sv03-041",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

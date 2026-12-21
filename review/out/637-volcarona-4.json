@@ -1,0 +1,71 @@
+{
+ "candidate": {
+  "key": "637-volcarona-4",
+  "name": "637_Volcarona_4",
+  "pokemon": "Volcarona",
+  "dex": 637,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_4.jpg"
+ },
+ "official_cards_checked": 25,
+ "lookup": {
+  "en": 23,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sm12-35",
+   "lang": "en",
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 43,
+   "set": "Cosmic Eclipse",
+   "illustrator": "Hiroyuki Yamamoto",
+   "hp": 210,
+   "attacks": [
+    "Backfire",
+    "Massive Heat Wave GX"
+   ]
+  },
+  {
+   "id": "sm12-213",
+   "lang": "en",
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 30,
+   "set": "Cosmic Eclipse",
+   "illustrator": "PLANETA Tsuji",
+   "hp": 210,
+   "attacks": [
+    "Backfire",
+    "Massive Heat Wave GX"
+   ]
+  },
+  {
+   "id": "swsh7-170",
+   "lang": "en",
+   "name": "Volcarona V",
+   "pocket": false,
+   "inliers": 27,
+   "set": "Evolving Skies",
+   "illustrator": "Eske Yoshinob",
+   "hp": 210,
+   "attacks": [
+    "Surging Flames",
+    "Fire Blast"
+   ]
+  },
+  {
+   "id": "sv10.5b-016",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 20,
+   "set": "Black Bolt",
+   "illustrator": "mashu",
+   "hp": 120,
+   "attacks": [
+    "Fire Wing"
+   ]
+  }
+ ]
+}

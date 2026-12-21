@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "637-volcarona-2",
+  "name": "637_Volcarona_2",
+  "pokemon": "Volcarona",
+  "dex": 637,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_2.jpg"
+ },
+ "official_cards_checked": 25,
+ "lookup": {
+  "en": 23,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sm12-35",
+   "lang": "en",
+   "name": "Volcarona GX",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "sv10.5b-016",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xy7-18",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "swsh6-24",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

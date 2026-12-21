@@ -1,0 +1,51 @@
+{
+ "candidate": {
+  "key": "637-volcarona-shiny-1",
+  "name": "637_Volcarona_Shiny_1",
+  "pokemon": "Volcarona",
+  "dex": 637,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_Shiny_1.jpg"
+ },
+ "official_cards_checked": 25,
+ "lookup": {
+  "en": 23,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "swsh7-21",
+   "lang": "en",
+   "name": "Volcarona V",
+   "pocket": false,
+   "inliers": 57,
+   "set": "Evolving Skies",
+   "illustrator": "kawayoo",
+   "hp": 210,
+   "attacks": [
+    "Surging Flames",
+    "Fire Blast"
+   ]
+  },
+  {
+   "id": "S12-014",
+   "lang": "ja",
+   "name": "ウルガモス",
+   "pocket": false,
+   "inliers": 8
+  },
+  {
+   "id": "A1a-014",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": true,
+   "inliers": 4
+  },
+  {
+   "id": "xy11-15",
+   "lang": "en",
+   "name": "Volcarona",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}
