@@ -1,74 +1,39 @@
 {
  "candidates": [
   {
-   "key": "196-espeon-1",
-   "name": "196_Espeon_1",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_1.jpg"
+   "key": "637-volcarona-1",
+   "name": "637_Volcarona_1",
+   "pokemon": "Volcarona",
+   "dex": 637,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_1.jpg"
   },
   {
-   "key": "196-espeon-2",
-   "name": "196_Espeon_2",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_2.jpg"
+   "key": "637-volcarona-2",
+   "name": "637_Volcarona_2",
+   "pokemon": "Volcarona",
+   "dex": 637,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_2.jpg"
   },
   {
-   "key": "196-espeon-3",
-   "name": "196_Espeon_3",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_3.jpg"
+   "key": "637-volcarona-3",
+   "name": "637_Volcarona_3",
+   "pokemon": "Volcarona",
+   "dex": 637,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_3.jpg"
   },
   {
-   "key": "196-espeon-4",
-   "name": "196_Espeon_4",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_4.jpg"
+   "key": "637-volcarona-4",
+   "name": "637_Volcarona_4",
+   "pokemon": "Volcarona",
+   "dex": 637,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_4.jpg"
   },
   {
-   "key": "196-espeon-5",
-   "name": "196_Espeon_5",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_5.jpg"
-  },
-  {
-   "key": "196-espeon-6",
-   "name": "196_Espeon_6",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_6.jpg"
-  },
-  {
-   "key": "196-espeon-shiny-1",
-   "name": "196_Espeon_Shiny_1",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_1.jpg"
-  },
-  {
-   "key": "196-espeon-shiny-2",
-   "name": "196_Espeon_Shiny_2",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Shiny_2.jpg"
-  },
-  {
-   "key": "196-espeon-tera",
-   "name": "196_Espeon_Tera",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_Tera.jpg"
-  },
-  {
-   "key": "196-espeon-vmax",
-   "name": "196_Espeon_VMAX",
-   "pokemon": "Espeon",
-   "dex": 196,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/196_Espeon_VMAX.jpg"
+   "key": "637-volcarona-shiny-1",
+   "name": "637_Volcarona_Shiny_1",
+   "pokemon": "Volcarona",
+   "dex": 637,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_Shiny_1.jpg"
   }
  ]
 }
