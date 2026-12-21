@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-21-r1",
+   "type": "reel",
+   "publish_at": "2026-12-21T14:00:00-06:00",
+   "pokemon": "Volcarona",
+   "listing_id": 4634130752,
+   "design_key": "637-volcarona-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Other moths chase the light...",
+      "Volcarona EX is the light."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade wing by wing,",
+      "sun-bright wavy holo,",
+      "real card size, binder ready."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Light up two or more",
+      [
+       "and twenty-five percent flickers out",
+       "and 25% flickers out"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Flutter over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 195042,
+   "music_seed": 302517,
+   "highlight": [
+    "Volcarona",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Brighter than any campfire: a Volcarona EX Pokémon card 🔥🦋\nVolcarona, Unova's Bug/Fire-type known as the Sun Pokémon, opens its wings over a deep purple starfield.\nFull art proxy card with a wavy holographic border, handmade in real card size for your binder.\n\nIs Volcarona the coolest Bug type ever made? Yes or no 👇\n\n☀️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring the sun home: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#volcarona #unova #pokemonfanart #customcards #fanartdesignsmx",
+   "caption_fb": "Brighter than any campfire: a Volcarona EX Pokémon card 🔥🦋\nVolcarona, Unova's Bug/Fire-type known as the Sun Pokémon, opens its wings over a deep purple starfield.\nFull art proxy card with a wavy holographic border, handmade in real card size for your binder.\n\nIs Volcarona the coolest Bug type ever made? Yes or no 👇\n\n☀️ Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring the sun home: https://fanartsdesignsmx.etsy.com/listing/4634130752\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#volcarona #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-21-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-21T18:00:00-06:00",
+   "pokemon": "Flygon",
+   "listing_id": null,
+   "design_keys": [
+    "330-flygon-7",
+    "330-flygon-8",
+    "330-flygon-3",
+    "330-flygon-11"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_7.jpg",
+     "alt": "Flygon EX Pokémon fan art card with Flygon gliding over a colorful desert bazaar while Trapinch rides on its back, holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_8.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_11.jpg"
+     ],
+     "alt": "Flygon EX flying through bright blue clouds, Flygon bursting out of a sandstorm and Flygon napping on a canyon rock: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Flygon EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Trapinch hitched a ride on this Flygon EX Pokémon card 🏜️💚\n\nFull art holo proxy, made by hand in real card size.\nSlide 3 lands three more Flygon designs ➡️\n\nBazaar, blue sky, sandstorm or canyon nap: your pick? 👇\n\n🐫 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the sand to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#flygon #trapinch #pokemontcg #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Trapinch hitched a ride on this Flygon EX Pokémon card 🏜️💚\n\nFull art holo proxy, made by hand in real card size.\nSlide 3 lands three more Flygon designs ➡️\n\nBazaar, blue sky, sandstorm or canyon nap: your pick? 👇\n\n🐫 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=flygon\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#flygon #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

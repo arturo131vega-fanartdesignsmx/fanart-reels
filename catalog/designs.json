@@ -11257,7 +11257,9 @@
   "card_name": "Flygon",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-21"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -11323,7 +11325,9 @@
   "card_name": "Flygon EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-21"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -11339,7 +11343,9 @@
   "card_name": "Flygon EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_8.jpg",
-  "used": [],
+  "used": [
+   "2026-12-21"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -11389,7 +11395,9 @@
   "card_name": "Flygon",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/330_Flygon_11.jpg",
-  "used": [],
+  "used": [
+   "2026-12-21"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -16566,5 +16574,92 @@
   "pocket": false,
   "added": "2026-12-18",
   "reviewed": "2026-12-18"
+ },
+ "637-volcarona-1": {
+  "pokemon": "Volcarona",
+  "card_name": "Volcarona",
+  "listing_id": 4634130752,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 41,
+   "pocket_max": 3
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Volcarona sv10.5b-100 Black Bolt illustration rare (41 inliers, same illustration and crop by eye)",
+  "pocket": false,
+  "added": "2026-12-20",
+  "reviewed": "2026-12-20"
+ },
+ "637-volcarona-2": {
+  "pokemon": "Volcarona",
+  "card_name": "Volcarona EX",
+  "listing_id": 4634130752,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_2.jpg",
+  "used": [
+   "2026-12-21"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers, different drawing by eye); no Volcarona ex found in the physical TCG or TCG Pocket card lists",
+  "pocket": false,
+  "added": "2026-12-20",
+  "reviewed": "2026-12-20"
+ },
+ "637-volcarona-3": {
+  "pokemon": "Volcarona",
+  "card_name": "Volcarona EX",
+  "listing_id": 4634130752,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_3.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 95,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: Volcarona V swsh7-21 Evolving Skies (95 inliers); the physical V card already shows this illustration full-card, so it is not treated as extended art",
+  "pocket": false,
+  "added": "2026-12-20",
+  "reviewed": "2026-12-20"
+ },
+ "637-volcarona-4": {
+  "pokemon": "Volcarona",
+  "card_name": "Volcarona GX",
+  "listing_id": 4634130752,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 43,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Rejected by eye: card prints a set number 13/95 and a (c)2017 Pokemon line (rule 1); artwork itself is a different drawing (43 inliers to sm12-35 are GX text/frame)",
+  "pocket": false,
+  "added": "2026-12-20",
+  "reviewed": "2026-12-20"
+ },
+ "637-volcarona-shiny-1": {
+  "pokemon": "Volcarona",
+  "card_name": "Shiny Volcarona EX",
+  "listing_id": 4634130752,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 57,
+   "pocket_max": 4
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: recolor of Volcarona V swsh7-21 Evolving Skies (57 inliers, same illustration by eye)",
+  "pocket": false,
+  "added": "2026-12-20",
+  "reviewed": "2026-12-20"
  }
 }
