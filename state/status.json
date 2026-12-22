@@ -8065,5 +8065,81 @@
    "permalink": "https://www.facebook.com/1199826319888363_122130665097449530"
   },
   "done": "2026-12-22T00:01:06.293959+00:00"
+ },
+ "2026-12-22-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-22_2026-12-22-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-22_2026-12-22-r1.jpg",
+  "render": {
+   "duration": 18.866666666666667,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 106,
+    "root": 55,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 2.74,
+    "text": "Azelf is the bravest of the lake trio..."
+   },
+   {
+    "t0": 2.74,
+    "t1": 4.73,
+    "text": "and this Pocket-only card proves it."
+   },
+   {
+    "t0": 5.03,
+    "t1": 6.43,
+    "text": "Every copy's handmade,"
+   },
+   {
+    "t0": 6.43,
+    "t1": 8.77,
+    "text": "with a holo shine like moonlit water,"
+   },
+   {
+    "t0": 8.77,
+    "t1": 10.466,
+    "text": "same size as a booster pull."
+   },
+   {
+    "t0": 10.726,
+    "t1": 12.056,
+    "text": "Snag a couple or more"
+   },
+   {
+    "t0": 12.056,
+    "t1": 13.806,
+    "text": "and shave off 25%"
+   },
+   {
+    "t0": 13.806,
+    "t1": 15.093,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 15.393,
+    "t1": 17.845,
+    "text": "Show some courage: hit the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-22T17:54:10.961831+00:00",
+  "render_seconds": 82
  }
 }
