@@ -7951,5 +7951,119 @@
    "permalink": "https://www.facebook.com/reel/2058579444840562/"
   },
   "done": "2026-12-20T20:01:15.002464+00:00"
+ },
+ "2026-12-21-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-21_2026-12-21-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-21_2026-12-21-r1.jpg",
+  "render": {
+   "duration": 17.033333333333335,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 105,
+    "root": 60,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 1.83,
+    "text": "Other moths chase the light..."
+   },
+   {
+    "t0": 1.83,
+    "t1": 3.692,
+    "text": "Volcarona EX is the light."
+   },
+   {
+    "t0": 3.992,
+    "t1": 5.482,
+    "text": "Handmade wing by wing,"
+   },
+   {
+    "t0": 5.482,
+    "t1": 6.922,
+    "text": "sun-bright wavy holo,"
+   },
+   {
+    "t0": 6.922,
+    "t1": 8.982,
+    "text": "real card size, binder ready."
+   },
+   {
+    "t0": 9.242,
+    "t1": 10.612,
+    "text": "Light up two or more"
+   },
+   {
+    "t0": 10.612,
+    "t1": 12.402,
+    "text": "and 25% flickers out"
+   },
+   {
+    "t0": 12.402,
+    "t1": 13.819,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 14.119,
+    "t1": 16.021,
+    "text": "Flutter over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-21T23:01:35.869655+00:00",
+  "render_seconds": 114,
+  "ig": {
+   "media_id": "17995900452073024",
+   "permalink": "https://www.instagram.com/reel/DhOnGuuiwRe/"
+  },
+  "fb": {
+   "video_id": "1137672565566381",
+   "permalink": "https://www.facebook.com/reel/1137672565566381/"
+  },
+  "done": "2026-12-21T23:02:53.561525+00:00"
+ },
+ "2026-12-21-c1": {
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-21_2026-12-21-c1_slide1.jpg",
+    "alt": "Flygon EX Pokémon fan art card with Flygon gliding over a colorful desert bazaar while Trapinch rides on its back, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-21_2026-12-21-c1_slide3.jpg",
+    "alt": "Flygon EX flying through bright blue clouds, Flygon bursting out of a sandstorm and Flygon napping on a canyon rock: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Flygon EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18132856772313846",
+   "permalink": "https://www.instagram.com/p/DhOt2VACHmQ/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122130665097449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122130665097449530"
+  },
+  "done": "2026-12-22T00:01:06.293959+00:00"
  }
 }
