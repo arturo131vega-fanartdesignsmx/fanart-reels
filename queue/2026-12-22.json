@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "id": "2026-12-22-r1",
+   "type": "reel",
+   "publish_at": "2026-12-22T14:00:00-06:00",
+   "pokemon": "Azelf",
+   "listing_id": 4553581027,
+   "design_key": "482-azelf-1",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/482_Azelf_1.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Azelf is the bravest of the lake trio...",
+      "and this Pocket-only card proves it."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Every copy's handmade,",
+      "with a holo shine like moonlit water,",
+      "same size as a booster pull."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Snag a couple or more",
+      [
+       "and shave off twenty-five percent",
+       "and shave off 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Show some courage: hit the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 675448,
+   "music_seed": 962463,
+   "highlight": [
+    "Azelf",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Bravest of the lake trio: this Azelf Pokémon card 💙⚡\nAzelf, the Psychic-type guardian of Lake Valor, streaks through a neon crystal cavern.\nPocket-only art turned physical: a handmade holo full art proxy, real card size.\n\nDoes Azelf deserve a front page in your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Take the brave route: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#azelf #sinnoh #tcgpocket #holocards #fanartdesignsmx",
+   "caption_fb": "Bravest of the lake trio: this Azelf Pokémon card 💙⚡\nAzelf, the Psychic-type guardian of Lake Valor, streaks through a neon crystal cavern.\nPocket-only art turned physical: a handmade holo full art proxy, real card size.\n\nDoes Azelf deserve a front page in your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Take the brave route: https://fanartsdesignsmx.etsy.com/listing/4553581027\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#azelf #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
