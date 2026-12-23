@@ -8150,5 +8150,110 @@
    "permalink": "https://www.facebook.com/reel/1840032280588751/"
   },
   "done": "2026-12-22T22:42:13.039488+00:00"
+ },
+ "2026-12-23-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-23_2026-12-23-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-23_2026-12-23-r1.jpg",
+  "render": {
+   "duration": 20.066666666666666,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 128,
+    "root": 58,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.49,
+    "text": "Hisuian Decidueye EX drops from the autumn cliffs..."
+   },
+   {
+    "t0": 3.49,
+    "t1": 5.433,
+    "text": "one arrow, zero misses."
+   },
+   {
+    "t0": 5.733,
+    "t1": 7.243,
+    "text": "Handmade in the workshop,"
+   },
+   {
+    "t0": 7.243,
+    "t1": 9.443,
+    "text": "a holo flicker like fall leaves,"
+   },
+   {
+    "t0": 9.443,
+    "t1": 11.479,
+    "text": "same size as the cards you collect."
+   },
+   {
+    "t0": 11.739,
+    "t1": 12.889,
+    "text": "Nock two or more"
+   },
+   {
+    "t0": 12.889,
+    "t1": 15.108,
+    "text": "and 25% falls like a leaf"
+   },
+   {
+    "t0": 15.108,
+    "t1": 16.536,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 16.836,
+    "t1": 19.039,
+    "text": "Take your shot: the link's in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-23T21:36:16.981738+00:00",
+  "render_seconds": 103,
+  "ig": {
+   "media_id": "18191202460424967",
+   "permalink": "https://www.instagram.com/reel/DhTm685hASp/"
+  },
+  "fb": {
+   "video_id": "1480170884186315",
+   "permalink": "https://www.facebook.com/reel/1480170884186315/"
+  },
+  "done": "2026-12-23T21:37:27.111070+00:00"
+ },
+ "2026-12-23-c1": {
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-23_2026-12-23-c1_slide1.jpg",
+    "alt": "Gardevoir EX Pokémon fan art card with Gardevoir charging a glowing psychic orb in a sparkling crystal forest, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-23_2026-12-23-c1_slide3.jpg",
+    "alt": "Gardevoir dancing in a colorful flower meadow, Mega Gardevoir EX in a golden burst and shiny blue Mega Gardevoir EX: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Gardevoir EX from Fanart Designs MX"
+   }
+  ]
  }
 }
