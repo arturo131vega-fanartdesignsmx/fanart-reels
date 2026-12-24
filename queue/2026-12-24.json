@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "id": "2026-12-24-r1",
+   "type": "reel",
+   "publish_at": "2026-12-24T14:00:00-06:00",
+   "pokemon": "Mr. Rime",
+   "listing_id": 4543715089,
+   "design_key": "866-mr-rime-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641758/866_Mr._Rime_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      [
+       "Mister Rime EX is tap-dancing into Christmas Eve...",
+       "Mr. Rime EX is tap-dancing into Christmas Eve..."
+      ],
+      "and every step leaves a trail of ice."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handmade for the holidays,",
+      "with a snow-bright holo glow,",
+      "real card size, ready for a stocking."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Wrap up two or more",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Dance on over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 185068,
+   "music_seed": 781630,
+   "highlight": [
+    "Mr",
+    "Rime",
+    "Handmade",
+    "holo"
+   ],
+   "caption_ig": "Christmas Eve tap dance: a Mr. Rime EX Pokémon card ❄️🎩\nMr. Rime, the Ice/Psychic Comedian Pokémon from Galar, glides down a snowy street under holiday lights.\nHandmade holographic full art proxy card in real card size, a perfect stocking stuffer.\n\nWould this Mr. Rime EX earn a spot on your winter binder page? 👇\n\n🎁 Buy 2+ cards, save 25% with code 25OFF\n🛒 Tap-dance over to the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mrrime #icepokemon #pokemonbinder #customcards #fanartdesignsmx",
+   "caption_fb": "Christmas Eve tap dance: a Mr. Rime EX Pokémon card ❄️🎩\nMr. Rime, the Ice/Psychic Comedian Pokémon from Galar, glides down a snowy street under holiday lights.\nHandmade holographic full art proxy card in real card size, a perfect stocking stuffer.\n\nWould this Mr. Rime EX earn a spot on your winter binder page? 👇\n\n🎁 Buy 2+ cards, save 25% with code 25OFF\n🛒 Tap-dance over here: https://fanartsdesignsmx.etsy.com/listing/4543715089\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#mrrime #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
