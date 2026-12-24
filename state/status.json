@@ -8264,5 +8264,90 @@
    "permalink": "https://www.facebook.com/1199826319888363_122131657779449530"
   },
   "done": "2026-12-24T01:55:57.744152+00:00"
+ },
+ "2026-12-24-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-24_2026-12-24-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-24_2026-12-24-r1.jpg",
+  "render": {
+   "duration": 21.233333333333334,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 113,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.0,
+    "text": "Mr. Rime EX is tap-dancing into Christmas Eve..."
+   },
+   {
+    "t0": 4.0,
+    "t1": 6.244,
+    "text": "and every step leaves a trail of ice."
+   },
+   {
+    "t0": 6.544,
+    "t1": 8.224,
+    "text": "Handmade for the holidays,"
+   },
+   {
+    "t0": 8.224,
+    "t1": 10.074,
+    "text": "with a snow-bright holo glow,"
+   },
+   {
+    "t0": 10.074,
+    "t1": 12.791,
+    "text": "real card size, ready for a stocking."
+   },
+   {
+    "t0": 13.051,
+    "t1": 14.501,
+    "text": "Wrap up two or more"
+   },
+   {
+    "t0": 14.501,
+    "t1": 16.011,
+    "text": "and save 25%"
+   },
+   {
+    "t0": 16.011,
+    "t1": 17.627,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 17.927,
+    "t1": 20.21,
+    "text": "Dance on over to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-24T20:47:22.043218+00:00",
+  "render_seconds": 115,
+  "ig": {
+   "media_id": "17972419632211488",
+   "permalink": "https://www.instagram.com/reel/DhWGH2yvtTY/"
+  },
+  "fb": {
+   "video_id": "1150591281303016",
+   "permalink": "https://www.facebook.com/reel/1150591281303016/"
+  },
+  "done": "2026-12-24T20:48:36.491339+00:00"
  }
 }
