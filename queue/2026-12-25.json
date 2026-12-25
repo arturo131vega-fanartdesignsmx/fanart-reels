@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-25-r1",
+   "type": "reel",
+   "publish_at": "2026-12-25T14:00:00-06:00",
+   "pokemon": "Umbreon",
+   "listing_id": null,
+   "design_key": "197-umbreon-6",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/197_Umbreon_6.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Umbreon EX used to live only inside TCG Pocket...",
+      "now it's sparkling under the tree."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Finished by hand, card by card,",
+      "with a starlight holo shimmer,",
+      "sized just like the cards you collect."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Fill a stocking with two or more",
+      [
+       "and twenty-five percent drops off the bill",
+       "and 25% drops off the bill"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Your gift is waiting at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 361035,
+   "music_seed": 200865,
+   "highlight": [
+    "Umbreon",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Christmas morning surprise: an Umbreon EX Pokémon card 🎄🌙\nUmbreon evolves from Eevee through friendship at night, and here it leaps across a sky full of stars.\nA TCG Pocket card made physical: handmade holo full art proxy card at real card size.\n\nWhich Eeveelution would you love to unwrap today? 👇\n\n🎄 Buy 2+ cards, save 25% with code 25OFF\n🛒 Unwrap yours at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#umbreon #umbreonex #tcgpocket #pokemoncollector #fanartdesignsmx",
+   "caption_fb": "Christmas morning surprise: an Umbreon EX Pokémon card 🎄🌙\nUmbreon evolves from Eevee through friendship at night, and here it leaps across a sky full of stars.\nA TCG Pocket card made physical: handmade holo full art proxy card at real card size.\n\nWhich Eeveelution would you love to unwrap today? 👇\n\n🎄 Buy 2+ cards, save 25% with code 25OFF\n🛒 Unwrap yours here: https://fanartsdesignsmx.etsy.com/?search_query=umbreon\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#umbreon #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-25-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-25T18:00:00-06:00",
+   "pokemon": "Gyarados",
+   "listing_id": null,
+   "design_keys": [
+    "130-mega-gyarados-6",
+    "130-gyarados-shiny-1",
+    "130-gyarados-2",
+    "130-mega-gyarados-4"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/130_Mega_Gyarados_6.jpg",
+     "alt": "Mega Gyarados EX Pokémon fan art card with Mega Gyarados roaring out of swirling painted ocean waves, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/130_Gyarados_Shiny_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/130_Gyarados_2.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/130_Mega_Gyarados_4.jpg"
+     ],
+     "alt": "Shiny red Gyarados EX under a purple aurora, Gyarados bursting out of a forest waterfall and Mega Gyarados EX in purple and gold: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Mega Gyarados EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Merry Christmas from the deep: a Mega Gyarados EX Pokémon card 🌊🎄\n\nPainted-wave holo full art, a handmade proxy in real card size.\nSlide 3 hides three more Gyarados, one of them shiny red 🔴\n\nLast gift of the night: which Gyarados do you unwrap? 👇\n\n🎅 Buy 2+ cards, save 25% with code 25OFF\n🛒 Dive in: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gyarados #megagyarados #pokemoncards #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Merry Christmas from the deep: a Mega Gyarados EX Pokémon card 🌊🎄\n\nPainted-wave holo full art, a handmade proxy in real card size.\nSlide 3 hides three more Gyarados, one of them shiny red 🔴\n\nLast gift of the night: which Gyarados do you unwrap? 👇\n\n🎅 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=gyarados\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#gyarados #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
