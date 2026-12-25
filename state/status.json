@@ -8349,5 +8349,93 @@
    "permalink": "https://www.facebook.com/reel/1150591281303016/"
   },
   "done": "2026-12-24T20:48:36.491339+00:00"
+ },
+ "2026-12-25-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-25_2026-12-25-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-25_2026-12-25-r1.jpg",
+  "render": {
+   "duration": 21.9,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 110,
+    "root": 57,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.44,
+    "text": "Umbreon EX used to live only inside TCG Pocket..."
+   },
+   {
+    "t0": 4.44,
+    "t1": 6.285,
+    "text": "now it's sparkling under the tree."
+   },
+   {
+    "t0": 6.585,
+    "t1": 8.655,
+    "text": "Finished by hand, card by card,"
+   },
+   {
+    "t0": 8.655,
+    "t1": 10.415,
+    "text": "with a starlight holo shimmer,"
+   },
+   {
+    "t0": 10.415,
+    "t1": 12.678,
+    "text": "sized just like the cards you collect."
+   },
+   {
+    "t0": 12.938,
+    "t1": 14.628,
+    "text": "Fill a stocking with two or more"
+   },
+   {
+    "t0": 14.628,
+    "t1": 16.978,
+    "text": "and 25% drops off the bill"
+   },
+   {
+    "t0": 16.978,
+    "t1": 18.345,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 18.645,
+    "t1": 20.899,
+    "text": "Your gift is waiting at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-25T20:11:28.793405+00:00",
+  "render_seconds": 146,
+  "ig": {
+   "media_id": "17922705048513803",
+   "permalink": "https://www.instagram.com/reel/DhYmzzdJ9wv/"
+  },
+  "fb": {
+   "video_id": "4098868066922924",
+   "permalink": "https://www.facebook.com/reel/4098868066922924/"
+  },
+  "done": "2026-12-25T20:13:01.079147+00:00"
+ },
+ "2026-12-25-c1": {
+  "attempts": 0
  }
 }
