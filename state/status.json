@@ -8436,6 +8436,32 @@
   "done": "2026-12-25T20:13:01.079147+00:00"
  },
  "2026-12-25-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-25_2026-12-25-c1_slide1.jpg",
+    "alt": "Mega Gyarados EX Pokémon fan art card with Mega Gyarados roaring out of swirling painted ocean waves, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-25_2026-12-25-c1_slide3.jpg",
+    "alt": "Shiny red Gyarados EX under a purple aurora, Gyarados bursting out of a forest waterfall and Mega Gyarados EX in purple and gold: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Mega Gyarados EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18390570997236538",
+   "permalink": "https://www.instagram.com/p/DhZBJIZoZO2/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122132753775449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122132753775449530"
+  },
+  "done": "2026-12-26T00:02:04.017188+00:00"
  }
 }
