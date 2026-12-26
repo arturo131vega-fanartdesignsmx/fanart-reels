@@ -7863,7 +7863,9 @@
   "listing_id": 4543714807,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795403104/494_Victini_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-26"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -7897,7 +7899,9 @@
   "listing_id": 4543714807,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795403107/494_Victini_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-26"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -7967,7 +7971,9 @@
   "listing_id": 4543713349,
   "design_label": "Design 3 Shiny",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795403117/494_Victini_Shiny_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-26"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 66,
@@ -7984,7 +7990,9 @@
   "listing_id": 4543713349,
   "design_label": "Design 4",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795403113/494_Victini_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-26"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -9158,7 +9166,9 @@
   "card_name": "Mega Salamence EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/373_Mega_Salamence_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-26"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,

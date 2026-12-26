@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-26-r1",
+   "type": "reel",
+   "publish_at": "2026-12-26T14:00:00-06:00",
+   "pokemon": "Salamence",
+   "listing_id": null,
+   "design_key": "373-mega-salamence-2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/373_Mega_Salamence_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Mega Salamence EX ripped open a sky full of fire...",
+      "and crash-landed on a card."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Shaped by hand, one by one,",
+      "with a holo that flickers like flame,",
+      "at true trading card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Got holiday cash? Grab two or more",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Your launch pad is the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "bf_emma",
+   "speed": 1.04,
+   "variant_seed": 608526,
+   "music_seed": 541428,
+   "highlight": [
+    "Salamence",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Day after Christmas, sky on fire: a Mega Salamence EX Pokémon card 🐉🔥\nMega Salamence, the Dragon/Flying Mega Evolution from Hoenn, fires a blue blast through blazing orange clouds.\nHandmade holographic full art proxy card in real card size, built for your dragon binder page.\n\nBe honest: is Mega Salamence the coolest Mega dragon of them all? 👇\n\n🐉 Buy 2+ cards, save 25% with code 25OFF\n🛒 Spend that gift money at the link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#salamence #megasalamence #pokemontcg #customcards #fanartdesignsmx",
+   "caption_fb": "Day after Christmas, sky on fire: a Mega Salamence EX Pokémon card 🐉🔥\nMega Salamence, the Dragon/Flying Mega Evolution from Hoenn, fires a blue blast through blazing orange clouds.\nHandmade holographic full art proxy card in real card size, built for your dragon binder page.\n\nBe honest: is Mega Salamence the coolest Mega dragon of them all? 👇\n\n🐉 Buy 2+ cards, save 25% with code 25OFF\n🛒 Spend that gift money here: https://fanartsdesignsmx.etsy.com/?search_query=salamence\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#salamence #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-26-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-26T18:00:00-06:00",
+   "pokemon": "Victini",
+   "listing_id": null,
+   "design_keys": [
+    "494-victini-5",
+    "494-victini-1",
+    "494-victini-3",
+    "494-victini-shiny-1"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1795403113/494_Victini_5.jpg",
+     "alt": "Victini EX Pokémon fan art card with Victini flashing a V sign in a swirl of red flames and golden sparks, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795403104/494_Victini_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795403107/494_Victini_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795403117/494_Victini_Shiny_1.jpg"
+     ],
+     "alt": "Victini winking in a burst of golden light, Victini gliding through a rainbow sky and Shiny Victini EX over a starry valley: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Victini EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Start the new year with a win: this Victini EX Pokémon card ✌️\n\nHand-finished holo full art proxy card at real card size.\nSlide 3 fans out three more Victini, one of them shiny ✨\n\nWhich Victini would you keep as your lucky charm? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Claim your win: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#victini #victiniex #pokemonfanart #pokemonbinder #fanartdesignsmx",
+   "caption_fb": "Start the new year with a win: this Victini EX Pokémon card ✌️\n\nHand-finished holo full art proxy card at real card size.\nSlide 3 fans out three more Victini, one of them shiny ✨\n\nWhich Victini would you keep as your lucky charm? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=victini\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#victini #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
