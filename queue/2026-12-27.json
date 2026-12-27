@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "id": "2026-12-27-r1",
+   "type": "reel",
+   "publish_at": "2026-12-27T14:00:00-06:00",
+   "pokemon": "Greninja",
+   "listing_id": 4628000726,
+   "design_key": "658_ash_greninja_2",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Ash's Greninja EX just stepped into the stadium...",
+      "with its trainer right behind it."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Handcrafted one at a time,",
+      "with a rainbow holo that ripples like water,",
+      "as big as any card in your deck."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Pick your team of two or more",
+      [
+       "and twenty-five percent gets knocked out",
+       "and 25% gets knocked out"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Your next battle starts at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart+af_bella",
+   "speed": 1.04,
+   "variant_seed": 532477,
+   "music_seed": 304354,
+   "highlight": [
+    "Greninja",
+    "Handcrafted",
+    "holo"
+   ],
+   "caption_ig": "Who else grew up cheering for this duo? Ash's Greninja EX Pokémon card 🥷💧\nGreninja, the Water/Dark ninja from Kalos, crouches mid-battle while Ash backs it up in a packed stadium.\nMade by hand with a rainbow holo finish: a full art proxy the size of a real card, ready for the anime page of your binder.\n\nAsh's Greninja or Ash's Pikachu: who was the better partner? 👇\n\n💧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring the duo home: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#greninja #ashgreninja #holocards #pokemoncards #fanartdesignsmx",
+   "caption_fb": "Who else grew up cheering for this duo? Ash's Greninja EX Pokémon card 🥷💧\nGreninja, the Water/Dark ninja from Kalos, crouches mid-battle while Ash backs it up in a packed stadium.\nMade by hand with a rainbow holo finish: a full art proxy the size of a real card, ready for the anime page of your binder.\n\nAsh's Greninja or Ash's Pikachu: who was the better partner? 👇\n\n💧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Bring the duo home: https://fanartsdesignsmx.etsy.com/listing/4628000726\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#greninja #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

@@ -13174,7 +13174,9 @@
   "card_name": "Ash's Greninja EX",
   "listing_id": 4628000726,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795921647/658_Ash_Greninja_2.jpg",
-  "used": [],
+  "used": [
+   "2026-12-27"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (max 4 inliers)",
