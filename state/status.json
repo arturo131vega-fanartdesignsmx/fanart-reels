@@ -8577,5 +8577,90 @@
    "permalink": "https://www.facebook.com/1199826319888363_122133373653449530"
   },
   "done": "2026-12-27T00:01:53.620104+00:00"
+ },
+ "2026-12-27-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-27_2026-12-27-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-27_2026-12-27-r1.jpg",
+  "render": {
+   "duration": 20.7,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 123,
+    "root": 61,
+    "minor": true
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 3.27,
+    "text": "Ash's Greninja EX just stepped into the stadium..."
+   },
+   {
+    "t0": 3.27,
+    "t1": 5.13,
+    "text": "with its trainer right behind it."
+   },
+   {
+    "t0": 5.43,
+    "t1": 7.27,
+    "text": "Handcrafted one at a time,"
+   },
+   {
+    "t0": 7.27,
+    "t1": 10.04,
+    "text": "with a rainbow holo that ripples like water,"
+   },
+   {
+    "t0": 10.04,
+    "t1": 11.686,
+    "text": "as big as any card in your deck."
+   },
+   {
+    "t0": 11.946,
+    "t1": 13.466,
+    "text": "Pick your team of two or more"
+   },
+   {
+    "t0": 13.466,
+    "t1": 15.426,
+    "text": "and 25% gets knocked out"
+   },
+   {
+    "t0": 15.426,
+    "t1": 17.108,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 17.409,
+    "t1": 19.679,
+    "text": "Your next battle starts at the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-27T21:03:23.908820+00:00",
+  "render_seconds": 138,
+  "ig": {
+   "media_id": "18108126851453249",
+   "permalink": "https://www.instagram.com/reel/Dhd2Vtmz-Za/"
+  },
+  "fb": {
+   "video_id": "1501435972168270",
+   "permalink": "https://www.facebook.com/reel/1501435972168270/"
+  },
+  "done": "2026-12-27T21:04:53.150085+00:00"
  }
 }
