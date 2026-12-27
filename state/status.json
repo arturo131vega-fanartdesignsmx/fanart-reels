@@ -8550,6 +8550,32 @@
   "done": "2026-12-26T20:29:57.695613+00:00"
  },
  "2026-12-26-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-26_2026-12-26-c1_slide1.jpg",
+    "alt": "Victini EX Pokémon fan art card with Victini flashing a V sign in a swirl of red flames and golden sparks, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-26_2026-12-26-c1_slide3.jpg",
+    "alt": "Victini winking in a burst of golden light, Victini gliding through a rainbow sky and Shiny Victini EX over a starry valley: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Victini EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18119222210122527",
+   "permalink": "https://www.instagram.com/p/Dhbl6eCEgPV/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122133373653449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122133373653449530"
+  },
+  "done": "2026-12-27T00:01:53.620104+00:00"
  }
 }
