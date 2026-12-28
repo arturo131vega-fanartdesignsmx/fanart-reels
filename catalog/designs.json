@@ -2940,7 +2940,9 @@
   "card_name": "Luxray",
   "listing_id": 4543731694,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/405_Luxray_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-28"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -14079,7 +14081,9 @@
   "card_name": "Primarina 1",
   "listing_id": 4628391800,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978703/730_Primarina_1.jpg",
-  "used": [],
+  "used": [
+   "2026-12-28"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 3 inliers)",
@@ -14091,7 +14095,9 @@
   "card_name": "Primarina 5",
   "listing_id": 4628391800,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795978709/730_Primarina_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-28"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 5 inliers)",
@@ -14142,7 +14148,9 @@
   "card_name": "Primarina 8",
   "listing_id": 4628391926,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994604/730_Primarina_8.jpg",
-  "used": [],
+  "used": [
+   "2026-12-28"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 4 inliers)",
@@ -14154,7 +14162,9 @@
   "card_name": "Primarina 9",
   "listing_id": 4628391926,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795994605/730_Primarina_9.jpg",
-  "used": [],
+  "used": [
+   "2026-12-28"
+  ],
   "own": false,
   "verdict": "approved",
   "reason": "Artwork not official (top match 5 inliers)",

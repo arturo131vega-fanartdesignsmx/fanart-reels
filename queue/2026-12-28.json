@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-28-r1",
+   "type": "reel",
+   "publish_at": "2026-12-28T14:00:00-06:00",
+   "pokemon": "Luxray",
+   "listing_id": 4543731694,
+   "design_key": "405-luxray-1",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/405_Luxray_1.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Luxray's glare just cracked the screen of TCG Pocket...",
+      "and leapt out as a real card."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Hand-built one card at a time,",
+      "with a holo that crackles like lightning,",
+      "in true card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "New year, new pulls: take two or more",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Track it down at the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_heart",
+   "speed": 1.04,
+   "variant_seed": 932147,
+   "music_seed": 341236,
+   "highlight": [
+    "Luxray",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Fresh out of TCG Pocket and into your hands: a Luxray Pokémon card ⚡👁️\nLuxray, the Electric lion of Sinnoh, bursts through an explosion of neon light with its claws out.\nThis Pocket-only artwork is now physical: a handmade holo full art proxy card in real card size.\n\nWould Luxray guard the electric page of your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Pounce on it: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#luxray #sinnoh #tcgpocket #customcards #fanartdesignsmx",
+   "caption_fb": "Fresh out of TCG Pocket and into your hands: a Luxray Pokémon card ⚡👁️\nLuxray, the Electric lion of Sinnoh, bursts through an explosion of neon light with its claws out.\nThis Pocket-only artwork is now physical: a handmade holo full art proxy card in real card size.\n\nWould Luxray guard the electric page of your binder? 👇\n\n⚡ Buy 2+ cards, save 25% with code 25OFF\n🛒 Pounce on it: https://fanartsdesignsmx.etsy.com/listing/4543731694\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#luxray #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-28-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-28T18:00:00-06:00",
+   "pokemon": "Primarina",
+   "listing_id": null,
+   "design_keys": [
+    "730_primarina_9",
+    "730_primarina_8",
+    "730_primarina_1",
+    "730_primarina_5"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/v1795994605/730_Primarina_9.jpg",
+     "alt": "Primarina EX Pokémon fan art card with Primarina resting on a rock in a moonlit sea, a sailing ship on the horizon, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795994604/730_Primarina_8.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795978703/730_Primarina_1.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/v1795978709/730_Primarina_5.jpg"
+     ],
+     "alt": "Primarina EX diving through a sunset wave, Primarina juggling bubbles on a sunny rock and Primarina swimming in a coral reef: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Primarina EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Under a full moon, a Primarina EX Pokémon card 🌙🌊\n\nRainbow holo full art, a handmade proxy at real card size.\nSlide 3 fans out three more Primarina designs 🐚\n\nMoonlight, sunset or coral reef: which Primarina is yours? 👇\n\n🫧 Buy 2+ cards, save 25% with code 25OFF\n🛒 Wade in: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#primarina #primarinaex #pokemontcg #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "Under a full moon, a Primarina EX Pokémon card 🌙🌊\n\nRainbow holo full art, a handmade proxy at real card size.\nSlide 3 fans out three more Primarina designs 🐚\n\nMoonlight, sunset or coral reef: which Primarina is yours? 👇\n\n🫧 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=primarina\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#primarina #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
