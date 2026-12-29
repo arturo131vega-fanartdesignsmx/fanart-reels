@@ -9450,18 +9450,20 @@
  },
  "936-armarouge-5": {
   "pokemon": "Armarouge",
-  "card_name": "Armarouge",
+  "card_name": "Armarouge EX",
   "listing_id": 4606615641,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641779/936_Armarouge_5.jpg",
-  "used": [],
+  "used": [
+   "2026-12-29"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official",
-  "pocket": false,
+  "reason": "Artwork not official (max 5 inliers on printed cards); name + text (ability Armor, attack Armor Cannon 120, HP 140, points ex rule) = TCG Pocket Armarouge ex (Paldean Wonders B2a 020/101/111): pocket design, neutral wording only (checked 2026-12-28)",
+  "pocket": true,
   "added": "2026-11-25"
  },
  "936-armarouge-3": {

@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "id": "2026-12-29-r1",
+   "type": "reel",
+   "publish_at": "2026-12-29T14:00:00-06:00",
+   "pokemon": "Armarouge",
+   "listing_id": 4606615641,
+   "design_key": "936-armarouge-5",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795641779/936_Armarouge_5.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Armarouge EX hoists its golden helm into a firestorm...",
+      "and steps out of TCG Pocket for real."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Each one is cut by hand,",
+      "with a holo that glows like hot embers,",
+      "and fits right next to your real cards."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Gear up with two or more",
+      [
+       "and twenty-five percent gets scorched off",
+       "and 25% gets scorched off"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "March over to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "af_bella",
+   "speed": 1.04,
+   "variant_seed": 302375,
+   "music_seed": 418991,
+   "highlight": [
+    "Armarouge",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Golden helm up, firestorm all around: an Armarouge EX Pokémon card 🔥⚔️\nCharcadet + Auspicious Armor = Armarouge, Paldea's golden fire warrior.\nThe Armarouge EX from TCG Pocket, now a handmade holo full art proxy card at real card size.\n\nDeck or display shelf: which home gets Armarouge EX? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Suit up: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#armarouge #armarougeex #tcgpocket #pokemonfanart #fanartdesignsmx",
+   "caption_fb": "Golden helm up, firestorm all around: an Armarouge EX Pokémon card 🔥⚔️\nCharcadet + Auspicious Armor = Armarouge, Paldea's golden fire warrior.\nThe Armarouge EX from TCG Pocket, now a handmade holo full art proxy card at real card size.\n\nDeck or display shelf: which home gets Armarouge EX? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Suit up: https://fanartsdesignsmx.etsy.com/listing/4606615641\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#armarouge #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
