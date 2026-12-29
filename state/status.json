@@ -8737,9 +8737,44 @@
    }
   ],
   "rendered_at": "2026-12-28T18:00:10.762370+00:00",
-  "render_seconds": 83
+  "render_seconds": 83,
+  "ig": {
+   "media_id": "17917591431578466",
+   "permalink": "https://www.instagram.com/reel/Dhg5UychJuL/"
+  },
+  "fb": {
+   "video_id": "1165233559711525",
+   "permalink": "https://www.facebook.com/reel/1165233559711525/"
+  },
+  "done": "2026-12-29T01:28:59.580947+00:00"
  },
  "2026-12-28-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-28_2026-12-28-c1_slide1.jpg",
+    "alt": "Primarina EX Pokémon fan art card with Primarina resting on a rock in a moonlit sea, a sailing ship on the horizon, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-28_2026-12-28-c1_slide3.jpg",
+    "alt": "Primarina EX diving through a sunset wave, Primarina juggling bubbles on a sunny rock and Primarina swimming in a coral reef: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Primarina EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "17920374972571939",
+   "permalink": "https://www.instagram.com/p/Dhg5p5cDiBA/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122134157685449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122134157685449530"
+  },
+  "done": "2026-12-29T01:30:33.348131+00:00"
  }
 }
