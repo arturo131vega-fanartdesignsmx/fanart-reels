@@ -8861,5 +8861,84 @@
    "permalink": "https://www.facebook.com/reel/2283762725535000/"
   },
   "done": "2026-12-29T22:34:03.963285+00:00"
+ },
+ "2026-12-30-r1": {
+  "attempts": 0,
+  "video_url": "https://res.cloudinary.com/rntnboij/video/fetch/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-30_2026-12-30-r1.mp4",
+  "cover_url": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2026-12-30_2026-12-30-r1.jpg",
+  "render": {
+   "duration": 21.4,
+   "variant": {
+    "tilt_deg": 17.0,
+    "period": 4.3,
+    "pitch_deg": 0.0,
+    "phase": 0.0,
+    "card_w": 620,
+    "entrance": "none",
+    "bg": "dark",
+    "zoom_dir": 1.0,
+    "title_anim": "pop",
+    "title_hl": 0,
+    "pill": "outline",
+    "subs": "keywords"
+   },
+   "music": {
+    "bpm": 128,
+    "root": 59,
+    "minor": false
+   }
+  },
+  "subs": [
+   {
+    "t0": 0.2,
+    "t1": 4.25,
+    "text": "Manaphy EX just surfaced in a sea of pink sunset light..."
+   },
+   {
+    "t0": 4.25,
+    "t1": 5.83,
+    "text": "and it's waving right at you."
+   },
+   {
+    "t0": 6.13,
+    "t1": 8.46,
+    "text": "Every copy is crafted by hand,"
+   },
+   {
+    "t0": 8.46,
+    "t1": 10.72,
+    "text": "its holo ripples like the tide,"
+   },
+   {
+    "t0": 10.72,
+    "t1": 12.848,
+    "text": "and it matches the cards you battle with."
+   },
+   {
+    "t0": 13.108,
+    "t1": 14.778,
+    "text": "Bring two or more ashore"
+   },
+   {
+    "t0": 14.778,
+    "t1": 16.328,
+    "text": "and save 25%"
+   },
+   {
+    "t0": 16.328,
+    "t1": 17.954,
+    "text": "with code 25OFF"
+   },
+   {
+    "t0": 18.255,
+    "t1": 20.394,
+    "text": "Ride the current to the link in my bio!"
+   }
+  ],
+  "rendered_at": "2026-12-30T17:41:46.142117+00:00",
+  "render_seconds": 112
+ },
+ "2026-12-30-c1": {
+  "attempts": 0
  }
 }
