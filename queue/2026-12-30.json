@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "id": "2026-12-30-r1",
+   "type": "reel",
+   "publish_at": "2026-12-30T14:00:00-06:00",
+   "pokemon": "Manaphy",
+   "listing_id": 4543715595,
+   "design_key": "490-manaphy-4",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332910/490_Manaphy_4.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      "Manaphy EX just surfaced in a sea of pink sunset light...",
+      "and it's waving right at you."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Every copy is crafted by hand,",
+      "its holo ripples like the tide,",
+      "and it matches the cards you battle with."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Bring two or more ashore",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Ride the current to the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_michael",
+   "speed": 1.04,
+   "variant_seed": 237398,
+   "music_seed": 385700,
+   "highlight": [
+    "Manaphy",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Sunset swim, anyone? Meet this Manaphy EX Pokémon card 🌅🌊\nManaphy, the Mythical Water-type from Sinnoh, drifts on a pink tide.\nMade by hand, glowing like sea spray: a full art holo proxy, standard card size.\n\nWould Manaphy EX float in your binder or splash into your deck? 👇\n\n🐚 Buy 2+ cards, save 25% with code 25OFF\n🛒 Ride the tide: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#manaphy #manaphyex #pokemonbinder #holocards #fanartdesignsmx",
+   "caption_fb": "Sunset swim, anyone? Meet this Manaphy EX Pokémon card 🌅🌊\nManaphy, the Mythical Water-type from Sinnoh, drifts on a pink tide.\nMade by hand, glowing like sea spray: a full art holo proxy, standard card size.\n\nWould Manaphy EX float in your binder or splash into your deck? 👇\n\n🐚 Buy 2+ cards, save 25% with code 25OFF\n🛒 Ride the tide: https://fanartsdesignsmx.etsy.com/listing/4543715595\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#manaphy #pokemoncards #fanartdesignsmx"
+  },
+  {
+   "id": "2026-12-30-c1",
+   "type": "carousel",
+   "publish_at": "2026-12-30T18:00:00-06:00",
+   "pokemon": "Ninetales",
+   "listing_id": null,
+   "design_keys": [
+    "38-ninetales-3",
+    "38-ninetales-7",
+    "38-ninetales-alola-3",
+    "38-ninetales-10"
+   ],
+   "slides": [
+    {
+     "hero": "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_3.jpg",
+     "alt": "Ninetales EX Pokémon fan art card with a golden Ninetales under a full moon among pink cherry blossoms, rainbow holographic full art handmade proxy card from Fanart Designs MX"
+    },
+    {
+     "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+    },
+    {
+     "collage": [
+      "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_7.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_Alola_3.jpg",
+      "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_10.jpg"
+     ],
+     "alt": "Ninetales on a mossy rock in a moonlit jungle, Alolan Ninetales EX under the northern lights and Ninetales striding through a field of flames: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+    },
+    {
+     "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+     "alt": "More handmade holographic Pokémon proxy cards like Ninetales EX from Fanart Designs MX"
+    }
+   ],
+   "caption_ig": "Pink petals, golden fur: a Ninetales EX Pokémon card 🌸🦊\n\nGolden holo full art, a handmade proxy in standard card size.\nThree more Ninetales wait on slide 3, one from Alola ❄️\n\nMoonlit jungle, aurora or wildfire: which fox wins? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 Follow the nine tails: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ninetales #alolanninetales #pokemoncollector #holocards #fanartdesignsmx",
+   "caption_fb": "Pink petals, golden fur: a Ninetales EX Pokémon card 🌸🦊\n\nGolden holo full art, a handmade proxy in standard card size.\nThree more Ninetales wait on slide 3, one from Alola ❄️\n\nMoonlit jungle, aurora or wildfire: which fox wins? 👇\n\n🔥 Buy 2+ cards, save 25% with code 25OFF\n🛒 https://fanartsdesignsmx.etsy.com/?search_query=ninetales\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#ninetales #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}

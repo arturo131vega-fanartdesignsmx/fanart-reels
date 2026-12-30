@@ -2202,7 +2202,9 @@
   "card_name": "Ninetales EX",
   "listing_id": 4560873986,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -2268,7 +2270,9 @@
   "card_name": "Ninetales",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_7.jpg",
-  "used": [],
+  "used": [
+   "2026-12-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 11,
@@ -2318,7 +2322,9 @@
   "card_name": "Ninetales",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_10.jpg",
-  "used": [],
+  "used": [
+   "2026-12-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -2366,7 +2372,9 @@
   "card_name": "Alolan Ninetales EX",
   "listing_id": 4543668239,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/38_Ninetales_Alola_3.jpg",
-  "used": [],
+  "used": [
+   "2026-12-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -7667,7 +7675,9 @@
   "listing_id": 4543715595,
   "design_label": "Design 1",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795332910/490_Manaphy_4.jpg",
-  "used": [],
+  "used": [
+   "2026-12-30"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 108,
