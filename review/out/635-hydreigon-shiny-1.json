@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "635-hydreigon-shiny-1",
+  "name": "635_Hydreigon_Shiny_1",
+  "pokemon": "Hydreigon",
+  "dex": 635,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Shiny_1.jpg"
+ },
+ "official_cards_checked": 28,
+ "lookup": {
+  "en": 28,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sv10.5w-169",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 69,
+   "set": "White Flare",
+   "illustrator": "Takumi Wada",
+   "hp": 330,
+   "attacks": [
+    "Dark Bite"
+   ]
+  },
+  {
+   "id": "swshp-SWSH037",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "xy4-74",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 3
+  },
+  {
+   "id": "bw3-79",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}

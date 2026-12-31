@@ -1,0 +1,44 @@
+{
+ "candidate": {
+  "key": "635-hydreigon-3",
+  "name": "635_Hydreigon_3",
+  "pokemon": "Hydreigon",
+  "dex": 635,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_3.jpg"
+ },
+ "official_cards_checked": 28,
+ "lookup": {
+  "en": 28,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "xy11-86",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "bw11-99",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 6
+  },
+  {
+   "id": "SV8-072",
+   "lang": "ja",
+   "name": "サザンドラex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "xy11-87",
+   "lang": "en",
+   "name": "Hydreigon BREAK",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

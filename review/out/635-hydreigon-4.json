@@ -1,0 +1,56 @@
+{
+ "candidate": {
+  "key": "635-hydreigon-4",
+  "name": "635_Hydreigon_4",
+  "pokemon": "Hydreigon",
+  "dex": 635,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_4.jpg"
+ },
+ "official_cards_checked": 28,
+ "lookup": {
+  "en": 28,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "SV1a-059",
+   "lang": "ja",
+   "name": "サザンドラ",
+   "pocket": false,
+   "inliers": 156,
+   "set": "トリプレットビート",
+   "illustrator": "Teeziro",
+   "hp": 180,
+   "attacks": [
+    "ダークカッター"
+   ]
+  },
+  {
+   "id": "sv02-140",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 122,
+   "set": "Paldea Evolved",
+   "illustrator": "Teeziro",
+   "hp": 180,
+   "attacks": [
+    "Dark Cutter"
+   ]
+  },
+  {
+   "id": "xy11-86",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "bw6-98",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 4
+  }
+ ]
+}

@@ -1,108 +1,173 @@
 {
- "637-volcarona-1": {
-  "name": "637_Volcarona_1",
+ "635-hydreigon-1": {
+  "name": "635_Hydreigon_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "sv10.5b-100",
+   "id": "B1-245",
    "lang": "en",
-   "name": "Volcarona",
-   "pocket": false,
+   "name": "Hydreigon",
+   "pocket": true,
    "inliers": 41,
-   "set": "Black Bolt",
-   "illustrator": "AKIRA EGAWA",
-   "hp": 120,
+   "set": "Mega Rising",
+   "illustrator": "matazo",
+   "hp": 150,
    "attacks": [
-    "Fire Wing"
+    "Hyper Ray"
    ]
   },
-  "official_cards_checked": 25,
+  "official_cards_checked": 28,
   "lookup": {
-   "en": 23,
+   "en": 28,
    "ja": 12
   }
  },
- "637-volcarona-2": {
-  "name": "637_Volcarona_2",
+ "635-hydreigon-2": {
+  "name": "635_Hydreigon_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv10.5w-169",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 80,
+   "set": "White Flare",
+   "illustrator": "Takumi Wada",
+   "hp": 330,
+   "attacks": [
+    "Dark Bite"
+   ]
+  },
+  "official_cards_checked": 28,
+  "lookup": {
+   "en": 28,
+   "ja": 12
+  }
+ },
+ "635-hydreigon-3": {
+  "name": "635_Hydreigon_3",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sm12-35",
+   "id": "xy11-86",
    "lang": "en",
-   "name": "Volcarona GX",
+   "name": "Hydreigon",
    "pocket": false,
    "inliers": 6
   },
-  "official_cards_checked": 25,
+  "official_cards_checked": 28,
   "lookup": {
-   "en": 23,
+   "en": 28,
    "ja": 12
   }
  },
- "637-volcarona-3": {
-  "name": "637_Volcarona_3",
+ "635-hydreigon-4": {
+  "name": "635_Hydreigon_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh7-21",
-   "lang": "en",
-   "name": "Volcarona V",
+   "id": "SV1a-059",
+   "lang": "ja",
+   "name": "サザンドラ",
    "pocket": false,
-   "inliers": 95,
-   "set": "Evolving Skies",
-   "illustrator": "kawayoo",
-   "hp": 210,
+   "inliers": 156,
+   "set": "トリプレットビート",
+   "illustrator": "Teeziro",
+   "hp": 180,
    "attacks": [
-    "Surging Flames",
-    "Fire Blast"
+    "ダークカッター"
    ]
   },
-  "official_cards_checked": 25,
+  "official_cards_checked": 28,
   "lookup": {
-   "en": 23,
+   "en": 28,
    "ja": 12
   }
  },
- "637-volcarona-4": {
-  "name": "637_Volcarona_4",
+ "635-hydreigon-5": {
+  "name": "635_Hydreigon_5",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "sm12-35",
+   "id": "sm4-62",
    "lang": "en",
-   "name": "Volcarona GX",
+   "name": "Hydreigon",
    "pocket": false,
-   "inliers": 43,
-   "set": "Cosmic Eclipse",
-   "illustrator": "Hiroyuki Yamamoto",
-   "hp": 210,
+   "inliers": 48,
+   "set": "Crimson Invasion",
+   "illustrator": "Anesaki Dynamic",
+   "hp": 160,
    "attacks": [
-    "Backfire",
-    "Massive Heat Wave GX"
+    "Dark Destruction"
    ]
   },
-  "official_cards_checked": 25,
+  "official_cards_checked": 28,
   "lookup": {
-   "en": 23,
+   "en": 28,
    "ja": 12
   }
  },
- "637-volcarona-shiny-1": {
-  "name": "637_Volcarona_Shiny_1",
+ "635-hydreigon-shiny-1": {
+  "name": "635_Hydreigon_Shiny_1",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "swsh7-21",
+   "id": "sv10.5w-169",
    "lang": "en",
-   "name": "Volcarona V",
+   "name": "Hydreigon ex",
    "pocket": false,
-   "inliers": 57,
-   "set": "Evolving Skies",
-   "illustrator": "kawayoo",
-   "hp": 210,
+   "inliers": 69,
+   "set": "White Flare",
+   "illustrator": "Takumi Wada",
+   "hp": 330,
    "attacks": [
-    "Surging Flames",
-    "Fire Blast"
+    "Dark Bite"
    ]
   },
-  "official_cards_checked": 25,
+  "official_cards_checked": 28,
   "lookup": {
-   "en": 23,
+   "en": 28,
+   "ja": 12
+  }
+ },
+ "635-hydreigon-tera-1": {
+  "name": "635_Hydreigon_Tera_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv08-240",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 93,
+   "set": "Surging Sparks",
+   "illustrator": "AKIRA EGAWA",
+   "hp": 330,
+   "attacks": [
+    "Crashing Headbutt",
+    "Obsidian"
+   ]
+  },
+  "official_cards_checked": 28,
+  "lookup": {
+   "en": 28,
+   "ja": 12
+  }
+ },
+ "635-hydreigon-tera-2": {
+  "name": "635_Hydreigon_Tera_2",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "sv08-223",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 116,
+   "set": "Surging Sparks",
+   "illustrator": "5ban Graphics",
+   "hp": 330,
+   "attacks": [
+    "Crashing Headbutt",
+    "Obsidian"
+   ]
+  },
+  "official_cards_checked": 28,
+  "lookup": {
+   "en": 28,
    "ja": 12
   }
  }

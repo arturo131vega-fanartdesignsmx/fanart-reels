@@ -1,0 +1,50 @@
+{
+ "candidate": {
+  "key": "635-hydreigon-2",
+  "name": "635_Hydreigon_2",
+  "pokemon": "Hydreigon",
+  "dex": 635,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_2.jpg"
+ },
+ "official_cards_checked": 28,
+ "lookup": {
+  "en": 28,
+  "ja": 12
+ },
+ "top": [
+  {
+   "id": "sv10.5w-169",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 80,
+   "set": "White Flare",
+   "illustrator": "Takumi Wada",
+   "hp": 330,
+   "attacks": [
+    "Dark Bite"
+   ]
+  },
+  {
+   "id": "sv10.5w-161",
+   "lang": "en",
+   "name": "Hydreigon ex",
+   "pocket": false,
+   "inliers": 5
+  },
+  {
+   "id": "swshp-SWSH138",
+   "lang": "en",
+   "name": "Hydreigon C",
+   "pocket": false,
+   "inliers": 4
+  },
+  {
+   "id": "sm4-62",
+   "lang": "en",
+   "name": "Hydreigon",
+   "pocket": false,
+   "inliers": 3
+  }
+ ]
+}
