@@ -16720,5 +16720,143 @@
   "pocket": false,
   "added": "2026-12-20",
   "reviewed": "2026-12-20"
+ },
+ "635-hydreigon-1": {
+  "pokemon": "Hydreigon",
+  "card_name": "Hydreigon",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448116/635_Hydreigon_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 5,
+   "pocket_max": 41
+  },
+  "verdict": "approved",
+  "reason": "Artwork = TCG Pocket Hydreigon Art Rare, Mega Rising B1-245 (41 inliers, by eye same illustration); no physical card ≥12 (max 5); name + Roar in Unison / Hyper Ray = Pocket B1-157/245: pocket design, neutral wording only (checked 2026-12-30)",
+  "pocket": true,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-2": {
+  "pokemon": "Hydreigon",
+  "card_name": "Hydreigon EX",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448117/635_Hydreigon_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 80,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: reproduces Hydreigon ex Special Illustration Rare sv10.5w-169 White Flare (80 inliers, same art crop by eye)",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-3": {
+  "pokemon": "Hydreigon",
+  "card_name": "Hydreigon EX",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448119/635_Hydreigon_3.jpg",
+  "used": [
+   "2026-12-31"
+  ],
+  "own": false,
+  "art_check": {
+   "printed_max": 6,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Artwork not official (max 6 inliers on printed cards, 0 Pocket); text Greedy Eater / Dark Bite is the physical White Flare Hydreigon ex (text does not matter); not a Pocket card (web search 2026-12-30); no set number",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-4": {
+  "pokemon": "Hydreigon",
+  "card_name": "Hydreigon",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448120/635_Hydreigon_4.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 156,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular Hydreigon sv02-140 / SV1a-059 (Teeziro; art box only on the physical card, 156 inliers); extended art allowed; no set number",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-5": {
+  "pokemon": "Hydreigon",
+  "card_name": "Hydreigon",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448122/635_Hydreigon_5.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 48,
+   "pocket_max": 0
+  },
+  "verdict": "approved",
+  "reason": "Extended art of the regular Hydreigon sm4-62 Crimson Invasion (Anesaki Dynamic; art box only on the physical card, 48 inliers); extended art allowed; no set number",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-shiny-1": {
+  "pokemon": "Hydreigon",
+  "card_name": "Shiny Hydreigon EX",
+  "listing_id": 4605351685,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448124/635_Hydreigon_Shiny_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 69,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: shiny recolor of Hydreigon ex SIR sv10.5w-169 White Flare (69 inliers, same illustration by eye)",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-tera-1": {
+  "pokemon": "Hydreigon",
+  "card_name": "Tera Hydreigon EX",
+  "listing_id": 4632759204,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448126/635_Hydreigon_Tera_1.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 93,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: reproduces Hydreigon ex SIR sv08-240 Surging Sparks (93 inliers, same art crop by eye); also prints a set number 13/95",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
+ },
+ "635-hydreigon-tera-2": {
+  "pokemon": "Hydreigon",
+  "card_name": "Tera Hydreigon EX",
+  "listing_id": 4632759204,
+  "image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448127/635_Hydreigon_Tera_2.jpg",
+  "used": [],
+  "own": false,
+  "art_check": {
+   "printed_max": 116,
+   "pocket_max": 0
+  },
+  "verdict": "rejected",
+  "reason": "Official artwork: reproduces Hydreigon ex full art sv08-223 Surging Sparks (116 inliers, same art crop by eye)",
+  "pocket": false,
+  "added": "2026-12-30",
+  "reviewed": "2026-12-30"
  }
 }

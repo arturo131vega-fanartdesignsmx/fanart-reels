@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "id": "2026-12-31-r1",
+   "type": "reel",
+   "publish_at": "2026-12-31T14:00:00-06:00",
+   "pokemon": "Hydreigon",
+   "listing_id": 4605351685,
+   "design_key": "635-hydreigon-3",
+   "card_image": "https://res.cloudinary.com/rntnboij/image/upload/v1796448119/635_Hydreigon_3.jpg",
+   "card_has_watermark": true,
+   "script": [
+    {
+     "chunks": [
+      [
+       "Hy-drygon EX has three heads...",
+       "Hydreigon EX has three heads..."
+      ],
+      "and all three are counting down to midnight."
+     ],
+     "speed": 0.98,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Every card is pieced together by hand,",
+      "the holo bursts like fireworks,",
+      "and it's cut to real card size."
+     ],
+     "speed": 1.03,
+     "pause": 0.26
+    },
+    {
+     "chunks": [
+      "Before the ball drops, grab two or more",
+      [
+       "and save twenty-five percent",
+       "and save 25%"
+      ],
+      [
+       "with code twenty-five off.",
+       "with code 25OFF"
+      ]
+     ],
+     "speed": 1.05,
+     "pause": 0.3
+    },
+    {
+     "chunks": [
+      "Last stop of the year: the link in my bio!"
+     ],
+     "speed": 1.0,
+     "pause": 0
+    }
+   ],
+   "voice": "am_fenrir",
+   "speed": 1.04,
+   "variant_seed": 421506,
+   "music_seed": 422217,
+   "highlight": [
+    "Hydreigon",
+    "hand",
+    "holo"
+   ],
+   "caption_ig": "Ending 2026 with a roar: a Hydreigon EX Pokémon card 🐉🎆\nHydreigon, the Brutal Pokémon of Unova, roars through a golden blast of light.\nHandmade, holo that sparkles like fireworks: a full art proxy in real card size.\n\nWhich head gets the first New Year's wish? 👇\n\n🎇 Buy 2+ cards, save 25% with code 25OFF\n🛒 Last cart of 2026: link in bio\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#hydreigon #hydreigonex #pokemonfanart #customcards #fanartdesignsmx",
+   "caption_fb": "Ending 2026 with a roar: a Hydreigon EX Pokémon card 🐉🎆\nHydreigon, the Brutal Pokémon of Unova, roars through a golden blast of light.\nHandmade, holo that sparkles like fireworks: a full art proxy in real card size.\n\nWhich head gets the first New Year's wish? 👇\n\n🎇 Buy 2+ cards, save 25% with code 25OFF\n🛒 Last cart of 2026: https://fanartsdesignsmx.etsy.com/listing/4605351685\n\nFan-made art card. Not an official Pokémon / Nintendo product.\n\n#hydreigon #pokemoncards #fanartdesignsmx"
+  }
+ ]
+}
