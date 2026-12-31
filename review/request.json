@@ -1,39 +1,60 @@
 {
  "candidates": [
   {
-   "key": "637-volcarona-1",
-   "name": "637_Volcarona_1",
-   "pokemon": "Volcarona",
-   "dex": 637,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_1.jpg"
+   "key": "635-hydreigon-1",
+   "name": "635_Hydreigon_1",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_1.jpg"
   },
   {
-   "key": "637-volcarona-2",
-   "name": "637_Volcarona_2",
-   "pokemon": "Volcarona",
-   "dex": 637,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_2.jpg"
+   "key": "635-hydreigon-2",
+   "name": "635_Hydreigon_2",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_2.jpg"
   },
   {
-   "key": "637-volcarona-3",
-   "name": "637_Volcarona_3",
-   "pokemon": "Volcarona",
-   "dex": 637,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_3.jpg"
+   "key": "635-hydreigon-3",
+   "name": "635_Hydreigon_3",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_3.jpg"
   },
   {
-   "key": "637-volcarona-4",
-   "name": "637_Volcarona_4",
-   "pokemon": "Volcarona",
-   "dex": 637,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_4.jpg"
+   "key": "635-hydreigon-4",
+   "name": "635_Hydreigon_4",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_4.jpg"
   },
   {
-   "key": "637-volcarona-shiny-1",
-   "name": "637_Volcarona_Shiny_1",
-   "pokemon": "Volcarona",
-   "dex": 637,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/637_Volcarona_Shiny_1.jpg"
+   "key": "635-hydreigon-5",
+   "name": "635_Hydreigon_5",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_5.jpg"
+  },
+  {
+   "key": "635-hydreigon-shiny-1",
+   "name": "635_Hydreigon_Shiny_1",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Shiny_1.jpg"
+  },
+  {
+   "key": "635-hydreigon-tera-1",
+   "name": "635_Hydreigon_Tera_1",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Tera_1.jpg"
+  },
+  {
+   "key": "635-hydreigon-tera-2",
+   "name": "635_Hydreigon_Tera_2",
+   "pokemon": "Hydreigon",
+   "dex": 635,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Tera_2.jpg"
   }
  ]
 }
