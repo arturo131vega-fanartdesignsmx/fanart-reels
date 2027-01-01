@@ -3136,14 +3136,16 @@
   "card_name": "Garchomp",
   "listing_id": 4543709831,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/445_Garchomp_2.jpg",
-  "used": [],
+  "used": [
+   "2027-01-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 3,
    "pocket_max": 0
   },
   "verdict": "approved",
-  "reason": "Artwork not official (card text not yet checked against TCG Pocket)",
+  "reason": "Artwork not official (printed_max 3); card text (Avenging Aura, Over Slice) is not a TCG Pocket card (planner 2026-12-31)",
   "pocket": false,
   "added": "2026-11-20"
  },
@@ -3184,7 +3186,9 @@
   "card_name": "Garchomp EX",
   "listing_id": 4543723160,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/445_Garchomp_5.jpg",
-  "used": [],
+  "used": [
+   "2027-01-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 4,
@@ -3332,7 +3336,9 @@
   "card_name": "Mega Garchomp EX",
   "listing_id": 4609224722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/445_Mega_Garchomp_3.jpg",
-  "used": [],
+  "used": [
+   "2027-01-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -3348,7 +3354,9 @@
   "card_name": "Shiny Mega Garchomp EX",
   "listing_id": 4609224722,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/445_Mega_Garchomp_Shiny_1.jpg",
-  "used": [],
+  "used": [
+   "2027-01-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -5704,7 +5712,9 @@
   "listing_id": 4605351343,
   "design_label": "Design 3",
   "image": "https://res.cloudinary.com/rntnboij/image/upload/487_Giratina_1.jpg",
-  "used": [],
+  "used": [
+   "2027-01-01"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
