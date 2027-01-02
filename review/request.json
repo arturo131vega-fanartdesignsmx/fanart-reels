@@ -1,60 +1,109 @@
 {
  "candidates": [
   {
-   "key": "635-hydreigon-1",
-   "name": "635_Hydreigon_1",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_1.jpg"
+   "key": "359-mega-absol-z-1",
+   "name": "359_Mega_Absol_Z_1",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Mega_Absol_Z_1.jpg"
   },
   {
-   "key": "635-hydreigon-2",
-   "name": "635_Hydreigon_2",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_2.jpg"
+   "key": "359-mega-absol-z-2",
+   "name": "359_Mega_Absol_Z_2",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Mega_Absol_Z_2.jpg"
   },
   {
-   "key": "635-hydreigon-3",
-   "name": "635_Hydreigon_3",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_3.jpg"
+   "key": "359-mega-absol-z-3",
+   "name": "359_Mega_Absol_Z_3",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810160/359_Mega_Absol_Z_3.jpg"
   },
   {
-   "key": "635-hydreigon-4",
-   "name": "635_Hydreigon_4",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_4.jpg"
+   "key": "359-mega-absol-z-4",
+   "name": "359_Mega_Absol_Z_4",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1795810161/359_Mega_Absol_Z_4.jpg"
   },
   {
-   "key": "635-hydreigon-5",
-   "name": "635_Hydreigon_5",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_5.jpg"
+   "key": "359-mega-absol-z-shiny-1",
+   "name": "359_Mega_Absol_Z_Shiny_1",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Mega_Absol_Z_Shiny_1.jpg"
   },
   {
-   "key": "635-hydreigon-shiny-1",
-   "name": "635_Hydreigon_Shiny_1",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Shiny_1.jpg"
+   "key": "359-absol-7",
+   "name": "359_Absol_7",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Absol_7.jpg"
   },
   {
-   "key": "635-hydreigon-tera-1",
-   "name": "635_Hydreigon_Tera_1",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Tera_1.jpg"
+   "key": "359-absol-6",
+   "name": "359_Absol_6",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Absol_6.jpg"
   },
   {
-   "key": "635-hydreigon-tera-2",
-   "name": "635_Hydreigon_Tera_2",
-   "pokemon": "Hydreigon",
-   "dex": 635,
-   "image": "https://res.cloudinary.com/rntnboij/image/upload/635_Hydreigon_Tera_2.jpg"
+   "key": "359-absol-2",
+   "name": "359_Absol_2",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Absol_2.jpg"
+  },
+  {
+   "key": "359-mega-absol-1",
+   "name": "359_Mega_Absol_1",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Mega_Absol_1.jpg"
+  },
+  {
+   "key": "359-mega-absol-2",
+   "name": "359_Mega_Absol_2",
+   "pokemon": "Absol",
+   "dex": 359,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Mega_Absol_2.jpg"
+  },
+  {
+   "key": "133-eevee-4",
+   "name": "133_Eevee_4",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450551/133_Eevee_4.jpg"
+  },
+  {
+   "key": "133-eevee-9",
+   "name": "133_Eevee_9",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450494/133_Eevee_9.jpg"
+  },
+  {
+   "key": "133-eevee-11",
+   "name": "133_Eevee_11",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450366/133_Eevee_11.jpg"
+  },
+  {
+   "key": "133-eevee-shiny-1",
+   "name": "133_Eevee_Shiny_1",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450416/133_Eevee_Shiny_1.jpg"
+  },
+  {
+   "key": "133-eevee-shiny-2",
+   "name": "133_Eevee_Shiny_2",
+   "pokemon": "Eevee",
+   "dex": 133,
+   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450420/133_Eevee_Shiny_2.jpg"
   }
  ]
 }
