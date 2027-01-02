@@ -9147,6 +9147,32 @@
   "done": "2027-01-01T20:40:28.575615+00:00"
  },
  "2027-01-01-c1": {
-  "attempts": 0
+  "attempts": 0,
+  "slides": [
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2027-01-01_2027-01-01-c1_slide1.jpg",
+    "alt": "Mega Garchomp EX Pokémon fan art card with Mega Garchomp slashing through an orange desert sandstorm, holographic full art handmade proxy card from Fanart Designs MX"
+   },
+   {
+    "video": "https://res.cloudinary.com/rntnboij/video/upload/c_crop,w_720,h_720,x_0,y_185/c_scale,w_1080/q_auto/v1795034320/ig_holo_video.mp4"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/cdn/out/2027-01-01_2027-01-01-c1_slide3.jpg",
+    "alt": "Garchomp EX spreading its claws in a starry gold burst, Shiny Mega Garchomp EX in purple among desert rock arches and Garchomp soaring over a sunset canyon: Pokémon fan art cards fanned out, handmade holographic proxy cards"
+   },
+   {
+    "image": "https://res.cloudinary.com/rntnboij/image/fetch/f_jpg,q_90/https://raw.githubusercontent.com/arturo131vega-fanartdesignsmx/fanart-reels/main/design/more_designs_v2.jpg",
+    "alt": "More handmade holographic Pokémon proxy cards like Mega Garchomp EX from Fanart Designs MX"
+   }
+  ],
+  "ig": {
+   "media_id": "18109316798029464",
+   "permalink": "https://www.instagram.com/p/DhrN8s2j_cU/"
+  },
+  "fb": {
+   "post_id": "1199826319888363_122137141545449530",
+   "permalink": "https://www.facebook.com/1199826319888363_122137141545449530"
+  },
+  "done": "2027-01-02T01:40:18.030520+00:00"
  }
 }
