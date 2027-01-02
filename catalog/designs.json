@@ -6593,7 +6593,9 @@
   "card_name": "Absol EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/359_Absol_6.jpg",
-  "used": [],
+  "used": [
+   "2027-01-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -6775,10 +6777,12 @@
    "printed_max": 5,
    "pocket_max": 5
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
+  "verdict": "needs_check",
+  "reason": "Re-check needed: the official Mega Absol Z ex (Aura Seeker M7-030/093/108, released 2026-11-27; EN Flowing Fists 031, Feb 2027) came out after this design was reviewed; re-review 2027-01-02 still showed no match but the review DB may not include M7 yet. Compare the artwork by eye with the Aura Seeker cards before using.",
   "pocket": false,
-  "added": "2026-11-21"
+  "added": "2026-11-21",
+  "previous_reason": "Artwork not official",
+  "reviewed": "2027-01-02"
  },
  "359-mega-absol-z-2": {
   "pokemon": "Absol",
@@ -6809,10 +6813,12 @@
    "printed_max": 4,
    "pocket_max": 4
   },
-  "verdict": "approved",
-  "reason": "Artwork not official",
+  "verdict": "needs_check",
+  "reason": "Re-check needed: the official Mega Absol Z ex (Aura Seeker M7-030/093/108, released 2026-11-27; EN Flowing Fists 031, Feb 2027) came out after this design was reviewed; re-review 2027-01-02 still showed no match but the review DB may not include M7 yet. Compare the artwork by eye with the Aura Seeker cards before using.",
   "pocket": false,
-  "added": "2026-11-21"
+  "added": "2026-11-21",
+  "previous_reason": "Artwork not official",
+  "reviewed": "2027-01-02"
  },
  "282-gardevoir-1": {
   "pokemon": "Gardevoir",
@@ -11644,10 +11650,12 @@
    "printed_max": 4,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "No official match (max 4 inliers)",
+  "verdict": "needs_check",
+  "reason": "Re-check needed: the official Mega Absol Z ex (Aura Seeker M7-030/093/108, released 2026-11-27; EN Flowing Fists 031, Feb 2027) came out after this design was reviewed; re-review 2027-01-02 still showed no match but the review DB may not include M7 yet. Compare the artwork by eye with the Aura Seeker cards before using.",
   "pocket": false,
-  "added": "2026-11-27"
+  "added": "2026-11-27",
+  "previous_reason": "No official match (max 4 inliers)",
+  "reviewed": "2027-01-02"
  },
  "359-mega-absol-z-4": {
   "pokemon": "Absol",
@@ -11660,10 +11668,12 @@
    "printed_max": 7,
    "pocket_max": 0
   },
-  "verdict": "approved",
-  "reason": "No official match (max 7 inliers)",
+  "verdict": "needs_check",
+  "reason": "Re-check needed: the official Mega Absol Z ex (Aura Seeker M7-030/093/108, released 2026-11-27; EN Flowing Fists 031, Feb 2027) came out after this design was reviewed; re-review 2027-01-02 still showed no match but the review DB may not include M7 yet. Compare the artwork by eye with the Aura Seeker cards before using.",
   "pocket": false,
-  "added": "2026-11-27"
+  "added": "2026-11-27",
+  "previous_reason": "No official match (max 7 inliers)",
+  "reviewed": "2027-01-02"
  },
  "418-buizel-4": {
   "pokemon": "Buizel",
@@ -15691,7 +15701,9 @@
   "card_name": "Eevee",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450551/133_Eevee_4.jpg",
-  "used": [],
+  "used": [
+   "2027-01-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -15775,7 +15787,9 @@
   "card_name": "Eevee EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450494/133_Eevee_9.jpg",
-  "used": [],
+  "used": [
+   "2027-01-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 5,
@@ -15807,7 +15821,9 @@
   "card_name": "Eevee EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450366/133_Eevee_11.jpg",
-  "used": [],
+  "used": [
+   "2027-01-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
@@ -15839,7 +15855,9 @@
   "card_name": "Shiny Eevee EX",
   "listing_id": null,
   "image": "https://res.cloudinary.com/rntnboij/image/upload/v1794450420/133_Eevee_Shiny_2.jpg",
-  "used": [],
+  "used": [
+   "2027-01-02"
+  ],
   "own": false,
   "art_check": {
    "printed_max": 6,
