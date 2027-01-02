@@ -1,174 +1,266 @@
 {
- "635-hydreigon-1": {
-  "name": "635_Hydreigon_1",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "B1-245",
-   "lang": "en",
-   "name": "Hydreigon",
-   "pocket": true,
-   "inliers": 41,
-   "set": "Mega Rising",
-   "illustrator": "matazo",
-   "hp": 150,
-   "attacks": [
-    "Hyper Ray"
-   ]
-  },
-  "official_cards_checked": 28,
-  "lookup": {
-   "en": 28,
-   "ja": 12
-  }
- },
- "635-hydreigon-2": {
-  "name": "635_Hydreigon_2",
-  "verdict": "ART_MATCH",
-  "best": {
-   "id": "sv10.5w-169",
-   "lang": "en",
-   "name": "Hydreigon ex",
-   "pocket": false,
-   "inliers": 80,
-   "set": "White Flare",
-   "illustrator": "Takumi Wada",
-   "hp": 330,
-   "attacks": [
-    "Dark Bite"
-   ]
-  },
-  "official_cards_checked": 28,
-  "lookup": {
-   "en": 28,
-   "ja": 12
-  }
- },
- "635-hydreigon-3": {
-  "name": "635_Hydreigon_3",
+ "359-mega-absol-z-1": {
+  "name": "359_Mega_Absol_Z_1",
   "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "xy11-86",
+   "id": "ex12-15",
    "lang": "en",
-   "name": "Hydreigon",
+   "name": "Absol",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-mega-absol-z-2": {
+  "name": "359_Mega_Absol_Z_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "sm12-133",
+   "lang": "en",
+   "name": "Absol",
+   "pocket": false,
+   "inliers": 5
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-mega-absol-z-3": {
+  "name": "359_Mega_Absol_Z_3",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "me02-063",
+   "lang": "en",
+   "name": "Absol",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-mega-absol-z-4": {
+  "name": "359_Mega_Absol_Z_4",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "swsh10-097",
+   "lang": "en",
+   "name": "Absol",
+   "pocket": false,
+   "inliers": 7
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-mega-absol-z-shiny-1": {
+  "name": "359_Mega_Absol_Z_Shiny_1",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "xy6-40",
+   "lang": "en",
+   "name": "Absol",
+   "pocket": false,
+   "inliers": 4
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-absol-7": {
+  "name": "359_Absol_7",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "B1-151",
+   "lang": "en",
+   "name": "Mega Absol ex",
+   "pocket": true,
+   "inliers": 6
+  },
+  "official_cards_checked": 42,
+  "lookup": {
+   "en": 36,
+   "ja": 18
+  }
+ },
+ "359-absol-6": {
+  "name": "359_Absol_6",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "xyp-XY63",
+   "lang": "en",
+   "name": "M Absol EX",
    "pocket": false,
    "inliers": 6
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 42,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 36,
+   "ja": 18
   }
  },
- "635-hydreigon-4": {
-  "name": "635_Hydreigon_4",
-  "verdict": "ART_MATCH",
+ "359-absol-2": {
+  "name": "359_Absol_2",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "SV1a-059",
+   "id": "SV3-073",
    "lang": "ja",
-   "name": "サザンドラ",
+   "name": "アブソルex",
    "pocket": false,
-   "inliers": 156,
-   "set": "トリプレットビート",
-   "illustrator": "Teeziro",
-   "hp": 180,
-   "attacks": [
-    "ダークカッター"
-   ]
+   "inliers": 5
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 42,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 36,
+   "ja": 18
   }
  },
- "635-hydreigon-5": {
-  "name": "635_Hydreigon_5",
-  "verdict": "ART_MATCH",
+ "359-mega-absol-1": {
+  "name": "359_Mega_Absol_1",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sm4-62",
+   "id": "sv03-214",
    "lang": "en",
-   "name": "Hydreigon",
+   "name": "Absol ex",
    "pocket": false,
-   "inliers": 48,
-   "set": "Crimson Invasion",
-   "illustrator": "Anesaki Dynamic",
-   "hp": 160,
-   "attacks": [
-    "Dark Destruction"
-   ]
+   "inliers": 9
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 42,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 36,
+   "ja": 18
   }
  },
- "635-hydreigon-shiny-1": {
-  "name": "635_Hydreigon_Shiny_1",
-  "verdict": "ART_MATCH",
+ "359-mega-absol-2": {
+  "name": "359_Mega_Absol_2",
+  "verdict": "NO_ART_MATCH",
   "best": {
-   "id": "sv10.5w-169",
+   "id": "dp3-21",
    "lang": "en",
-   "name": "Hydreigon ex",
+   "name": "Absol",
    "pocket": false,
-   "inliers": 69,
-   "set": "White Flare",
-   "illustrator": "Takumi Wada",
-   "hp": 330,
-   "attacks": [
-    "Dark Bite"
-   ]
+   "inliers": 8
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 42,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 36,
+   "ja": 18
   }
  },
- "635-hydreigon-tera-1": {
-  "name": "635_Hydreigon_Tera_1",
+ "133-eevee-4": {
+  "name": "133_Eevee_4",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "sv08-240",
+   "id": "A3b-078",
    "lang": "en",
-   "name": "Hydreigon ex",
-   "pocket": false,
-   "inliers": 93,
-   "set": "Surging Sparks",
-   "illustrator": "AKIRA EGAWA",
-   "hp": 330,
+   "name": "Eevee",
+   "pocket": true,
+   "inliers": 98,
+   "set": "Eevee Grove",
+   "illustrator": "Narumi Sato",
+   "hp": 60,
    "attacks": [
-    "Crashing Headbutt",
-    "Obsidian"
+    "Collect"
    ]
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 109,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 112,
+   "ja": 50
   }
  },
- "635-hydreigon-tera-2": {
-  "name": "635_Hydreigon_Tera_2",
+ "133-eevee-9": {
+  "name": "133_Eevee_9",
   "verdict": "ART_MATCH",
   "best": {
-   "id": "sv08-223",
+   "id": "A3b-092",
    "lang": "en",
-   "name": "Hydreigon ex",
-   "pocket": false,
-   "inliers": 116,
-   "set": "Surging Sparks",
-   "illustrator": "5ban Graphics",
-   "hp": 330,
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 135,
+   "set": "Eevee Grove",
+   "illustrator": "kurumitsu",
+   "hp": 90,
    "attacks": [
-    "Crashing Headbutt",
-    "Obsidian"
+    "Bite"
    ]
   },
-  "official_cards_checked": 28,
+  "official_cards_checked": 109,
   "lookup": {
-   "en": 28,
-   "ja": 12
+   "en": 112,
+   "ja": 50
+  }
+ },
+ "133-eevee-11": {
+  "name": "133_Eevee_11",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-083",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 53,
+   "set": "Eevee Grove",
+   "illustrator": "PLANETA CG Works",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  "official_cards_checked": 109,
+  "lookup": {
+   "en": 112,
+   "ja": 50
+  }
+ },
+ "133-eevee-shiny-1": {
+  "name": "133_Eevee_Shiny_1",
+  "verdict": "ART_MATCH",
+  "best": {
+   "id": "A3b-092",
+   "lang": "en",
+   "name": "Eevee ex",
+   "pocket": true,
+   "inliers": 105,
+   "set": "Eevee Grove",
+   "illustrator": "kurumitsu",
+   "hp": 90,
+   "attacks": [
+    "Bite"
+   ]
+  },
+  "official_cards_checked": 109,
+  "lookup": {
+   "en": 112,
+   "ja": 50
+  }
+ },
+ "133-eevee-shiny-2": {
+  "name": "133_Eevee_Shiny_2",
+  "verdict": "NO_ART_MATCH",
+  "best": {
+   "id": "bw5-83",
+   "lang": "en",
+   "name": "Eevee",
+   "pocket": false,
+   "inliers": 6
+  },
+  "official_cards_checked": 109,
+  "lookup": {
+   "en": 112,
+   "ja": 50
   }
  }
 }

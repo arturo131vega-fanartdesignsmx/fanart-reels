@@ -9,7 +9,7 @@
  "official_cards_checked": 42,
  "lookup": {
   "en": 36,
-  "ja": 17
+  "ja": 18
  },
  "top": [
   {
@@ -27,16 +27,16 @@
    "inliers": 4
   },
   {
-   "id": "pl3-1",
+   "id": "ex3-1",
    "lang": "en",
-   "name": "Absol G",
+   "name": "Absol",
    "pocket": false,
    "inliers": 0
   },
   {
-   "id": "ex3-1",
+   "id": "pl3-1",
    "lang": "en",
-   "name": "Absol",
+   "name": "Absol G",
    "pocket": false,
    "inliers": 0
   }
